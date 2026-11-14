@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ParallelModel.Sdk.UnitTests/ParallelModel.Sdk.UnitTests.csproj" />
+  <Project Path="ParallelModel.Sdk/ParallelModel.Sdk.csproj" />
+</Solution>
