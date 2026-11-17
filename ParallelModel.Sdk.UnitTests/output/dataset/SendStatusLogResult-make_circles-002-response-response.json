@@ -1,0 +1,40 @@
+{
+  "start_time": "2026-11-16T19:28:01.5675694\u002B00:00",
+  "end_time": "2026-11-16T19:28:01.6335263\u002B00:00",
+  "elapsed_milliseconds": 65.96,
+  "status": "published",
+  "job_id": "90d78de0-c372-4e7c-ba88-6b44349771ef",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "90d78de0-c372-4e7c-ba88-6b44349771ef",
+    "json": {
+      "job_id": "90d78de0-c372-4e7c-ba88-6b44349771ef",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_circles",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "factor": 0.5,
+          "n_samples": 240,
+          "noise": 0.05,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-make_circles.zip",
+        "description": "scikit-learn datasets operation: make_circles",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "make_circles"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

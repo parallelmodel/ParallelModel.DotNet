@@ -1,0 +1,39 @@
+{
+  "start_time": "2026-11-16T19:47:59.5924044\u002B00:00",
+  "end_time": "2026-11-16T19:47:59.6350008\u002B00:00",
+  "elapsed_milliseconds": 42.6,
+  "status": "published",
+  "job_id": "a1f149dd-d22f-4972-932b-da3ea865bee0",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "a1f149dd-d22f-4972-932b-da3ea865bee0",
+    "json": {
+      "job_id": "a1f149dd-d22f-4972-932b-da3ea865bee0",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_moons",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "n_samples": 240,
+          "noise": 0.08,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-make_moons.zip",
+        "description": "scikit-learn datasets operation: make_moons",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "make_moons"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

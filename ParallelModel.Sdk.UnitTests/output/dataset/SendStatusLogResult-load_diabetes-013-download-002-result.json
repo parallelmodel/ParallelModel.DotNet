@@ -1,0 +1,79 @@
+{
+  "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+  "execution": {
+    "executionName": "spmrgmlcae3caj2-gt5rv",
+    "jobName": "spmrgmlcae3caj2",
+    "container": {
+      "hostname": "spmrgmlcae3caj2-gt5rv-4xpgv",
+      "replicaName": "spmrgmlcae3caj2-gt5rv-4xpgv",
+      "processId": 1
+    }
+  },
+  "package_type": "scikit-learn",
+  "algorithm_type": "load_diabetes",
+  "stats": {
+    "row_count": 442,
+    "column_count": 11,
+    "feature_count": 10,
+    "target_count": 1,
+    "feature_columns": [
+      "age",
+      "sex",
+      "bmi",
+      "bp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "target_columns": [
+      "target"
+    ],
+    "missing_cell_count": 0,
+    "file_format": "csv",
+    "task_type": "datasets",
+    "source_kind": "builtin"
+  },
+  "effective_params": {
+    "scaled": true,
+    "as_frame": true
+  },
+  "metadata": {
+    "dataset_name": "load_diabetes",
+    "sklearn_version": "1.9.1",
+    "description_excerpt": ".. _diabetes_dataset:\n\nDiabetes dataset\n----------------\n\nTen baseline variables, age, sex, body mass index, average blood\npressure, and six blood serum measurements were obtained for each of n =\n442 diabetes patients, as well as the response of interest, a\nquantitative measure of disease progression one year after baseline.\n\n**Data Set Characteristics:**\n\n:Number of Instances: 442\n\n:Number of Attributes: First 10 columns are numeric predictive values\n\n:Target: Column 11 is a quantitative measur"
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-16T19:12:55.578812+00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "torch": "2.15.0",
+      "torch-geometric": "2.8.1",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "datasets-output.zip",
+  "artifact_files": [
+    "dataset.csv",
+    "result.json"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "jobId": "a1f149dd-d22f-4972-932b-da3ea865bee0",
+  "execution": {
+    "executionName": "spmrgmlcae3caj2-2k4mk",
+    "jobName": "spmrgmlcae3caj2",
+    "container": {
+      "hostname": "spmrgmlcae3caj2-2k4mk-kxc6h",
+      "replicaName": "spmrgmlcae3caj2-2k4mk-kxc6h",
+      "processId": 1
+    }
+  },
+  "package_type": "scikit-learn",
+  "algorithm_type": "make_moons",
+  "stats": {
+    "row_count": 240,
+    "column_count": 3,
+    "feature_count": 2,
+    "target_count": 1,
+    "feature_columns": [
+      "feature_0",
+      "feature_1"
+    ],
+    "target_columns": [
+      "target"
+    ],
+    "missing_cell_count": 0,
+    "file_format": "csv",
+    "task_type": "datasets",
+    "source_kind": "generator"
+  },
+  "effective_params": {
+    "n_samples": 240,
+    "random_state": 42,
+    "noise": 0.08
+  },
+  "metadata": {
+    "dataset_name": "make_moons",
+    "sklearn_version": "1.9.1"
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-16T19:49:26.500686\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "torch": "2.15.0",
+      "torch-geometric": "2.8.1",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "datasets-output.zip",
+  "artifact_files": [
+    "dataset.csv",
+    "result.json"
+  ]
+}

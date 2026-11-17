@@ -1,0 +1,40 @@
+{
+  "start_time": "2026-11-16T19:08:11.2367743\u002B00:00",
+  "end_time": "2026-11-16T19:08:11.3075701\u002B00:00",
+  "elapsed_milliseconds": 70.79,
+  "status": "published",
+  "job_id": "f6f64e39-3fe0-4d69-be8a-fb831090ac0b",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "f6f64e39-3fe0-4d69-be8a-fb831090ac0b",
+    "json": {
+      "job_id": "f6f64e39-3fe0-4d69-be8a-fb831090ac0b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "fetch_openml",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "data_id": 61,
+          "delay": 1,
+          "n_retries": 1
+        },
+        "allow_network": true
+      },
+      "request_timeout_seconds": 1800,
+      "output": {
+        "name": "datasets-fetch_openml.zip",
+        "description": "scikit-learn datasets operation: fetch_openml",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "fetch_openml"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

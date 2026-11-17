@@ -1,0 +1,81 @@
+{
+  "jobId": "561536b9-c9f6-497f-b90d-15dd77fff2d3",
+  "execution": {
+    "executionName": "spmrgmlcae3caj2-fd8gs",
+    "jobName": "spmrgmlcae3caj2",
+    "container": {
+      "hostname": "spmrgmlcae3caj2-fd8gs-qv2vc",
+      "replicaName": "spmrgmlcae3caj2-fd8gs-qv2vc",
+      "processId": 1
+    }
+  },
+  "package_type": "scikit-learn",
+  "algorithm_type": "make_spd_matrix",
+  "stats": {
+    "row_count": 15,
+    "column_count": 15,
+    "feature_count": 15,
+    "target_count": 0,
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8",
+      "feature_9",
+      "feature_10",
+      "feature_11",
+      "feature_12",
+      "feature_13",
+      "feature_14"
+    ],
+    "target_columns": [],
+    "missing_cell_count": 0,
+    "file_format": "csv",
+    "task_type": "datasets",
+    "source_kind": "generator"
+  },
+  "effective_params": {
+    "random_state": 42,
+    "n_dim": 15
+  },
+  "metadata": {
+    "dataset_name": "make_spd_matrix",
+    "sklearn_version": "1.9.1"
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-16T20:03:27.261338+00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "torch": "2.15.0",
+      "torch-geometric": "2.8.1",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "datasets-output.zip",
+  "artifact_files": [
+    "dataset.csv",
+    "result.json"
+  ]
+}

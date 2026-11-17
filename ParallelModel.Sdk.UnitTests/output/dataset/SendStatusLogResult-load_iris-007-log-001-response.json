@@ -1,0 +1,413 @@
+[
+  {
+    "timestamp": "2026-11-16T19:14:34.4843133\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4843533\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4844377\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4844446\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4844496\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4844521\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4844543\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4872752\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.003
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4873042\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating dataset source inputs",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4877231\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating dataset source inputs",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4877334\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4879215\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.4879271\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.7929921\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.305
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.7930243\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating sklearn.datasets.load_iris",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.7931105\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating sklearn.datasets.load_iris",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.7931318\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "executing sklearn.datasets.load_iris",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8037749\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "executing sklearn.datasets.load_iris",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.011
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8038083\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building dataset and target tables",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8048078\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building dataset and target tables",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8048331\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving dataset.csv",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8073074\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving dataset.csv",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8073263\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing validated dataset result",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8099971\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing validated dataset result",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.003
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8100144\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "packing datasets-output.zip",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8106075\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "packing datasets-output.zip",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.8106257\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading dataset and result archive",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9408761\u002B00:00",
+    "log": {
+      "event_type": "dataset_blob_uploaded",
+      "job_id": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "datasets-output.zip",
+      "archive_size_bytes": 1940,
+      "blob_record": {
+        "id": "e83c60f7-5ff9-4b6d-840c-8151bbaef8eb",
+        "name": "datasets-load_iris.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9419803\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading dataset and result archive",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.131
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9420043\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building validated dataset job result",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.942397\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building validated dataset job result",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9424073\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9424786\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9424861\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9428326\u002B00:00",
+    "log": {
+      "status": "result",
+      "job_id": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "execution": {
+        "executionName": "spmrgmlcae3caj2-9dkb7",
+        "jobName": "spmrgmlcae3caj2",
+        "container": {
+          "hostname": "spmrgmlcae3caj2-9dkb7-hdwdk",
+          "replicaName": "spmrgmlcae3caj2-9dkb7-hdwdk",
+          "processId": 1
+        }
+      },
+      "package_type": "scikit-learn",
+      "algorithm_type": "load_iris",
+      "result": {
+        "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+        "execution": {
+          "executionName": "spmrgmlcae3caj2-9dkb7",
+          "jobName": "spmrgmlcae3caj2",
+          "container": {
+            "hostname": "spmrgmlcae3caj2-9dkb7-hdwdk",
+            "replicaName": "spmrgmlcae3caj2-9dkb7-hdwdk",
+            "processId": 1
+          }
+        },
+        "package_type": "scikit-learn",
+        "algorithm_type": "load_iris",
+        "stats": {
+          "row_count": 150,
+          "column_count": 5,
+          "feature_count": 4,
+          "target_count": 1,
+          "feature_columns": [
+            "sepal length (cm)",
+            "sepal width (cm)",
+            "petal length (cm)",
+            "petal width (cm)"
+          ],
+          "target_columns": [
+            "target"
+          ],
+          "missing_cell_count": 0,
+          "file_format": "csv",
+          "task_type": "datasets",
+          "source_kind": "builtin"
+        },
+        "effective_params": {
+          "as_frame": true
+        },
+        "metadata": {
+          "dataset_name": "load_iris",
+          "sklearn_version": "1.9.1",
+          "description_excerpt": ".. _iris_dataset:\n\nIris plants dataset\n--------------------\n\n**Data Set Characteristics:**\n\n:Number of Instances: 150 (50 in each of three classes)\n:Number of Attributes: 4 numeric, predictive attributes and the class\n:Attribute Information:\n    - sepal length in cm\n    - sepal width in cm\n    - petal length in cm\n    - petal width in cm\n    - class:\n            - Iris-Setosa\n            - Iris-Versicolour\n            - Iris-Virginica\n\n:Summary Statistics:\n\n============== ==== ==== ======= =====",
+          "target_names": [
+            "setosa",
+            "versicolor",
+            "virginica"
+          ]
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-16T19:14:34.792718\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "torch": "2.15.0",
+            "torch-geometric": "2.8.1",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "datasets-output.zip",
+        "artifact_files": [
+          "dataset.csv",
+          "result.json"
+        ]
+      },
+      "elapsed_seconds": 0.454,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "e83c60f7-5ff9-4b6d-840c-8151bbaef8eb",
+        "name": "datasets-load_iris.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:14:34.9428454\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "elapsed_seconds": 0.0
+    }
+  }
+]

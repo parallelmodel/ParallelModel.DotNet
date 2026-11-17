@@ -1,0 +1,42 @@
+{
+  "start_time": "2026-11-16T19:49:36.3744538\u002B00:00",
+  "end_time": "2026-11-16T19:49:36.461528\u002B00:00",
+  "elapsed_milliseconds": 87.07,
+  "status": "published",
+  "job_id": "98f6280e-c045-4c1d-8a7c-23aa86953ca1",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "98f6280e-c045-4c1d-8a7c-23aa86953ca1",
+    "json": {
+      "job_id": "98f6280e-c045-4c1d-8a7c-23aa86953ca1",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_multilabel_classification",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "allow_unlabeled": false,
+          "n_classes": 4,
+          "n_features": 15,
+          "n_labels": 2,
+          "n_samples": 240,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-make_multilabel_classification.zip",
+        "description": "scikit-learn datasets operation: make_multilabel_classification",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "make_multilabel_classification"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

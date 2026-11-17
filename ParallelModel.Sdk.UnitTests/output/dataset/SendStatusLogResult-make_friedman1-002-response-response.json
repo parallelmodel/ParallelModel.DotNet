@@ -1,0 +1,40 @@
+{
+  "start_time": "2026-11-16T19:31:45.0236336\u002B00:00",
+  "end_time": "2026-11-16T19:31:45.0834481\u002B00:00",
+  "elapsed_milliseconds": 59.81,
+  "status": "published",
+  "job_id": "8d1d05d5-a7c7-40e2-880b-e7a46b8a8f09",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "8d1d05d5-a7c7-40e2-880b-e7a46b8a8f09",
+    "json": {
+      "job_id": "8d1d05d5-a7c7-40e2-880b-e7a46b8a8f09",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_friedman1",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "n_features": 10,
+          "n_samples": 240,
+          "noise": 0.15,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-make_friedman1.zip",
+        "description": "scikit-learn datasets operation: make_friedman1",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "make_friedman1"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

@@ -1,0 +1,415 @@
+[
+  {
+    "timestamp": "2026-11-16T19:12:55.2533211\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2533766\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.253407\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2534826\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.253489\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2534923\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2534943\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2564382\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.003
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.256461\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating dataset source inputs",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2572727\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating dataset source inputs",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2572893\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2572972\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.2572996\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5791104\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.322
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.579148\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating sklearn.datasets.load_diabetes",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5792425\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating sklearn.datasets.load_diabetes",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5792487\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "executing sklearn.datasets.load_diabetes",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5971955\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "executing sklearn.datasets.load_diabetes",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.018
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5972409\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building dataset and target tables",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5980833\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building dataset and target tables",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.5981109\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving dataset.csv",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.6068199\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving dataset.csv",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.009
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.6068429\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing validated dataset result",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.6086934\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing validated dataset result",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.6087119\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "packing datasets-output.zip",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.6122412\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "packing datasets-output.zip",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.004
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.6122606\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading dataset and result archive",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7870713\u002B00:00",
+    "log": {
+      "event_type": "dataset_blob_uploaded",
+      "job_id": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "datasets-output.zip",
+      "archive_size_bytes": 23491,
+      "blob_record": {
+        "id": "35c2e4b3-33e4-4669-af38-7b57b6ecc245",
+        "name": "datasets-load_diabetes.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7879961\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading dataset and result archive",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.176
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7880117\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building validated dataset job result",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7883343\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building validated dataset job result",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7883442\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7884458\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7884513\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7887346\u002B00:00",
+    "log": {
+      "status": "result",
+      "job_id": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "execution": {
+        "executionName": "spmrgmlcae3caj2-gt5rv",
+        "jobName": "spmrgmlcae3caj2",
+        "container": {
+          "hostname": "spmrgmlcae3caj2-gt5rv-4xpgv",
+          "replicaName": "spmrgmlcae3caj2-gt5rv-4xpgv",
+          "processId": 1
+        }
+      },
+      "package_type": "scikit-learn",
+      "algorithm_type": "load_diabetes",
+      "result": {
+        "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+        "execution": {
+          "executionName": "spmrgmlcae3caj2-gt5rv",
+          "jobName": "spmrgmlcae3caj2",
+          "container": {
+            "hostname": "spmrgmlcae3caj2-gt5rv-4xpgv",
+            "replicaName": "spmrgmlcae3caj2-gt5rv-4xpgv",
+            "processId": 1
+          }
+        },
+        "package_type": "scikit-learn",
+        "algorithm_type": "load_diabetes",
+        "stats": {
+          "row_count": 442,
+          "column_count": 11,
+          "feature_count": 10,
+          "target_count": 1,
+          "feature_columns": [
+            "age",
+            "sex",
+            "bmi",
+            "bp",
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "target_columns": [
+            "target"
+          ],
+          "missing_cell_count": 0,
+          "file_format": "csv",
+          "task_type": "datasets",
+          "source_kind": "builtin"
+        },
+        "effective_params": {
+          "scaled": true,
+          "as_frame": true
+        },
+        "metadata": {
+          "dataset_name": "load_diabetes",
+          "sklearn_version": "1.9.1",
+          "description_excerpt": ".. _diabetes_dataset:\n\nDiabetes dataset\n----------------\n\nTen baseline variables, age, sex, body mass index, average blood\npressure, and six blood serum measurements were obtained for each of n =\n442 diabetes patients, as well as the response of interest, a\nquantitative measure of disease progression one year after baseline.\n\n**Data Set Characteristics:**\n\n:Number of Instances: 442\n\n:Number of Attributes: First 10 columns are numeric predictive values\n\n:Target: Column 11 is a quantitative measur"
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-16T19:12:55.578812\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "torch": "2.15.0",
+            "torch-geometric": "2.8.1",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "datasets-output.zip",
+        "artifact_files": [
+          "dataset.csv",
+          "result.json"
+        ]
+      },
+      "elapsed_seconds": 0.531,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "35c2e4b3-33e4-4669-af38-7b57b6ecc245",
+        "name": "datasets-load_diabetes.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:12:55.7887468\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "3cbaf611-6f5b-43d4-97f2-07e83c6b17b7",
+      "elapsed_seconds": 0.0
+    }
+  }
+]

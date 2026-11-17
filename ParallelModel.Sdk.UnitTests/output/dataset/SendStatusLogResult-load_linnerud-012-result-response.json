@@ -1,0 +1,78 @@
+{
+  "jobId": "49777609-d61d-4e98-a339-9624a49925bc",
+  "execution": {
+    "executionName": "spmrgmlcae3caj2-x2zj6",
+    "jobName": "spmrgmlcae3caj2",
+    "container": {
+      "hostname": "spmrgmlcae3caj2-x2zj6-tchm6",
+      "replicaName": "spmrgmlcae3caj2-x2zj6-tchm6",
+      "processId": 1
+    }
+  },
+  "package_type": "scikit-learn",
+  "algorithm_type": "load_linnerud",
+  "stats": {
+    "row_count": 20,
+    "column_count": 6,
+    "feature_count": 3,
+    "target_count": 3,
+    "feature_columns": [
+      "Chins",
+      "Situps",
+      "Jumps"
+    ],
+    "target_columns": [
+      "Weight",
+      "Waist",
+      "Pulse"
+    ],
+    "missing_cell_count": 0,
+    "file_format": "csv",
+    "task_type": "datasets",
+    "source_kind": "builtin"
+  },
+  "effective_params": {
+    "as_frame": true
+  },
+  "metadata": {
+    "dataset_name": "load_linnerud",
+    "sklearn_version": "1.9.1",
+    "description_excerpt": ".. _linnerrud_dataset:\n\nLinnerrud dataset\n-----------------\n\n**Data Set Characteristics:**\n\n:Number of Instances: 20\n:Number of Attributes: 3\n:Missing Attribute Values: None\n\nThe Linnerud dataset is a multi-output regression dataset. It consists of three\nexercise (data) and three physiological (target) variables collected from\ntwenty middle-aged men in a fitness club:\n\n- *physiological* - CSV containing 20 observations on 3 physiological variables:\n   Weight, Waist and Pulse.\n- *exercise* - CSV ",
+    "target_names": [
+      "Weight",
+      "Waist",
+      "Pulse"
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-16T19:16:21.481804\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "torch": "2.15.0",
+      "torch-geometric": "2.8.1",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "datasets-output.zip",
+  "artifact_files": [
+    "dataset.csv",
+    "result.json"
+  ]
+}

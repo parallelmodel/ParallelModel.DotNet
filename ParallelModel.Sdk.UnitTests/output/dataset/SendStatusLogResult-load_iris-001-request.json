@@ -1,0 +1,18 @@
+{
+  "input": {
+    "algorithm_type": "load_iris",
+    "package_type": "scikit-learn",
+    "algorithm_params": {}
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-load_iris.zip",
+    "description": "scikit-learn datasets operation: load_iris",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "load_iris"
+    ]
+  }
+}

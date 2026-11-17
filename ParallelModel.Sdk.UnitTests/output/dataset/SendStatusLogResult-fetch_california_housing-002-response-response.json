@@ -1,0 +1,39 @@
+{
+  "start_time": "2026-11-16T19:06:31.3109663\u002B00:00",
+  "end_time": "2026-11-16T19:06:31.3780111\u002B00:00",
+  "elapsed_milliseconds": 67.04,
+  "status": "published",
+  "job_id": "2b156df3-538e-4fa1-9413-3345f1e85c21",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "2b156df3-538e-4fa1-9413-3345f1e85c21",
+    "json": {
+      "job_id": "2b156df3-538e-4fa1-9413-3345f1e85c21",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "fetch_california_housing",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "delay": 1,
+          "n_retries": 1
+        },
+        "allow_network": true
+      },
+      "request_timeout_seconds": 1800,
+      "output": {
+        "name": "datasets-fetch_california_housing.zip",
+        "description": "scikit-learn datasets operation: fetch_california_housing",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "fetch_california_housing"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

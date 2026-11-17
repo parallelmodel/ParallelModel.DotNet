@@ -1,0 +1,18 @@
+{
+  "input": {
+    "algorithm_type": "load_breast_cancer",
+    "package_type": "scikit-learn",
+    "algorithm_params": {}
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-load_breast_cancer.zip",
+    "description": "scikit-learn datasets operation: load_breast_cancer",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "load_breast_cancer"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "start_time": "2026-11-16T19:54:32.8048656\u002B00:00",
+  "end_time": "2026-11-16T19:54:32.8776582\u002B00:00",
+  "elapsed_milliseconds": 72.79,
+  "status": "published",
+  "job_id": "d6a075f7-223c-480e-ad66-7ad8cfb2c9ab",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "d6a075f7-223c-480e-ad66-7ad8cfb2c9ab",
+    "json": {
+      "job_id": "d6a075f7-223c-480e-ad66-7ad8cfb2c9ab",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_sparse_coded_signal",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "n_components": 25,
+          "n_features": 15,
+          "n_nonzero_coefs": 4,
+          "n_samples": 120,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-make_sparse_coded_signal.zip",
+        "description": "scikit-learn datasets operation: make_sparse_coded_signal",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "make_sparse_coded_signal"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-16T19:06:19.0792493\u002B00:00",
+  "end_time": "2026-11-16T19:06:25.0064592\u002B00:00",
+  "elapsed_milliseconds": 5927.13,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "effaaec7-a7d4-4b16-81f4-9e476ccc2298",
+  "uploaded_blob_id": "db01f9b2-7cc5-4635-9385-580c93a18859",
+  "filename": "4f6108fa-1ccc-423e-816b-33226b5af7bc.npz",
+  "source_path": "dataset.npz",
+  "source_format": "npz",
+  "size_bytes": 4621473,
+  "upload_status_code": 200
+}

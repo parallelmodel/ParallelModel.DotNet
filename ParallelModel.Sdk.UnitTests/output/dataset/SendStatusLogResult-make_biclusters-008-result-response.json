@@ -1,0 +1,97 @@
+{
+  "jobId": "fa310d62-05d3-4583-9b15-345e0492ceff",
+  "execution": {
+    "executionName": "spmrgmlcae3caj2-59728",
+    "jobName": "spmrgmlcae3caj2",
+    "container": {
+      "hostname": "spmrgmlcae3caj2-59728-k2zpc",
+      "replicaName": "spmrgmlcae3caj2-59728-k2zpc",
+      "processId": 1
+    }
+  },
+  "package_type": "scikit-learn",
+  "algorithm_type": "make_biclusters",
+  "stats": {
+    "row_count": 80,
+    "column_count": 24,
+    "feature_count": 24,
+    "target_count": 0,
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8",
+      "feature_9",
+      "feature_10",
+      "feature_11",
+      "feature_12",
+      "feature_13",
+      "feature_14",
+      "feature_15",
+      "feature_16",
+      "feature_17",
+      "feature_18",
+      "feature_19",
+      "feature_20",
+      "feature_21",
+      "feature_22",
+      "feature_23"
+    ],
+    "target_columns": [],
+    "missing_cell_count": 0,
+    "file_format": "csv",
+    "task_type": "datasets",
+    "source_kind": "generator"
+  },
+  "effective_params": {
+    "random_state": 42,
+    "noise": 0.15,
+    "shape": [
+      80,
+      24
+    ],
+    "n_clusters": 4
+  },
+  "metadata": {
+    "dataset_name": "make_biclusters",
+    "sklearn_version": "1.9.1"
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-16T19:21:37.522086\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "torch": "2.15.0",
+      "torch-geometric": "2.8.1",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "datasets-output.zip",
+  "artifact_files": [
+    "dataset.csv",
+    "result.json",
+    "row_clusters.csv",
+    "column_clusters.csv"
+  ]
+}

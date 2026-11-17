@@ -1,0 +1,408 @@
+[
+  {
+    "timestamp": "2026-11-16T19:54:15.9386534\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.938686\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9387055\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9387752\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9387836\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9387957\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9388003\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.940999\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9410141\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating dataset source inputs",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9422421\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating dataset source inputs",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9422544\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9423684\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:15.9423739\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.2963954\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.354
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.2964251\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating sklearn.datasets.make_s_curve",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.2965505\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating sklearn.datasets.make_s_curve",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.2967313\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "executing sklearn.datasets.make_s_curve",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.2975739\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "executing sklearn.datasets.make_s_curve",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.297597\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building dataset and target tables",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3075289\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building dataset and target tables",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3075549\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving dataset.csv",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3120687\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving dataset.csv",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.005
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3120966\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing validated dataset result",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3132458\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing validated dataset result",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.313258\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "packing datasets-output.zip",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3144705\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "packing datasets-output.zip",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.3144827\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading dataset and result archive",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5318526\u002B00:00",
+    "log": {
+      "event_type": "dataset_blob_uploaded",
+      "job_id": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "datasets-output.zip",
+      "archive_size_bytes": 10228,
+      "blob_record": {
+        "id": "d46d8035-4520-4ef1-aede-facaa6866cc2",
+        "name": "datasets-make_s_curve.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5330353\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading dataset and result archive",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.218
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5330483\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building validated dataset job result",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5338161\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building validated dataset job result",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5338257\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5340228\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5340325\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5343629\u002B00:00",
+    "log": {
+      "status": "result",
+      "job_id": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "execution": {
+        "executionName": "spmrgmlcae3caj2-t4kl6",
+        "jobName": "spmrgmlcae3caj2",
+        "container": {
+          "hostname": "spmrgmlcae3caj2-t4kl6-cc6c9",
+          "replicaName": "spmrgmlcae3caj2-t4kl6-cc6c9",
+          "processId": 1
+        }
+      },
+      "package_type": "scikit-learn",
+      "algorithm_type": "make_s_curve",
+      "result": {
+        "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+        "execution": {
+          "executionName": "spmrgmlcae3caj2-t4kl6",
+          "jobName": "spmrgmlcae3caj2",
+          "container": {
+            "hostname": "spmrgmlcae3caj2-t4kl6-cc6c9",
+            "replicaName": "spmrgmlcae3caj2-t4kl6-cc6c9",
+            "processId": 1
+          }
+        },
+        "package_type": "scikit-learn",
+        "algorithm_type": "make_s_curve",
+        "stats": {
+          "row_count": 240,
+          "column_count": 4,
+          "feature_count": 3,
+          "target_count": 1,
+          "feature_columns": [
+            "feature_0",
+            "feature_1",
+            "feature_2"
+          ],
+          "target_columns": [
+            "target"
+          ],
+          "missing_cell_count": 0,
+          "file_format": "csv",
+          "task_type": "datasets",
+          "source_kind": "generator"
+        },
+        "effective_params": {
+          "n_samples": 240,
+          "random_state": 42,
+          "noise": 0.05
+        },
+        "metadata": {
+          "dataset_name": "make_s_curve",
+          "sklearn_version": "1.9.1"
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-16T19:54:16.296138\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "torch": "2.15.0",
+            "torch-geometric": "2.8.1",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "datasets-output.zip",
+        "artifact_files": [
+          "dataset.csv",
+          "result.json"
+        ]
+      },
+      "elapsed_seconds": 0.591,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "d46d8035-4520-4ef1-aede-facaa6866cc2",
+        "name": "datasets-make_s_curve.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:54:16.5343821\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "4b3760eb-1474-47df-8817-dec18b98a86c",
+      "elapsed_seconds": 0.0
+    }
+  }
+]

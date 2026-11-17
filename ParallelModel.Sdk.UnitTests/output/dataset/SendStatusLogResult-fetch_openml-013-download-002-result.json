@@ -1,0 +1,78 @@
+{
+  "jobId": "f6f64e39-3fe0-4d69-be8a-fb831090ac0b",
+  "execution": {
+    "executionName": "spmrgmlcae3caj2-84dwb",
+    "jobName": "spmrgmlcae3caj2",
+    "container": {
+      "hostname": "spmrgmlcae3caj2-84dwb-nhz8q",
+      "replicaName": "spmrgmlcae3caj2-84dwb-nhz8q",
+      "processId": 1
+    }
+  },
+  "package_type": "scikit-learn",
+  "algorithm_type": "fetch_openml",
+  "stats": {
+    "row_count": 150,
+    "column_count": 5,
+    "feature_count": 4,
+    "target_count": 1,
+    "feature_columns": [
+      "sepallength",
+      "sepalwidth",
+      "petallength",
+      "petalwidth"
+    ],
+    "target_columns": [
+      "target"
+    ],
+    "missing_cell_count": 0,
+    "file_format": "csv",
+    "task_type": "datasets",
+    "source_kind": "network"
+  },
+  "effective_params": {
+    "data_id": 61,
+    "n_retries": 1,
+    "delay": 1.0,
+    "as_frame": true
+  },
+  "metadata": {
+    "dataset_name": "fetch_openml",
+    "sklearn_version": "1.9.1",
+    "description_excerpt": "**Author**: R.A. Fisher  \n**Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Iris) - 1936 - Donated by Michael Marshall  \n**Please cite**:   \n\n**Iris Plants Database**  \nThis is perhaps the best known database to be found in the pattern recognition literature.  Fisher's paper is a classic in the field and is referenced frequently to this day.  (See Duda & Hart, for example.)  The data set contains 3 classes of 50 instances each, where each class refers to a type of iris plant.  One class ",
+    "target_names": [
+      "class"
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-16T19:09:34.534662+00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "torch": "2.15.0",
+      "torch-geometric": "2.8.1",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "datasets-output.zip",
+  "artifact_files": [
+    "dataset.csv",
+    "result.json"
+  ]
+}

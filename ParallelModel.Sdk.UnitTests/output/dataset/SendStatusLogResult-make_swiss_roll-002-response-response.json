@@ -1,0 +1,39 @@
+{
+  "start_time": "2026-11-16T20:04:02.6376052\u002B00:00",
+  "end_time": "2026-11-16T20:04:02.7173526\u002B00:00",
+  "elapsed_milliseconds": 79.75,
+  "status": "published",
+  "job_id": "d99334b4-30ff-445e-a0f0-f1e2cfe2e0b4",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "d99334b4-30ff-445e-a0f0-f1e2cfe2e0b4",
+    "json": {
+      "job_id": "d99334b4-30ff-445e-a0f0-f1e2cfe2e0b4",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_swiss_roll",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "n_samples": 240,
+          "noise": 0.05,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-make_swiss_roll.zip",
+        "description": "scikit-learn datasets operation: make_swiss_roll",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "make_swiss_roll"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

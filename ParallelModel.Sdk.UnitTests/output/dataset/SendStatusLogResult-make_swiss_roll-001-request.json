@@ -1,0 +1,22 @@
+{
+  "input": {
+    "algorithm_type": "make_swiss_roll",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "n_samples": 240,
+      "noise": 0.05,
+      "random_state": 42
+    }
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-make_swiss_roll.zip",
+    "description": "scikit-learn datasets operation: make_swiss_roll",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "make_swiss_roll"
+    ]
+  }
+}

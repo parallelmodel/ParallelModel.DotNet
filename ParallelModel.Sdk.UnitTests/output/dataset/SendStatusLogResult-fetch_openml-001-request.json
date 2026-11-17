@@ -1,0 +1,23 @@
+{
+  "input": {
+    "algorithm_type": "fetch_openml",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "data_id": 61,
+      "delay": 1,
+      "n_retries": 1
+    },
+    "allow_network": true
+  },
+  "request_timeout_seconds": 1800,
+  "output": {
+    "name": "datasets-fetch_openml.zip",
+    "description": "scikit-learn datasets operation: fetch_openml",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "fetch_openml"
+    ]
+  }
+}

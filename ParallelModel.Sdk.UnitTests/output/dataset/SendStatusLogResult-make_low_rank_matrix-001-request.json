@@ -1,0 +1,24 @@
+{
+  "input": {
+    "algorithm_type": "make_low_rank_matrix",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "effective_rank": 5,
+      "n_features": 12,
+      "n_samples": 180,
+      "random_state": 42,
+      "tail_strength": 0.1
+    }
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-make_low_rank_matrix.zip",
+    "description": "scikit-learn datasets operation: make_low_rank_matrix",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "make_low_rank_matrix"
+    ]
+  }
+}

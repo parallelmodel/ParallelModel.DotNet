@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-16T19:52:52.3126525\u002B00:00",
+  "end_time": "2026-11-16T19:52:53.1055793\u002B00:00",
+  "elapsed_milliseconds": 792.92,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "3d45501b-3692-4faf-bbb7-0a373b824745",
+  "uploaded_blob_id": "e5c810b1-c8ac-4e8a-aca8-4bec474e9958",
+  "filename": "341fcd25-0726-4364-b14e-8466797a1e4c.csv",
+  "source_path": "coefficients.csv",
+  "source_format": "csv",
+  "size_bytes": 139,
+  "upload_status_code": 200
+}

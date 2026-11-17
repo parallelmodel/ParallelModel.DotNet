@@ -1,0 +1,35 @@
+{
+  "start_time": "2026-11-16T19:18:36.7099231\u002B00:00",
+  "end_time": "2026-11-16T19:18:36.9338435\u002B00:00",
+  "elapsed_milliseconds": 223.92,
+  "status": "published",
+  "job_id": "28e0920d-16fd-4725-9f93-af339bdb6702",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "28e0920d-16fd-4725-9f93-af339bdb6702",
+    "json": {
+      "job_id": "28e0920d-16fd-4725-9f93-af339bdb6702",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "load_wine",
+        "package_type": "scikit-learn",
+        "algorithm_params": {}
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-load_wine.zip",
+        "description": "scikit-learn datasets operation: load_wine",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "load_wine"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

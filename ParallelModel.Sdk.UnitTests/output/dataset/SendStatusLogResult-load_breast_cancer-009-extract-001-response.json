@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-16T19:11:29.9141495\u002B00:00",
+  "end_time": "2026-11-16T19:11:30.7489232\u002B00:00",
+  "elapsed_milliseconds": 834.76,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "68b1047c-0fcc-4be2-ad93-779bef7c3454",
+  "uploaded_blob_id": "1c4bdce1-c179-4693-8d9a-d7f7b2390154",
+  "filename": "0308ddc0-6372-4069-abdb-b7d25439823b.csv",
+  "source_path": "dataset.csv",
+  "source_format": "csv",
+  "size_bytes": 121385,
+  "upload_status_code": 200
+}

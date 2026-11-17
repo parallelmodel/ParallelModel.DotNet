@@ -1,0 +1,35 @@
+{
+  "start_time": "2026-11-16T19:13:15.7031516\u002B00:00",
+  "end_time": "2026-11-16T19:13:15.7812153\u002B00:00",
+  "elapsed_milliseconds": 78.06,
+  "status": "published",
+  "job_id": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+    "json": {
+      "job_id": "9ef0ca6a-c39d-4a77-8e6e-bda0bdafc35b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "load_iris",
+        "package_type": "scikit-learn",
+        "algorithm_params": {}
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "datasets-load_iris.zip",
+        "description": "scikit-learn datasets operation: load_iris",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "datasets",
+          "load_iris"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

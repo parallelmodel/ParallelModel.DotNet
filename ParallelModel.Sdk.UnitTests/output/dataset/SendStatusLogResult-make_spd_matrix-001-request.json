@@ -1,0 +1,21 @@
+{
+  "input": {
+    "algorithm_type": "make_spd_matrix",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "n_dim": 15,
+      "random_state": 42
+    }
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-make_spd_matrix.zip",
+    "description": "scikit-learn datasets operation: make_spd_matrix",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "make_spd_matrix"
+    ]
+  }
+}

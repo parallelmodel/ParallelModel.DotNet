@@ -1,0 +1,22 @@
+{
+  "input": {
+    "algorithm_type": "make_friedman2",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "n_samples": 240,
+      "noise": 0.15,
+      "random_state": 42
+    }
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-make_friedman2.zip",
+    "description": "scikit-learn datasets operation: make_friedman2",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "make_friedman2"
+    ]
+  }
+}

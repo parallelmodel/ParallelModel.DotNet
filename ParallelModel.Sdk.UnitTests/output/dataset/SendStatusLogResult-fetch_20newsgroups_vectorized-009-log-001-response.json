@@ -1,0 +1,291 @@
+[
+  {
+    "timestamp": "2026-11-16T19:05:15.8577097\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.857749\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8577696\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8577725\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8577746\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8578465\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8578554\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8606512\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.003
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8606757\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating dataset source inputs",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.861131\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating dataset source inputs",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8611407\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8612811\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:15.8613037\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:16.2185425\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.357
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:16.2186344\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating sklearn.datasets.fetch_20newsgroups_vectorized",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:16.2187581\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating sklearn.datasets.fetch_20newsgroups_vectorized",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:16.2187687\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "executing sklearn.datasets.fetch_20newsgroups_vectorized",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:52.1909145\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "executing sklearn.datasets.fetch_20newsgroups_vectorized",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 35.972
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:52.1909507\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving full sparse dataset.npz",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:53.684411\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving full sparse dataset.npz",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 1.493
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:53.6844425\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing validated dataset result",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:53.6972935\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing validated dataset result",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.013
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:53.6973403\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "packing datasets-output.zip",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.0557985\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "packing datasets-output.zip",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.358
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.0616502\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading dataset and result archive",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.864245\u002B00:00",
+    "log": {
+      "event_type": "dataset_blob_uploaded",
+      "job_id": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "datasets-output.zip",
+      "archive_size_bytes": 4957453,
+      "blob_record": {
+        "id": "effaaec7-a7d4-4b16-81f4-9e476ccc2298",
+        "name": "datasets-fetch_20newsgroups_vectorized.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.8682947\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading dataset and result archive",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.807
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.8683451\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building validated dataset job result",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.8684228\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building validated dataset job result",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.8684503\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.8741462\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.005
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.8741828\u002B00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T19:05:54.90123\u002B00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "b09682c1-742f-4b2c-8c7f-3481cc14c588",
+      "elapsed_seconds": 0.019
+    }
+  }
+]

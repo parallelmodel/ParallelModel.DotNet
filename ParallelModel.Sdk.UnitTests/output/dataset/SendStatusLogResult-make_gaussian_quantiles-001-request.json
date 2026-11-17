@@ -1,0 +1,23 @@
+{
+  "input": {
+    "algorithm_type": "make_gaussian_quantiles",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "n_classes": 3,
+      "n_features": 3,
+      "n_samples": 240,
+      "random_state": 42
+    }
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "datasets-make_gaussian_quantiles.zip",
+    "description": "scikit-learn datasets operation: make_gaussian_quantiles",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "datasets",
+      "make_gaussian_quantiles"
+    ]
+  }
+}
