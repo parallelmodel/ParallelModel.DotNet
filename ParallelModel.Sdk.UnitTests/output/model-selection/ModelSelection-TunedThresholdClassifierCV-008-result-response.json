@@ -1,0 +1,87 @@
+{
+  "jobId": "42a74825-143d-4f22-b667-d91ea38c878a",
+  "execution": {
+    "executionName": "spmrgmlcae3caj4-hj26t",
+    "jobName": "spmrgmlcae3caj4",
+    "container": {
+      "hostname": "spmrgmlcae3caj4-hj26t-g4nnk",
+      "replicaName": "spmrgmlcae3caj4-hj26t-g4nnk",
+      "processId": 1
+    }
+  },
+  "algorithm_type": "TunedThresholdClassifierCV",
+  "stats": {
+    "row_count": 180,
+    "column_count": 9,
+    "feature_count": 8,
+    "training_row_count": 180,
+    "test_row_count": 0,
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "target_columns": [
+      "target"
+    ],
+    "file_format": "csv",
+    "task_type": "classification",
+    "metrics": {
+      "artifact_count": 0
+    }
+  },
+  "effective_params": {
+    "estimator": {
+      "type": "LogisticRegression",
+      "params": {
+        "max_iter": 300
+      }
+    },
+    "cv": 3,
+    "n_jobs": 1,
+    "response_method": "predict_proba",
+    "thresholds": 10,
+    "store_cv_results": false
+  },
+  "learned": {
+    "estimator": "LogisticRegression",
+    "threshold": 0.4453231774325767,
+    "best_score": 0.9110920007966664
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-17T10:59:02.618831\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "model-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "result.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "error_type": "ParallelModel.Sdk.Exceptions.ParallelModelServerException",
+  "status_code": 500,
+  "error_code": null,
+  "detail": null,
+  "trace_id": null,
+  "request_id": null,
+  "validation_errors": {},
+  "retry_after": null
+}

@@ -1,0 +1,32 @@
+{
+  "input": {
+    "input_blob_id": "8dee2d68-efbc-4132-96b3-0ef872494966",
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4"
+    ],
+    "file_format": "csv",
+    "algorithm_type": "LeavePOut",
+    "algorithm_params": {
+      "p": 2
+    },
+    "evaluation": null,
+    "generate_graphs": false,
+    "target_column": "target"
+  },
+  "output": {
+    "name": "model-selection-LeavePOut.zip",
+    "description": "Integration test for LeavePOut",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "model-selection",
+      "integration-tests",
+      "LeavePOut"
+    ]
+  },
+  "request_timeout_seconds": 300
+}

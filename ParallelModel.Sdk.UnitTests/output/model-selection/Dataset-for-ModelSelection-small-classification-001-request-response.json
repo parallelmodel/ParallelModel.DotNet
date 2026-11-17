@@ -1,0 +1,29 @@
+{
+  "input": {
+    "algorithm_type": "make_classification",
+    "package_type": "scikit-learn",
+    "algorithm_params": {
+      "flip_y": 0,
+      "n_classes": 2,
+      "n_clusters_per_class": 1,
+      "n_features": 5,
+      "n_informative": 3,
+      "n_redundant": 0,
+      "n_repeated": 0,
+      "n_samples": 16,
+      "random_state": 42
+    }
+  },
+  "request_timeout_seconds": 300,
+  "output": {
+    "name": "model-selection-small-classification.zip",
+    "description": "Generated for ML/ModelSelection integration tests: small-classification",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "model-selection",
+      "integration-tests",
+      "small-classification"
+    ]
+  }
+}

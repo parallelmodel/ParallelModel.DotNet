@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-17T11:13:26.3893593+00:00",
+  "end_time": "2026-11-17T11:13:27.2525102+00:00",
+  "elapsed_milliseconds": 863.14,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "a189ca5e-f05a-4c84-88ca-23558cc9f1e7",
+  "uploaded_blob_id": "a1baf79d-f5b1-4348-957d-ac723cfd5da8",
+  "filename": "719f75c5-28eb-47c3-8b9e-98c56681d12e.csv",
+  "source_path": "fold_assignments.csv",
+  "source_format": "csv",
+  "size_bytes": 5992,
+  "upload_status_code": 200
+}

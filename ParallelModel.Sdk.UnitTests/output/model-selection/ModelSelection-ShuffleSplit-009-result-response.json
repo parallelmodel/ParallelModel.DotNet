@@ -1,0 +1,98 @@
+{
+  "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+  "execution": {
+    "executionName": "spmrgmlcae3caj4-7zpbv",
+    "jobName": "spmrgmlcae3caj4",
+    "container": {
+      "hostname": "spmrgmlcae3caj4-7zpbv-ghlrn",
+      "replicaName": "spmrgmlcae3caj4-7zpbv-ghlrn",
+      "processId": 1
+    }
+  },
+  "algorithm_type": "ShuffleSplit",
+  "stats": {
+    "row_count": 180,
+    "column_count": 9,
+    "feature_count": 8,
+    "training_row_count": 135,
+    "test_row_count": 45,
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "target_columns": [
+      "target"
+    ],
+    "file_format": "csv",
+    "task_type": "split",
+    "metrics": {
+      "artifact_count": 7
+    }
+  },
+  "effective_params": {
+    "n_splits": 3,
+    "test_size": 0.25,
+    "random_state": 42
+  },
+  "learned": {
+    "fold_count": 3,
+    "fold_sizes": [
+      {
+        "train": 135,
+        "test": 45
+      },
+      {
+        "train": 135,
+        "test": 45
+      },
+      {
+        "train": 135,
+        "test": 45
+      }
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-17T10:45:44.633600\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "model-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "result.json",
+    "fold_assignments.csv",
+    "folds/fold_001_train.csv",
+    "folds/fold_001_test.csv",
+    "folds/fold_002_train.csv",
+    "folds/fold_002_test.csv",
+    "folds/fold_003_train.csv",
+    "folds/fold_003_test.csv"
+  ]
+}

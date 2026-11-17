@@ -1,0 +1,67 @@
+{
+  "start_time": "2026-11-17T12:29:51.7217027+00:00",
+  "end_time": "2026-11-17T12:29:51.864907+00:00",
+  "elapsed_milliseconds": 143.2,
+  "status": "published",
+  "job_id": "71fbda38-4994-46ca-ae96-73ed35f878e0",
+  "topic": "pm.topic.ml.modelselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "71fbda38-4994-46ca-ae96-73ed35f878e0",
+    "json": {
+      "job_id": "71fbda38-4994-46ca-ae96-73ed35f878e0",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "f541ef06-31d0-4755-b118-de7963ad46ff",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "algorithm_type": "LearningCurveDisplay",
+        "algorithm_params": {
+          "estimator": {
+            "type": "LogisticRegression",
+            "params": {
+              "max_iter": 300
+            }
+          },
+          "cv": 3,
+          "n_jobs": 1,
+          "train_sizes": [
+            0.5,
+            0.75,
+            1
+          ],
+          "shuffle": true,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "model-selection-LearningCurveDisplay.zip",
+        "description": "Integration test for LearningCurveDisplay",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "LearningCurveDisplay"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target",
+      "evaluation": null,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.modelselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

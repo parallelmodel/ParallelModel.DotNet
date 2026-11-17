@@ -1,0 +1,61 @@
+{
+  "start_time": "2026-11-17T11:03:26.1637001+00:00",
+  "end_time": "2026-11-17T11:03:26.2913951+00:00",
+  "elapsed_milliseconds": 127.69,
+  "status": "published",
+  "job_id": "a90955a2-e2c3-47a6-9a4c-3ca856fe3727",
+  "topic": "pm.topic.ml.modelselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "a90955a2-e2c3-47a6-9a4c-3ca856fe3727",
+    "json": {
+      "job_id": "a90955a2-e2c3-47a6-9a4c-3ca856fe3727",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "ecc42395-d478-4ea3-a924-ca4412289868",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "algorithm_type": "ParameterSampler",
+        "algorithm_params": {
+          "param_distributions": {
+            "C": [
+              0.1,
+              1,
+              10
+            ]
+          },
+          "n_iter": 2,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "model-selection-ParameterSampler.zip",
+        "description": "Integration test for ParameterSampler",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "ParameterSampler"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target",
+      "evaluation": null,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.modelselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

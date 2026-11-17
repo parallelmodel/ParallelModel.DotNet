@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-17T12:30:42.2424094+00:00",
+  "end_time": "2026-11-17T12:30:43.0894848+00:00",
+  "elapsed_milliseconds": 847.06,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "450c60c1-4556-4627-85a2-c7a784937c9a",
+  "uploaded_blob_id": "484b6c3d-eaa8-4275-8dcc-65c80fb1ad46",
+  "filename": "98365785-bdae-4f97-b071-f7566f7a74d8.csv",
+  "source_path": "learning_curve.csv",
+  "source_format": "csv",
+  "size_bytes": 320,
+  "upload_status_code": 200
+}

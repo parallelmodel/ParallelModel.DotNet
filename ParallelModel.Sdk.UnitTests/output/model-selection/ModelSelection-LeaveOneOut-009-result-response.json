@@ -1,0 +1,169 @@
+{
+  "jobId": "b6e44f53-5ac6-42c5-b4b8-dd0a41d83d81",
+  "execution": {
+    "executionName": "spmrgmlcae3caj4-25ssp",
+    "jobName": "spmrgmlcae3caj4",
+    "container": {
+      "hostname": "spmrgmlcae3caj4-25ssp-ql7b5",
+      "replicaName": "spmrgmlcae3caj4-25ssp-ql7b5",
+      "processId": 1
+    }
+  },
+  "algorithm_type": "LeaveOneOut",
+  "stats": {
+    "row_count": 16,
+    "column_count": 6,
+    "feature_count": 5,
+    "training_row_count": 15,
+    "test_row_count": 1,
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4"
+    ],
+    "target_columns": [
+      "target"
+    ],
+    "file_format": "csv",
+    "task_type": "split",
+    "metrics": {
+      "artifact_count": 33
+    }
+  },
+  "effective_params": {},
+  "learned": {
+    "fold_count": 16,
+    "fold_sizes": [
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      },
+      {
+        "train": 15,
+        "test": 1
+      }
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-17T11:25:25.040812\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "model-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "result.json",
+    "fold_assignments.csv",
+    "folds/fold_001_train.csv",
+    "folds/fold_001_test.csv",
+    "folds/fold_002_train.csv",
+    "folds/fold_002_test.csv",
+    "folds/fold_003_train.csv",
+    "folds/fold_003_test.csv",
+    "folds/fold_004_train.csv",
+    "folds/fold_004_test.csv",
+    "folds/fold_005_train.csv",
+    "folds/fold_005_test.csv",
+    "folds/fold_006_train.csv",
+    "folds/fold_006_test.csv",
+    "folds/fold_007_train.csv",
+    "folds/fold_007_test.csv",
+    "folds/fold_008_train.csv",
+    "folds/fold_008_test.csv",
+    "folds/fold_009_train.csv",
+    "folds/fold_009_test.csv",
+    "folds/fold_010_train.csv",
+    "folds/fold_010_test.csv",
+    "folds/fold_011_train.csv",
+    "folds/fold_011_test.csv",
+    "folds/fold_012_train.csv",
+    "folds/fold_012_test.csv",
+    "folds/fold_013_train.csv",
+    "folds/fold_013_test.csv",
+    "folds/fold_014_train.csv",
+    "folds/fold_014_test.csv",
+    "folds/fold_015_train.csv",
+    "folds/fold_015_test.csv",
+    "folds/fold_016_train.csv",
+    "folds/fold_016_test.csv"
+  ]
+}

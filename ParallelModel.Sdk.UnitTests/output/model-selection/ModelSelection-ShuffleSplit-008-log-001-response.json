@@ -1,0 +1,465 @@
+[
+  {
+    "timestamp": "2026-11-17T10:45:44.2053173+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2053637+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2053887+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2053905+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2053916+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2053944+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2053955+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.206511+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2065411+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "configuring ParallelModel client",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2067031+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "configuring ParallelModel client",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.2067225+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (attempt 1/3)",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.500105+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (attempt 1/3)",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.293
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.5001548+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "downloading input blob",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6340954+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "downloading input blob",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.134
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6341463+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "reading input table",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.640689+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "reading input table",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.006
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6407464+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "computing sklearn.model_selection.ShuffleSplit splits",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6562822+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "computing sklearn.model_selection.ShuffleSplit splits",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.016
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6563359+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing model.joblib",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6575445+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing model.joblib",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6575966+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving result.json",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6588323+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving result.json",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6588457+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating model-selection-output.zip",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6636214+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating model-selection-output.zip",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.005
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.6636455+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading model-selection-output.zip",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7854298+00:00",
+    "log": {
+      "event_type": "model_selection_blob_uploaded",
+      "job_id": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "model-selection-output.zip",
+      "archive_size_bytes": 46868,
+      "blob_record": {
+        "id": "7feca5d1-5a21-49d7-8004-f38e250b89bf",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "application_id": "spmrgmlcae3caj4",
+        "name": "model-selection-ShuffleSplit.zip",
+        "description": "Integration test for ShuffleSplit",
+        "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/cdce4c469e4d491591759f0899197bf3.zip",
+        "container_name": "models",
+        "storage_account_name": "spmrgstoragesa1",
+        "blob_version_id": "2026-11-17T10:45:44.7045950Z",
+        "file_size_bytes": 46868,
+        "record_status": "Available",
+        "record_type": "Generic",
+        "extension_type": "Unknown",
+        "access_tier": "Hot",
+        "is_encrypted": true,
+        "encryption_algorithm_name": "CustomerProvidedAes256",
+        "created_by": "spmrgmlcae3caj4",
+        "created_at": "2026-11-17T10:45:44.7424343\u002B00:00",
+        "modified_by": "spmrgmlcae3caj4",
+        "modified_at": "2026-11-17T10:45:44.7424343\u002B00:00",
+        "is_deleted": false,
+        "deleted_by": "",
+        "deleted_at": null,
+        "last_access_by": "spmrgmlcae3caj4",
+        "last_access_at": "2026-11-17T10:45:44.7424343\u002B00:00",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "ShuffleSplit"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7869599+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading model-selection-output.zip",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.123
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.786989+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building typed job output",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7870488+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building typed job output",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7871025+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7874952+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7875377+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7877475+00:00",
+    "log": {
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "execution": {
+        "executionName": "spmrgmlcae3caj4-7zpbv",
+        "jobName": "spmrgmlcae3caj4",
+        "container": {
+          "hostname": "spmrgmlcae3caj4-7zpbv-ghlrn",
+          "replicaName": "spmrgmlcae3caj4-7zpbv-ghlrn",
+          "processId": 1
+        }
+      },
+      "algorithm_type": "ShuffleSplit",
+      "result": {
+        "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+        "execution": {
+          "executionName": "spmrgmlcae3caj4-7zpbv",
+          "jobName": "spmrgmlcae3caj4",
+          "container": {
+            "hostname": "spmrgmlcae3caj4-7zpbv-ghlrn",
+            "replicaName": "spmrgmlcae3caj4-7zpbv-ghlrn",
+            "processId": 1
+          }
+        },
+        "algorithm_type": "ShuffleSplit",
+        "stats": {
+          "row_count": 180,
+          "column_count": 9,
+          "feature_count": 8,
+          "training_row_count": 135,
+          "test_row_count": 45,
+          "feature_columns": [
+            "feature_0",
+            "feature_1",
+            "feature_2",
+            "feature_3",
+            "feature_4",
+            "feature_5",
+            "feature_6",
+            "feature_7"
+          ],
+          "target_columns": [
+            "target"
+          ],
+          "file_format": "csv",
+          "task_type": "split",
+          "metrics": {
+            "artifact_count": 7
+          }
+        },
+        "effective_params": {
+          "n_splits": 3,
+          "test_size": 0.25,
+          "random_state": 42
+        },
+        "learned": {
+          "fold_count": 3,
+          "fold_sizes": [
+            {
+              "train": 135,
+              "test": 45
+            },
+            {
+              "train": 135,
+              "test": 45
+            },
+            {
+              "train": 135,
+              "test": 45
+            }
+          ]
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-17T10:45:44.633600\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "joblib": "1.6.0",
+            "matplotlib": "3.11.2",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "model-selection-output.zip",
+        "artifact_files": [
+          "model.joblib",
+          "result.json",
+          "fold_assignments.csv",
+          "folds/fold_001_train.csv",
+          "folds/fold_001_test.csv",
+          "folds/fold_002_train.csv",
+          "folds/fold_002_test.csv",
+          "folds/fold_003_train.csv",
+          "folds/fold_003_test.csv"
+        ]
+      },
+      "elapsed_seconds": 0.581,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "7feca5d1-5a21-49d7-8004-f38e250b89bf",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "application_id": "spmrgmlcae3caj4",
+        "name": "model-selection-ShuffleSplit.zip",
+        "description": "Integration test for ShuffleSplit",
+        "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/cdce4c469e4d491591759f0899197bf3.zip",
+        "container_name": "models",
+        "storage_account_name": "spmrgstoragesa1",
+        "blob_version_id": "2026-11-17T10:45:44.7045950Z",
+        "file_size_bytes": 46868,
+        "record_status": "Available",
+        "record_type": "Generic",
+        "extension_type": "Unknown",
+        "access_tier": "Hot",
+        "is_encrypted": true,
+        "encryption_algorithm_name": "CustomerProvidedAes256",
+        "created_by": "spmrgmlcae3caj4",
+        "created_at": "2026-11-17T10:45:44.7424343\u002B00:00",
+        "modified_by": "spmrgmlcae3caj4",
+        "modified_at": "2026-11-17T10:45:44.7424343\u002B00:00",
+        "is_deleted": false,
+        "deleted_by": "",
+        "deleted_at": null,
+        "last_access_by": "spmrgmlcae3caj4",
+        "last_access_at": "2026-11-17T10:45:44.7424343\u002B00:00",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "ShuffleSplit"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:45:44.7877604+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "93f7ad03-879e-41e9-a6d2-aef590fd536b",
+      "elapsed_seconds": 0.0
+    }
+  }
+]

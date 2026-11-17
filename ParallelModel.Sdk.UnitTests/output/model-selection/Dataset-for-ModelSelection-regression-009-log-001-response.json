@@ -1,0 +1,416 @@
+[
+  {
+    "timestamp": "2026-11-17T10:49:40.6100048+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6100602+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6100795+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6101512+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6101596+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6101637+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6101658+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6124959+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6125228+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating dataset source inputs",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6129987+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating dataset source inputs",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6130237+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6131819+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating ParallelModel SDK client",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.6132011+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9276939+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (1/3)",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.314
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9277245+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating sklearn.datasets.make_regression",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9279139+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating sklearn.datasets.make_regression",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9279255+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "executing sklearn.datasets.make_regression",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9401272+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "executing sklearn.datasets.make_regression",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.012
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9401626+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building dataset and target tables",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9436999+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building dataset and target tables",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.004
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.943724+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving dataset.csv",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9487506+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving dataset.csv",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.005
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9487728+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing validated dataset result",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9500739+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing validated dataset result",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9500865+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "packing datasets-output.zip",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9521406+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "packing datasets-output.zip",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:40.9521506+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading dataset and result archive",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1181164+00:00",
+    "log": {
+      "event_type": "dataset_blob_uploaded",
+      "job_id": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "datasets-output.zip",
+      "archive_size_bytes": 16845,
+      "blob_record": {
+        "id": "c7edd883-f7de-4d9e-a3be-856c7374a83e",
+        "name": "model-selection-regression.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1191154+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading dataset and result archive",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.167
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1191289+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building validated dataset job result",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1194536+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building validated dataset job result",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1194607+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1195339+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1195394+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1198995+00:00",
+    "log": {
+      "status": "result",
+      "job_id": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "execution": {
+        "executionName": "spmrgmlcae3caj2-n9qzh",
+        "jobName": "spmrgmlcae3caj2",
+        "container": {
+          "hostname": "spmrgmlcae3caj2-n9qzh-fm5md",
+          "replicaName": "spmrgmlcae3caj2-n9qzh-fm5md",
+          "processId": 1
+        }
+      },
+      "package_type": "scikit-learn",
+      "algorithm_type": "make_regression",
+      "result": {
+        "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+        "execution": {
+          "executionName": "spmrgmlcae3caj2-n9qzh",
+          "jobName": "spmrgmlcae3caj2",
+          "container": {
+            "hostname": "spmrgmlcae3caj2-n9qzh-fm5md",
+            "replicaName": "spmrgmlcae3caj2-n9qzh-fm5md",
+            "processId": 1
+          }
+        },
+        "package_type": "scikit-learn",
+        "algorithm_type": "make_regression",
+        "stats": {
+          "row_count": 180,
+          "column_count": 9,
+          "feature_count": 8,
+          "target_count": 1,
+          "feature_columns": [
+            "feature_0",
+            "feature_1",
+            "feature_2",
+            "feature_3",
+            "feature_4",
+            "feature_5",
+            "feature_6",
+            "feature_7"
+          ],
+          "target_columns": [
+            "target"
+          ],
+          "missing_cell_count": 0,
+          "file_format": "csv",
+          "task_type": "datasets",
+          "source_kind": "generator"
+        },
+        "effective_params": {
+          "n_samples": 180,
+          "n_features": 8,
+          "n_informative": 6,
+          "random_state": 42,
+          "n_targets": 1,
+          "noise": 1.0
+        },
+        "metadata": {
+          "dataset_name": "make_regression",
+          "sklearn_version": "1.9.1"
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-17T10:49:40.927439\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "torch": "2.15.0",
+            "torch-geometric": "2.8.1",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "datasets-output.zip",
+        "artifact_files": [
+          "dataset.csv",
+          "result.json"
+        ]
+      },
+      "elapsed_seconds": 0.506,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "c7edd883-f7de-4d9e-a3be-856c7374a83e",
+        "name": "model-selection-regression.zip",
+        "record_type": "Generic",
+        "access_tier": "Hot"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-17T10:49:41.1199475+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "elapsed_seconds": 0.0
+    }
+  }
+]

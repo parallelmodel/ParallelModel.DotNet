@@ -1,0 +1,43 @@
+{
+  "start_time": "2026-11-17T10:48:14.7383168+00:00",
+  "end_time": "2026-11-17T10:48:14.8606257+00:00",
+  "elapsed_milliseconds": 122.31,
+  "status": "published",
+  "job_id": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+    "json": {
+      "job_id": "031ec5bb-bb54-454f-9564-d346aaa16c6b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_regression",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "n_features": 8,
+          "n_informative": 6,
+          "n_samples": 180,
+          "n_targets": 1,
+          "noise": 1,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "model-selection-regression.zip",
+        "description": "Generated for ML/ModelSelection integration tests: regression",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "regression"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

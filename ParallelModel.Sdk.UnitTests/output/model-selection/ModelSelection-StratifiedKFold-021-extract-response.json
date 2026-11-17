@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-17T11:50:12.7050388+00:00",
+  "end_time": "2026-11-17T11:50:14.0502346+00:00",
+  "elapsed_milliseconds": 1345.18,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "6425b584-2fe3-43a2-a5e3-5ca482807a67",
+  "uploaded_blob_id": "dc5e762f-1998-4723-9204-bc4554949f4b",
+  "filename": "6dc1c95e-2523-4aa0-90d4-0bd1c7ad650c.csv",
+  "source_path": "folds/fold_001_train.csv",
+  "source_format": "csv",
+  "size_bytes": 18672,
+  "upload_status_code": 200
+}

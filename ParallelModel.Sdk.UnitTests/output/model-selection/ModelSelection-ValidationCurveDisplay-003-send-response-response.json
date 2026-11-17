@@ -1,0 +1,66 @@
+{
+  "start_time": "2026-11-17T11:11:29.6918778+00:00",
+  "end_time": "2026-11-17T11:11:29.8076719+00:00",
+  "elapsed_milliseconds": 115.79,
+  "status": "published",
+  "job_id": "96d238cd-c4dd-404f-b530-9626736bd8ca",
+  "topic": "pm.topic.ml.modelselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "96d238cd-c4dd-404f-b530-9626736bd8ca",
+    "json": {
+      "job_id": "96d238cd-c4dd-404f-b530-9626736bd8ca",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "ecc42395-d478-4ea3-a924-ca4412289868",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "algorithm_type": "ValidationCurveDisplay",
+        "algorithm_params": {
+          "estimator": {
+            "type": "LogisticRegression",
+            "params": {
+              "max_iter": 300
+            }
+          },
+          "cv": 3,
+          "n_jobs": 1,
+          "param_name": "C",
+          "param_range": [
+            0.1,
+            1,
+            10
+          ]
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "model-selection-ValidationCurveDisplay.zip",
+        "description": "Integration test for ValidationCurveDisplay",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "ValidationCurveDisplay"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target",
+      "evaluation": null,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.modelselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

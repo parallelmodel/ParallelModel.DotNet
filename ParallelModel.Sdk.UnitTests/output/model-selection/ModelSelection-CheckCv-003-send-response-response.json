@@ -1,0 +1,54 @@
+{
+  "start_time": "2026-11-17T10:52:52.9933901+00:00",
+  "end_time": "2026-11-17T10:52:53.070118+00:00",
+  "elapsed_milliseconds": 76.73,
+  "status": "published",
+  "job_id": "78c90e25-ca1b-41da-80d4-bf6be3e2e04f",
+  "topic": "pm.topic.ml.modelselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "78c90e25-ca1b-41da-80d4-bf6be3e2e04f",
+    "json": {
+      "job_id": "78c90e25-ca1b-41da-80d4-bf6be3e2e04f",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "ecc42395-d478-4ea3-a924-ca4412289868",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "algorithm_type": "check_cv",
+        "algorithm_params": {
+          "cv": 3,
+          "classifier": true
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "model-selection-check_cv.zip",
+        "description": "Integration test for check_cv",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "check_cv"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target",
+      "evaluation": null,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.modelselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

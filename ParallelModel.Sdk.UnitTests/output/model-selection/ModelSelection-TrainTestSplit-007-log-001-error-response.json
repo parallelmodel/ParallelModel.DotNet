@@ -1,0 +1,10 @@
+{
+  "error_type": "ParallelModel.Sdk.Exceptions.ParallelModelNotFoundException",
+  "status_code": 404,
+  "error_code": null,
+  "detail": "Container group not found in Log Analytics. Logs may not have been ingested yet.",
+  "trace_id": null,
+  "request_id": null,
+  "validation_errors": {},
+  "retry_after": null
+}
