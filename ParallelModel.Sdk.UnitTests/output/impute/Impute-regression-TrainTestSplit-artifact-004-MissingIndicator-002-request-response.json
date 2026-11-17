@@ -1,0 +1,50 @@
+{
+  "input": {
+    "input_blob_id": "7a4d60bc-5ee7-4095-b387-6bec0cc11138",
+    "classifier_type": "MissingIndicator",
+    "classifier_params": {
+      "features": "all",
+      "sparse": false,
+      "error_on_new": false
+    },
+    "data_type": "numeric",
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "file_format": "csv",
+    "missing_tokens": [
+      "",
+      "NA",
+      "NaN",
+      "nan",
+      "null",
+      "?"
+    ],
+    "evaluation": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "shuffle": true
+    },
+    "generate_graphs": false
+  },
+  "output": {
+    "name": "impute-MissingIndicator-test.zip",
+    "description": "Impute MissingIndicator on ModelSelection artifact test.csv",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "impute",
+      "model-selection",
+      "integration-tests",
+      "MissingIndicator"
+    ]
+  },
+  "request_timeout_seconds": 300
+}

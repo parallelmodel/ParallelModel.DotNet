@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "SimpleImputer",
+  "impute_job_id": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+  "input_blob_id": "c9685937-ceb0-4b75-b0d9-219d18871d1e",
+  "artifact_path": "row_partitions.csv",
+  "source_blob_id": "5b2490fd-3540-430e-a7cd-ac2c7d8b403e",
+  "uploaded_blob_id": "ace792b9-ee22-460f-a137-54b7dbb58ba1",
+  "source_format": "csv",
+  "size_bytes": 587
+}

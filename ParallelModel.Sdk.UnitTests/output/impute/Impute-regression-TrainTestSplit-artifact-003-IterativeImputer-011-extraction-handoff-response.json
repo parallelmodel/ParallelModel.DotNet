@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "IterativeImputer",
+  "impute_job_id": "6f540661-9c86-4799-a717-82ddc41fc6c5",
+  "input_blob_id": "5bb2cc93-0b67-4231-bd40-17fb2f00450d",
+  "artifact_path": "model.joblib",
+  "source_blob_id": "f522635b-bdad-4941-aef1-92617aa4ed49",
+  "uploaded_blob_id": "8e250b92-5997-4f9e-baa0-b55421caf019",
+  "source_format": "joblib",
+  "size_bytes": 7911
+}

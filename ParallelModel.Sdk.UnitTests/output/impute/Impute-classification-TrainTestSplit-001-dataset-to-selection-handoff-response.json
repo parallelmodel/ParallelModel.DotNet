@@ -1,0 +1,17 @@
+{
+  "dataset_job_id": "4fa6dced-6b63-4ffa-a66e-6b89f85c7a03",
+  "uploaded_blob_id": "4e59ad7d-cb0b-48cb-8191-c05e5a064ee7",
+  "file_format": "csv",
+  "feature_columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7"
+  ],
+  "target_column": "target",
+  "artifact_path": "dataset.csv"
+}

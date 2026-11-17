@@ -1,0 +1,21 @@
+{
+  "artifact_index": 4,
+  "artifact_path": "test.csv",
+  "selection_job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+  "source_blob_id": "78410b00-1c4c-40d3-931d-8952e69c9681",
+  "uploaded_blob_id": "c9685937-ceb0-4b75-b0d9-219d18871d1e",
+  "file_format": "csv",
+  "feature_columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7"
+  ],
+  "eligible_for_impute": true,
+  "skipped_reason": null,
+  "bytes_downloaded": 7067
+}

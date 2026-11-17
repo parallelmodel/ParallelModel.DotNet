@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-17T14:22:29.0044222+00:00",
+  "end_time": "2026-11-17T14:22:29.7315966+00:00",
+  "elapsed_milliseconds": 727.17,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "3aebc09e-ddfa-46a5-9c0f-41a516495d3a",
+  "uploaded_blob_id": "db9e94ac-dd41-4d55-898c-aa4699f1fa64",
+  "filename": "a0adaccc-47d8-4444-acc4-34f755fec7e7.json",
+  "source_path": "result.json",
+  "source_format": "json",
+  "size_bytes": 3033,
+  "upload_status_code": 200
+}

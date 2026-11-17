@@ -1,0 +1,17 @@
+{
+  "source_model_selection_job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+  "source_artifact_path": "test.csv",
+  "input_blob_id": "c9685937-ceb0-4b75-b0d9-219d18871d1e",
+  "source_file_format": "csv",
+  "feature_columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7"
+  ],
+  "impute_algorithm": "SimpleImputer"
+}

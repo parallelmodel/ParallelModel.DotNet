@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "9563bacd-03e9-4cd5-8bfe-4f2ce6e61004",
+  "artifact_path": "missingness.csv",
+  "uploaded_blob_id": "c4f039bc-a095-4cb4-9ad6-0495776e625c",
+  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-KNNImputer-023-download-missingness.csv",
+  "size_bytes": 1045
+}

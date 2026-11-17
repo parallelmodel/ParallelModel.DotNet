@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "989a12fd-3160-434d-aa63-32eeb8bbeb3f",
+  "artifact_path": "imputed.csv",
+  "uploaded_blob_id": "98b1c6c8-2e64-4d47-9a6c-75b491420692",
+  "saved_file": "artifacts\\Impute-classification-TrainTestSplit-artifact-003-IterativeImputer-021-download-imputed.csv",
+  "size_bytes": 22488
+}

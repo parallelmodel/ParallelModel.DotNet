@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "b34a83f5-f8af-4a9e-95c0-a518cb77d5eb",
+  "artifact_path": "model.joblib",
+  "uploaded_blob_id": "f22d823c-1356-4b91-bfc1-eb13676c2dac",
+  "saved_file": "artifacts\\Impute-classification-TrainTestSplit-artifact-004-KNNImputer-012-download-model.joblib",
+  "size_bytes": 3269
+}

@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-17T14:18:01.405223+00:00",
+  "end_time": "2026-11-17T14:18:02.2614078+00:00",
+  "elapsed_milliseconds": 856.17,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "94eea407-595d-488e-92ab-085786899b87",
+  "uploaded_blob_id": "2f398fc2-f16f-4846-a746-e2127c839a0f",
+  "filename": "b47e6312-3df8-4114-a5f2-6961a3ca833e.csv",
+  "source_path": "missingness.csv",
+  "source_format": "csv",
+  "size_bytes": 2880,
+  "upload_status_code": 200
+}

@@ -1,0 +1,61 @@
+{
+  "start_time": "2026-11-17T14:11:09.0620859+00:00",
+  "end_time": "2026-11-17T14:11:09.164565+00:00",
+  "elapsed_milliseconds": 102.48,
+  "status": "published",
+  "job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+  "topic": "pm.topic.ml.modelselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+    "json": {
+      "job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "4e59ad7d-cb0b-48cb-8191-c05e5a064ee7",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "algorithm_type": "train_test_split",
+        "algorithm_params": {
+          "test_size": 0.25,
+          "random_state": 42,
+          "shuffle": true,
+          "stratify": true
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "model-selection-train_test_split.zip",
+        "description": "Integration test for train_test_split",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "model-selection",
+          "integration-tests",
+          "train_test_split"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target",
+      "evaluation": {
+        "test_size": 0.25,
+        "random_state": 42,
+        "shuffle": true,
+        "stratify": true
+      },
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.modelselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

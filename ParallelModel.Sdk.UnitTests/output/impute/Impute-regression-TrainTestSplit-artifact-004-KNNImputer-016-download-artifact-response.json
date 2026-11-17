@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "9563bacd-03e9-4cd5-8bfe-4f2ce6e61004",
+  "artifact_path": "predictions.csv",
+  "uploaded_blob_id": "52f281f4-40c9-4c3b-810d-f0b86bc9c27c",
+  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-KNNImputer-015-download-predictions.csv",
+  "size_bytes": 7592
+}

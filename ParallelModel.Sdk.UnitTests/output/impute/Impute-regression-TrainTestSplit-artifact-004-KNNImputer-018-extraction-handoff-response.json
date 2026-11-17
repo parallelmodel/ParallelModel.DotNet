@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "KNNImputer",
+  "impute_job_id": "9563bacd-03e9-4cd5-8bfe-4f2ce6e61004",
+  "input_blob_id": "7a4d60bc-5ee7-4095-b387-6bec0cc11138",
+  "artifact_path": "imputed.csv",
+  "source_blob_id": "ab9a5e51-34d5-45e5-9755-6364f5e55a1b",
+  "uploaded_blob_id": "ca9dfc62-3213-4c54-b182-5ac2790df019",
+  "source_format": "csv",
+  "size_bytes": 7592
+}

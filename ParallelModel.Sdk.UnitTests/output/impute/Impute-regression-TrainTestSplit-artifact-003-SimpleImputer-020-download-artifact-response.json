@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "8c0e49af-bbc8-4189-ae88-33d3f098fb18",
+  "artifact_path": "imputed.csv",
+  "uploaded_blob_id": "ecd01847-4b23-4800-872e-1608a831e020",
+  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-003-SimpleImputer-019-download-imputed.csv",
+  "size_bytes": 22683
+}

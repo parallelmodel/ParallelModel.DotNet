@@ -1,0 +1,14 @@
+{
+  "impute_algorithm": "SimpleImputer",
+  "impute_job_id": "4092aa50-43e3-4cc1-ade3-4ffbbf4234f0",
+  "extracted_and_downloaded_artifacts": 7,
+  "artifact_paths": [
+    "model.joblib",
+    "predictions.csv",
+    "imputed.csv",
+    "missingness.csv",
+    "feature_names.csv",
+    "row_partitions.csv",
+    "result.json"
+  ]
+}

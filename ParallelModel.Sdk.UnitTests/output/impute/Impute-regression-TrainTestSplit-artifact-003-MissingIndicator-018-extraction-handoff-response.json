@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "MissingIndicator",
+  "impute_job_id": "c5e65bf6-3082-43d4-8609-34d36b2f6495",
+  "input_blob_id": "5bb2cc93-0b67-4231-bd40-17fb2f00450d",
+  "artifact_path": "imputed.csv",
+  "source_blob_id": "f7a69089-3ddf-49cb-b2a6-7ae2359222dc",
+  "uploaded_blob_id": "fb789f43-173a-4f7f-a1e5-0e5e6b1b5093",
+  "source_format": "csv",
+  "size_bytes": 8470
+}

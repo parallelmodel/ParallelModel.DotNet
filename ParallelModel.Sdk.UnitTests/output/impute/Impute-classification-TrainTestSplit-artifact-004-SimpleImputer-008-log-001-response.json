@@ -1,0 +1,546 @@
+[
+  {
+    "timestamp": "2026-11-17T14:18:50.4683006+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4683297+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.46835+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.468352+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4683533+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4683545+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4683556+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4686274+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4686389+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "loading ParallelModel SDK",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4690263+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "loading ParallelModel SDK",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4690376+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "configuring ParallelModel client",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4694154+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "configuring ParallelModel client",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.4694236+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (attempt 1/3)",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.7715603+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (attempt 1/3)",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.302
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.7716109+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "downloading input blob",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9323735+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "downloading input blob",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.161
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9324081+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "reading input CSV/TSV text table",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9421605+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "reading input CSV/TSV text table",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.01
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9421971+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "preparing imputation feature matrix",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9435815+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "preparing imputation feature matrix",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9436035+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "fitting sklearn.impute.SimpleImputer on training rows",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9449211+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "fitting sklearn.impute.SimpleImputer on training rows",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9449355+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving model.joblib",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.946024+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving model.joblib",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9460378+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving imputed values and missing-value indicators",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9482862+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving imputed values and missing-value indicators",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9482999+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving result.json",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9493646+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving result.json",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9493778+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating text-imputation-output.zip",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9502449+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating text-imputation-output.zip",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:50.9503024+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading text-imputation-output.zip",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.0534211+00:00",
+    "log": {
+      "event_type": "impute_blob_uploaded",
+      "job_id": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "text-imputation-output.zip",
+      "archive_size_bytes": 10500,
+      "blob_record": {
+        "id": "5b2490fd-3540-430e-a7cd-ac2c7d8b403e",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "application_id": "spmrgmlcae2caj6",
+        "name": "impute-SimpleImputer-test.zip",
+        "description": "Impute SimpleImputer on ModelSelection artifact test.csv",
+        "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/cf4781f52329479683d8c87808dc245b.zip",
+        "container_name": "models",
+        "storage_account_name": "spmrgstoragesa1",
+        "blob_version_id": "2026-11-17T14:18:50.9902182Z",
+        "file_size_bytes": 10500,
+        "record_status": "Available",
+        "record_type": "Generic",
+        "extension_type": "Unknown",
+        "access_tier": "Hot",
+        "is_encrypted": true,
+        "encryption_algorithm_name": "CustomerProvidedAes256",
+        "created_by": "spmrgmlcae2caj6",
+        "created_at": "2026-11-17T14:18:51.0039576\u002B00:00",
+        "modified_by": "spmrgmlcae2caj6",
+        "modified_at": "2026-11-17T14:18:51.0039576\u002B00:00",
+        "is_deleted": false,
+        "deleted_by": "",
+        "deleted_at": null,
+        "last_access_by": "spmrgmlcae2caj6",
+        "last_access_at": "2026-11-17T14:18:51.0039576\u002B00:00",
+        "tags": [
+          "impute",
+          "model-selection",
+          "integration-tests",
+          "SimpleImputer"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.0563929+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading text-imputation-output.zip",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.104
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.0564197+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building typed job output",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.056431+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building typed job output",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.056434+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.0564359+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.056441+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846"
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.0565132+00:00",
+    "log": {
+      "status": "result",
+      "job_id": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "execution": {
+        "execution_name": "spmrgmlcae2caj6-7c44p",
+        "job_name": "spmrgmlcae2caj6",
+        "container": {
+          "hostname": "spmrgmlcae2caj6-7c44p-wxz6r",
+          "replica_name": "spmrgmlcae2caj6-7c44p-wxz6r",
+          "process_id": 1
+        }
+      },
+      "classifier_type": "SimpleImputer",
+      "result": {
+        "job_id": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+        "execution": {
+          "execution_name": "spmrgmlcae2caj6-7c44p",
+          "job_name": "spmrgmlcae2caj6",
+          "container": {
+            "hostname": "spmrgmlcae2caj6-7c44p-wxz6r",
+            "replica_name": "spmrgmlcae2caj6-7c44p-wxz6r",
+            "process_id": 1
+          }
+        },
+        "classifier_type": "SimpleImputer",
+        "stats": {
+          "row_count": 45,
+          "column_count": 9,
+          "feature_count": 8,
+          "training_row_count": 36,
+          "test_row_count": 9,
+          "feature_columns": [
+            "feature_0",
+            "feature_1",
+            "feature_2",
+            "feature_3",
+            "feature_4",
+            "feature_5",
+            "feature_6",
+            "feature_7"
+          ],
+          "target_columns": [],
+          "file_format": "csv",
+          "task_type": "tabular_imputation",
+          "metrics": {
+            "input_missing_cells": 0,
+            "input_missing_by_feature": {
+              "feature_0": 0,
+              "feature_1": 0,
+              "feature_2": 0,
+              "feature_3": 0,
+              "feature_4": 0,
+              "feature_5": 0,
+              "feature_6": 0,
+              "feature_7": 0
+            },
+            "input_missing_rate": 0.0,
+            "output_columns": 8,
+            "fit_scope": "training",
+            "training_missing_cells": 0,
+            "holdout_missing_cells": 0,
+            "output_missing_cells": 0,
+            "output_is_missing_indicators": false
+          }
+        },
+        "effective_params": {
+          "imputer": {
+            "strategy": "mean",
+            "fill_value": null,
+            "add_indicator": false,
+            "keep_empty_features": true
+          },
+          "data_type": "numeric"
+        },
+        "learned": {
+          "input_columns": [
+            "feature_0",
+            "feature_1",
+            "feature_2",
+            "feature_3",
+            "feature_4",
+            "feature_5",
+            "feature_6",
+            "feature_7"
+          ],
+          "output_columns": [
+            "feature_0",
+            "feature_1",
+            "feature_2",
+            "feature_3",
+            "feature_4",
+            "feature_5",
+            "feature_6",
+            "feature_7"
+          ],
+          "transformed_values_file": "imputed.csv",
+          "compatibility_predictions_file": "predictions.csv",
+          "input_missing_mask_file": "missingness.csv",
+          "reusable_fitted_imputer": "model.joblib"
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-17T14:18:50.932081\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "joblib": "1.6.0",
+            "matplotlib": "3.11.2",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "text-imputation-output.zip",
+        "artifact_files": [
+          "model.joblib",
+          "predictions.csv",
+          "imputed.csv",
+          "missingness.csv",
+          "feature_names.csv",
+          "row_partitions.csv",
+          "result.json"
+        ]
+      },
+      "elapsed_seconds": 0.586,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "5b2490fd-3540-430e-a7cd-ac2c7d8b403e",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "application_id": "spmrgmlcae2caj6",
+        "name": "impute-SimpleImputer-test.zip",
+        "description": "Impute SimpleImputer on ModelSelection artifact test.csv",
+        "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/cf4781f52329479683d8c87808dc245b.zip",
+        "container_name": "models",
+        "storage_account_name": "spmrgstoragesa1",
+        "blob_version_id": "2026-11-17T14:18:50.9902182Z",
+        "file_size_bytes": 10500,
+        "record_status": "Available",
+        "record_type": "Generic",
+        "extension_type": "Unknown",
+        "access_tier": "Hot",
+        "is_encrypted": true,
+        "encryption_algorithm_name": "CustomerProvidedAes256",
+        "created_by": "spmrgmlcae2caj6",
+        "created_at": "2026-11-17T14:18:51.0039576\u002B00:00",
+        "modified_by": "spmrgmlcae2caj6",
+        "modified_at": "2026-11-17T14:18:51.0039576\u002B00:00",
+        "is_deleted": false,
+        "deleted_by": "",
+        "deleted_at": null,
+        "last_access_by": "spmrgmlcae2caj6",
+        "last_access_at": "2026-11-17T14:18:51.0039576\u002B00:00",
+        "tags": [
+          "impute",
+          "model-selection",
+          "integration-tests",
+          "SimpleImputer"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-17T14:18:51.0565378+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "b134d7cb-fc24-448d-b386-f2a09fa86846",
+      "elapsed_seconds": 0.001
+    }
+  }
+]

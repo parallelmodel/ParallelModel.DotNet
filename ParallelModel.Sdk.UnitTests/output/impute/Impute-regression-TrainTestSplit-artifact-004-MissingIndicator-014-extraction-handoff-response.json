@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "MissingIndicator",
+  "impute_job_id": "2436babb-80b3-40d5-86a0-c1a017a8cc04",
+  "input_blob_id": "7a4d60bc-5ee7-4095-b387-6bec0cc11138",
+  "artifact_path": "predictions.csv",
+  "source_blob_id": "329fd92a-5b2c-4f60-a7d3-8ae95390f817",
+  "uploaded_blob_id": "85f66282-7b07-4714-b8cc-181b93b18103",
+  "source_format": "csv",
+  "size_bytes": 2963
+}

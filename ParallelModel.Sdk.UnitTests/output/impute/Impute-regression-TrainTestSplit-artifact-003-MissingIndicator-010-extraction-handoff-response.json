@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "MissingIndicator",
+  "impute_job_id": "c5e65bf6-3082-43d4-8609-34d36b2f6495",
+  "input_blob_id": "5bb2cc93-0b67-4231-bd40-17fb2f00450d",
+  "artifact_path": "model.joblib",
+  "source_blob_id": "f7a69089-3ddf-49cb-b2a6-7ae2359222dc",
+  "uploaded_blob_id": "fc6c743e-06bb-4d3e-b0bb-af883daed863",
+  "source_format": "joblib",
+  "size_bytes": 800
+}

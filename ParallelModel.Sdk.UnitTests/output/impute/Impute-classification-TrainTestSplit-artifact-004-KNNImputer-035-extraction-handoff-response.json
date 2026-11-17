@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "KNNImputer",
+  "impute_job_id": "b34a83f5-f8af-4a9e-95c0-a518cb77d5eb",
+  "input_blob_id": "c9685937-ceb0-4b75-b0d9-219d18871d1e",
+  "artifact_path": "result.json",
+  "source_blob_id": "62d625e1-d150-4a1c-9aa3-4233c3b94cbc",
+  "uploaded_blob_id": "94176601-8d6f-4f62-b265-a98b5675b128",
+  "source_format": "json",
+  "size_bytes": 2962
+}

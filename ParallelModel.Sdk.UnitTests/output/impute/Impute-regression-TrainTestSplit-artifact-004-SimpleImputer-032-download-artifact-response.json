@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "4092aa50-43e3-4cc1-ade3-4ffbbf4234f0",
+  "artifact_path": "row_partitions.csv",
+  "uploaded_blob_id": "fc9f6f15-a5c8-4b16-9fd9-835306f79c3d",
+  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-SimpleImputer-031-download-row_partitions.csv",
+  "size_bytes": 587
+}

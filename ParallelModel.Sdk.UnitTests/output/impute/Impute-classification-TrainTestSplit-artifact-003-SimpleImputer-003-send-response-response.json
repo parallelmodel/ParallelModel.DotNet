@@ -1,0 +1,68 @@
+{
+  "start_time": "2026-11-17T14:12:01.3549063+00:00",
+  "end_time": "2026-11-17T14:12:01.4283685+00:00",
+  "elapsed_milliseconds": 73.46,
+  "status": "published",
+  "job_id": "60078e87-6f61-466b-ab52-7b997044721b",
+  "topic": "pm.topic.ml.impute",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "60078e87-6f61-466b-ab52-7b997044721b",
+    "json": {
+      "job_id": "60078e87-6f61-466b-ab52-7b997044721b",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "5f95f174-2eed-4552-8d07-b2aeb6670e0d",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "classifier_type": "SimpleImputer",
+        "classifier_params": {
+          "strategy": "mean",
+          "add_indicator": false,
+          "keep_empty_features": true
+        },
+        "data_type": "numeric",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "missing_tokens": [
+          "",
+          "NA",
+          "NaN",
+          "nan",
+          "null",
+          "?"
+        ]
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "impute-SimpleImputer-train.zip",
+        "description": "Impute SimpleImputer on ModelSelection artifact train.csv",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "impute",
+          "model-selection",
+          "integration-tests",
+          "SimpleImputer"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "shuffle": true
+      },
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.impute",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

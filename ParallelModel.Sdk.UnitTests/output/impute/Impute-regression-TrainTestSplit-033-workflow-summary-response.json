@@ -1,0 +1,17 @@
+{
+  "dataset_profile": "regression",
+  "dataset_job_id": "d99f0bd7-42bd-4ca8-915b-2a605f739ecf",
+  "dataset_blob_id": "c5c1fc40-b61f-4525-8f86-e8760957c3df",
+  "model_selection_algorithm": "TrainTestSplit",
+  "model_selection_job_id": "94210b37-64ef-4f7c-a2ad-9952d322160f",
+  "selection_artifacts_extracted": 6,
+  "eligible_impute_input_blobs": 2,
+  "impute_algorithms": [
+    "SimpleImputer",
+    "KNNImputer",
+    "IterativeImputer",
+    "MissingIndicator"
+  ],
+  "impute_workflow_attempts": 8,
+  "failures": []
+}

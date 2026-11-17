@@ -1,0 +1,45 @@
+{
+  "start_time": "2026-11-17T13:55:43.5583959+00:00",
+  "end_time": "2026-11-17T13:55:43.6350785+00:00",
+  "elapsed_milliseconds": 76.68,
+  "status": "published",
+  "job_id": "d99f0bd7-42bd-4ca8-915b-2a605f739ecf",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "d99f0bd7-42bd-4ca8-915b-2a605f739ecf",
+    "json": {
+      "job_id": "d99f0bd7-42bd-4ca8-915b-2a605f739ecf",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_regression",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "n_features": 8,
+          "n_informative": 6,
+          "n_samples": 180,
+          "n_targets": 1,
+          "noise": 1,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "impute-dataset-regression.zip",
+        "description": "Generated for Dataset-\u003EModelSelection-\u003EImpute integration tests: regression",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "dataset",
+          "model-selection",
+          "impute",
+          "integration-tests",
+          "regression"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

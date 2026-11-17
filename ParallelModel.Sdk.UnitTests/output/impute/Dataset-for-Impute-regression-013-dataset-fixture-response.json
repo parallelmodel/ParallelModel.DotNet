@@ -1,0 +1,27 @@
+{
+  "job_id": "d99f0bd7-42bd-4ca8-915b-2a605f739ecf",
+  "input_blob_id": "c5c1fc40-b61f-4525-8f86-e8760957c3df",
+  "file_format": "csv",
+  "feature_columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7"
+  ],
+  "target_column": "target",
+  "csv_columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "target"
+  ]
+}

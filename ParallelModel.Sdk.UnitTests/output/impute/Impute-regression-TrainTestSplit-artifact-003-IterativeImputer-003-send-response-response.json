@@ -1,0 +1,69 @@
+{
+  "start_time": "2026-11-17T14:01:05.1135409+00:00",
+  "end_time": "2026-11-17T14:01:05.1932233+00:00",
+  "elapsed_milliseconds": 79.68,
+  "status": "published",
+  "job_id": "6f540661-9c86-4799-a717-82ddc41fc6c5",
+  "topic": "pm.topic.ml.impute",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "6f540661-9c86-4799-a717-82ddc41fc6c5",
+    "json": {
+      "job_id": "6f540661-9c86-4799-a717-82ddc41fc6c5",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "5bb2cc93-0b67-4231-bd40-17fb2f00450d",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "classifier_type": "IterativeImputer",
+        "classifier_params": {
+          "max_iter": 5,
+          "initial_strategy": "mean",
+          "random_state": 42,
+          "add_indicator": false
+        },
+        "data_type": "numeric",
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv",
+        "missing_tokens": [
+          "",
+          "NA",
+          "NaN",
+          "nan",
+          "null",
+          "?"
+        ]
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "impute-IterativeImputer-train.zip",
+        "description": "Impute IterativeImputer on ModelSelection artifact train.csv",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "impute",
+          "model-selection",
+          "integration-tests",
+          "IterativeImputer"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "shuffle": true
+      },
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.impute",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

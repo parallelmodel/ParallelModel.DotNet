@@ -1,0 +1,10 @@
+{
+  "impute_algorithm": "IterativeImputer",
+  "impute_job_id": "6f540661-9c86-4799-a717-82ddc41fc6c5",
+  "input_blob_id": "5bb2cc93-0b67-4231-bd40-17fb2f00450d",
+  "artifact_path": "feature_names.csv",
+  "source_blob_id": "f522635b-bdad-4941-aef1-92617aa4ed49",
+  "uploaded_blob_id": "d45fff4b-ab60-4ee8-9c1c-b519b394dc64",
+  "source_format": "csv",
+  "size_bytes": 345
+}

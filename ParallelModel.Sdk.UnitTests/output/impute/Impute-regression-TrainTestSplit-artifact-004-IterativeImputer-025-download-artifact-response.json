@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "d6444965-f79f-4e91-896e-8aebe7590feb",
+  "artifact_path": "missingness.csv",
+  "uploaded_blob_id": "07b90b23-15b5-493a-bc95-0d0da2d0ff09",
+  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-IterativeImputer-024-download-missingness.csv",
+  "size_bytes": 1045
+}

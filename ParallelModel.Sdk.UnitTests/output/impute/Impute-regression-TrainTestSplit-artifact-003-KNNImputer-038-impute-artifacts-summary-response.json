@@ -1,0 +1,14 @@
+{
+  "impute_algorithm": "KNNImputer",
+  "impute_job_id": "f0eac899-7bf5-46e5-932b-dca93baea978",
+  "extracted_and_downloaded_artifacts": 7,
+  "artifact_paths": [
+    "model.joblib",
+    "predictions.csv",
+    "imputed.csv",
+    "missingness.csv",
+    "feature_names.csv",
+    "row_partitions.csv",
+    "result.json"
+  ]
+}

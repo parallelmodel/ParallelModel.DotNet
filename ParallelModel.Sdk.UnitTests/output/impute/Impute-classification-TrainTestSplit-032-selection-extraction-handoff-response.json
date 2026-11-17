@@ -1,0 +1,12 @@
+{
+  "artifact_index": 6,
+  "artifact_path": "test_indices.csv",
+  "selection_job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+  "source_blob_id": "78410b00-1c4c-40d3-931d-8952e69c9681",
+  "uploaded_blob_id": "6212e533-a816-414b-a8ab-49fdd4777d3b",
+  "file_format": "csv",
+  "feature_columns": [],
+  "eligible_for_impute": false,
+  "skipped_reason": "No dataset feature columns present in artifact header",
+  "bytes_downloaded": 165
+}

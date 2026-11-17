@@ -1,0 +1,50 @@
+{
+  "input": {
+    "input_blob_id": "5f95f174-2eed-4552-8d07-b2aeb6670e0d",
+    "classifier_type": "KNNImputer",
+    "classifier_params": {
+      "n_neighbors": 3,
+      "weights": "uniform",
+      "add_indicator": false
+    },
+    "data_type": "numeric",
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "file_format": "csv",
+    "missing_tokens": [
+      "",
+      "NA",
+      "NaN",
+      "nan",
+      "null",
+      "?"
+    ],
+    "evaluation": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "shuffle": true
+    },
+    "generate_graphs": false
+  },
+  "output": {
+    "name": "impute-KNNImputer-train.zip",
+    "description": "Impute KNNImputer on ModelSelection artifact train.csv",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "impute",
+      "model-selection",
+      "integration-tests",
+      "KNNImputer"
+    ]
+  },
+  "request_timeout_seconds": 300
+}

@@ -1,0 +1,14 @@
+{
+  "impute_algorithm": "IterativeImputer",
+  "impute_job_id": "d6444965-f79f-4e91-896e-8aebe7590feb",
+  "extracted_and_downloaded_artifacts": 7,
+  "artifact_paths": [
+    "model.joblib",
+    "predictions.csv",
+    "imputed.csv",
+    "missingness.csv",
+    "feature_names.csv",
+    "row_partitions.csv",
+    "result.json"
+  ]
+}

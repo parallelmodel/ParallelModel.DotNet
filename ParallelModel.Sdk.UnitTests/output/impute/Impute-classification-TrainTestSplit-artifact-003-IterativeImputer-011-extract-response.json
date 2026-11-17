@@ -1,0 +1,14 @@
+{
+  "start_time": "2026-11-17T14:16:46.8453386+00:00",
+  "end_time": "2026-11-17T14:16:47.9742758+00:00",
+  "elapsed_milliseconds": 1128.92,
+  "status": "uploaded",
+  "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+  "source_blob_id": "fce4887d-1dda-4de4-84da-64a5b8ead335",
+  "uploaded_blob_id": "b8087e39-3dd7-4f30-abd8-e51273111f16",
+  "filename": "41e7982f-e5e6-4659-9bc8-1e6698b8b78e.joblib",
+  "source_path": "model.joblib",
+  "source_format": "joblib",
+  "size_bytes": 7895,
+  "upload_status_code": 200
+}

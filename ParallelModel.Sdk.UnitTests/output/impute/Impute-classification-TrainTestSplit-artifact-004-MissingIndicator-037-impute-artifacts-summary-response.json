@@ -1,0 +1,14 @@
+{
+  "impute_algorithm": "MissingIndicator",
+  "impute_job_id": "1ef115a4-852a-4ed9-9df4-12891b768762",
+  "extracted_and_downloaded_artifacts": 7,
+  "artifact_paths": [
+    "model.joblib",
+    "predictions.csv",
+    "imputed.csv",
+    "missingness.csv",
+    "feature_names.csv",
+    "row_partitions.csv",
+    "result.json"
+  ]
+}

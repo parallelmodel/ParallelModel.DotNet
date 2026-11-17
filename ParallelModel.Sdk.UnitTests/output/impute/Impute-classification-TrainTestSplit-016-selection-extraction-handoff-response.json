@@ -1,0 +1,12 @@
+{
+  "artifact_index": 2,
+  "artifact_path": "result.json",
+  "selection_job_id": "bce9663c-68d3-4524-ac15-b082cbd1f069",
+  "source_blob_id": "78410b00-1c4c-40d3-931d-8952e69c9681",
+  "uploaded_blob_id": "43ab6656-4c7d-453b-9454-6ed5a45ea6cd",
+  "file_format": null,
+  "feature_columns": [],
+  "eligible_for_impute": false,
+  "skipped_reason": "Not a supported CSV/TSV tabular input",
+  "bytes_downloaded": 1890
+}

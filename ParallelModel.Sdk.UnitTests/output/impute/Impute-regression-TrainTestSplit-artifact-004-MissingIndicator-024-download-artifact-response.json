@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "2436babb-80b3-40d5-86a0-c1a017a8cc04",
+  "artifact_path": "missingness.csv",
+  "uploaded_blob_id": "2c45bf75-ed2a-40d0-ba1a-e48dd23f42c5",
+  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-MissingIndicator-023-download-missingness.csv",
+  "size_bytes": 1045
+}

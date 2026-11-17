@@ -1,0 +1,7 @@
+{
+  "impute_job_id": "679c510a-90b2-4d39-96e0-063662c1732e",
+  "artifact_path": "model.joblib",
+  "uploaded_blob_id": "af205afb-9927-4aaa-9055-d2702ac50f58",
+  "saved_file": "artifacts\\Impute-classification-TrainTestSplit-artifact-003-MissingIndicator-012-download-model.joblib",
+  "size_bytes": 800
+}
