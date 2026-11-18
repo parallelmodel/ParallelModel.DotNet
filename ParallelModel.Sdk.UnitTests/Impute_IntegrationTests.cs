@@ -12,13 +12,6 @@ using System.Text.Json;
 
 namespace ParallelModel.Sdk.UnitTests;
 
-/// <summary>
-/// Live end-to-end workflow:
-/// Dataset (send/status/log/result/extract/download)
-/// -> ModelSelection (send/status/log/result/extract/download all artifacts)
-/// -> Impute (send/status/log/result/extract/download all artifacts for each suitable input).
-/// Requires a live ParallelModel environment. Dataset generation is cached per profile.
-/// </summary>
 public sealed class Impute_IntegrationTests
 {
     private const string OutputCategory = TestResponseWriterHelper.Impute;
@@ -35,8 +28,6 @@ public sealed class Impute_IntegrationTests
         IReadOnlyList<string> FeatureColumns, string TargetColumn,
         string SourcePath, string Profile);
 
-    // Numeric CSV datasets for the Impute algorithms. TrainTestSplit produces
-    // artifacts that we inspect before using as downstream imputation inputs.
     public static TheoryData<string, string> ImputeRequests => new()
     {
         { "TrainTestSplit", "classification" },
@@ -100,7 +91,6 @@ public sealed class Impute_IntegrationTests
             });
 
             // 2) ModelSelection: send -> status -> log -> result -> extract ALL
-            //    output artifacts, downloading each for examination.
             await WaitForSendSlotAsync(cancellationToken);
             ParallelModelModelSelectionSendResponseModel selectionSend =
                 await SendSelectionAsync(selectionName, client, modelId, dataset,
@@ -184,7 +174,6 @@ public sealed class Impute_IntegrationTests
                 "will be passed as Impute input_blob_id.");
 
             // 3) Impute: EACH compatible ModelSelection blob -> EACH algorithm.
-            //    Every algorithm gets its own numbered log sequence and job ID.
             List<string> failures = new();
             foreach (SelectionArtifact artifact in inputs)
             {
