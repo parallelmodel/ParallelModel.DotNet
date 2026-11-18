@@ -1,0 +1,48 @@
+{
+  "start_time": "2026-11-17T21:45:44.8736715+00:00",
+  "end_time": "2026-11-17T21:45:45.0008365+00:00",
+  "elapsed_milliseconds": 127.16,
+  "status": "published",
+  "job_id": "91d0e14d-2286-4dbf-8cf2-6f81d1e7b291",
+  "topic": "pm.topic.ml.preprocessing",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "91d0e14d-2286-4dbf-8cf2-6f81d1e7b291",
+    "json": {
+      "job_id": "91d0e14d-2286-4dbf-8cf2-6f81d1e7b291",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "5bfacec4-13c7-4819-8851-c1fa8418b615",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "preprocessor_type": "label_binarize",
+        "preprocessor_params": {
+          "classes": [
+            0,
+            1
+          ]
+        },
+        "feature_columns": [],
+        "file_format": "csv"
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "preprocessing-label_binarize-train.zip",
+        "description": "Preprocessing label_binarize on Impute artifact train.csv",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "preprocessing",
+          "impute",
+          "integration-tests",
+          "label_binarize"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target",
+      "keep_other_columns": true,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.preprocessing",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

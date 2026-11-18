@@ -9,7 +9,7 @@ internal static class TestResponseWriterHelper
     public const string Blob = "blob";
     public const string ModelSelection = "model-selection";
     public const string Impute = "impute";
-
+    public const string Preprocessing = "preprocessing";
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
         WriteIndented = true
@@ -26,6 +26,7 @@ internal static class TestResponseWriterHelper
             Dataset => Dataset,
             ModelSelection => ModelSelection,
             Impute => Impute,
+            Preprocessing => Preprocessing,
             _ => throw new ArgumentOutOfRangeException(nameof(category),
                 "Category must be 'authentication', 'blob', 'dataset', 'model-selection', or 'impute'.")
         };

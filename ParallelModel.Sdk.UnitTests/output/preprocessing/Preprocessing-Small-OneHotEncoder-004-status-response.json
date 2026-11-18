@@ -1,0 +1,11 @@
+{
+  "start_time": "2026-11-17T21:46:08.9931813+00:00",
+  "end_time": "2026-11-17T21:46:09.064466+00:00",
+  "elapsed_milliseconds": 71.28,
+  "job_id": "7cf6a90b-6ef9-4753-bb61-b59aba98d55b",
+  "status": "processing",
+  "topic": "pm.topic.ml.preprocessing",
+  "subscription": "cpu.0p5c.1gi",
+  "dead_letter_reason": null,
+  "dead_letter_error_description": null
+}

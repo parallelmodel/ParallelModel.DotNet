@@ -1,0 +1,16 @@
+{
+  "algorithm": "OneHotEncoder",
+  "input_file": "train.csv",
+  "input_blob_id": "5bfacec4-13c7-4819-8851-c1fa8418b615",
+  "columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7"
+  ],
+  "target": null
+}

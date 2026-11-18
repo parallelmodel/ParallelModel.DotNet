@@ -1,0 +1,174 @@
+{
+  "jobId": "d2fca721-a9d4-4ffb-a185-7ae8ed05cbb5",
+  "execution": {
+    "executionName": "spmrgmlcae1caj2-7wd4b",
+    "jobName": "spmrgmlcae1caj2",
+    "container": {
+      "hostname": "spmrgmlcae1caj2-7wd4b-752j8",
+      "replicaName": "spmrgmlcae1caj2-7wd4b-752j8",
+      "processId": 1
+    }
+  },
+  "preprocessor_type": "KBinsDiscretizer",
+  "operation_kind": "transformer",
+  "stats": {
+    "row_count": 48,
+    "column_count": 10,
+    "feature_count": 8,
+    "training_row_count": 48,
+    "test_row_count": 0,
+    "output_feature_count": 24,
+    "output_column_count": 26,
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "output_feature_columns": [
+      "feature_0_0.0",
+      "feature_0_1.0",
+      "feature_0_2.0",
+      "feature_1_0.0",
+      "feature_1_1.0",
+      "feature_1_2.0",
+      "feature_2_0.0",
+      "feature_2_1.0",
+      "feature_2_2.0",
+      "feature_3_0.0",
+      "feature_3_1.0",
+      "feature_3_2.0",
+      "feature_4_0.0",
+      "feature_4_1.0",
+      "feature_4_2.0",
+      "feature_5_0.0",
+      "feature_5_1.0",
+      "feature_5_2.0",
+      "feature_6_0.0",
+      "feature_6_1.0",
+      "feature_6_2.0",
+      "feature_7_0.0",
+      "feature_7_1.0",
+      "feature_7_2.0"
+    ],
+    "retained_columns": [
+      "row_index",
+      "partition"
+    ],
+    "target_column": null,
+    "file_format": "csv",
+    "task_type": "preprocessing",
+    "sparse_output": true,
+    "cross_fitted_training": false
+  },
+  "effective_params": {
+    "n_bins": 3,
+    "encode": "onehot",
+    "strategy": "quantile",
+    "quantile_method": "averaged_inverted_cdf",
+    "dtype": null,
+    "subsample": 200000,
+    "random_state": 42
+  },
+  "learned": {
+    "n_features_in": 8,
+    "n_bins": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "bin_edges": [
+      [
+        -2.907897565915464,
+        0.3808242561962327,
+        1.8252344025650475,
+        3.870812460995921
+      ],
+      [
+        -2.7409548444597016,
+        -0.3276661734204199,
+        0.2905356626511519,
+        2.3741417434005965
+      ],
+      [
+        -4.195868567966449,
+        -0.3121922687679042,
+        0.808621337996732,
+        2.1535201277976945
+      ],
+      [
+        -2.45674705686348,
+        -0.4831153144961258,
+        0.2776962538370583,
+        1.58203818296378
+      ],
+      [
+        -3.1396898797893407,
+        -1.11323964510786,
+        0.7799128755064907,
+        4.539333156937658
+      ],
+      [
+        -2.074004703392071,
+        0.5072966131862879,
+        1.4244384468987512,
+        3.8680056408262327
+      ],
+      [
+        -2.5027595216622154,
+        -0.4493072308524507,
+        0.40918691599361284,
+        2.0550926086214725
+      ],
+      [
+        -3.396524765320046,
+        0.765228063647615,
+        1.863243820602393,
+        5.032491633904709
+      ]
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-17T21:46:52.662712\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "preprocessing-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "transformed.csv",
+    "partitions.csv",
+    "result.json",
+    "transformed.npz"
+  ]
+}

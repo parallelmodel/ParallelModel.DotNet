@@ -1,0 +1,7 @@
+{
+  "algorithm": "KBinsDiscretizer",
+  "job_id": "d2fca721-a9d4-4ffb-a185-7ae8ed05cbb5",
+  "input_blob_id": "4b482c16-4491-4f0e-9732-bcc3aef963f6",
+  "output_blob_id": "379bd078-6a7e-4e9f-953f-a7dc4eeb7e40",
+  "downloaded_bytes": 5520
+}

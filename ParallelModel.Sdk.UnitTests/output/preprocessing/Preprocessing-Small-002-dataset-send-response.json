@@ -1,0 +1,45 @@
+{
+  "start_time": "2026-11-17T21:41:27.2286119+00:00",
+  "end_time": "2026-11-17T21:41:27.5654829+00:00",
+  "elapsed_milliseconds": 336.86,
+  "status": "published",
+  "job_id": "e80a618a-ff95-4c2d-9f06-93ec9f87c9fb",
+  "topic": "pm.topic.ml.datasets",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "e80a618a-ff95-4c2d-9f06-93ec9f87c9fb",
+    "json": {
+      "job_id": "e80a618a-ff95-4c2d-9f06-93ec9f87c9fb",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "algorithm_type": "make_classification",
+        "package_type": "scikit-learn",
+        "algorithm_params": {
+          "flip_y": 0,
+          "n_classes": 2,
+          "n_clusters_per_class": 1,
+          "n_features": 8,
+          "n_informative": 5,
+          "n_redundant": 0,
+          "n_repeated": 0,
+          "n_samples": 64,
+          "random_state": 42
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "preprocessing-smoke-dataset.zip",
+        "description": "Small Dataset -\u003E TrainTestSplit -\u003E Impute -\u003E Preprocessing smoke test",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "preprocessing",
+          "smoke-test"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      }
+    },
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "jobId": "1e53ce9d-e0be-49ca-aae5-42f3e7435424",
+  "execution": {
+    "executionName": "spmrgmlcae1caj2-h8fg7",
+    "jobName": "spmrgmlcae1caj2",
+    "container": {
+      "hostname": "spmrgmlcae1caj2-h8fg7-f6zjn",
+      "replicaName": "spmrgmlcae1caj2-h8fg7-f6zjn",
+      "processId": 1
+    }
+  },
+  "preprocessor_type": "FunctionTransformer",
+  "operation_kind": "transformer",
+  "stats": {
+    "row_count": 48,
+    "column_count": 10,
+    "feature_count": 1,
+    "training_row_count": 48,
+    "test_row_count": 0,
+    "output_feature_count": 1,
+    "output_column_count": 10,
+    "feature_columns": [
+      "row_index"
+    ],
+    "output_feature_columns": [
+      "row_index"
+    ],
+    "retained_columns": [
+      "partition",
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "target_column": null,
+    "file_format": "csv",
+    "task_type": "preprocessing",
+    "sparse_output": false,
+    "cross_fitted_training": false
+  },
+  "effective_params": {
+    "func": "log1p",
+    "inverse_func": "expm1",
+    "validate": false,
+    "accept_sparse": false,
+    "check_inverse": true,
+    "feature_names_out": "one-to-one"
+  },
+  "learned": {
+    "n_features_in": 1
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-17T21:46:58.859980\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "preprocessing-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "transformed.csv",
+    "partitions.csv",
+    "result.json"
+  ]
+}

@@ -4,6 +4,7 @@ using ParallelModel.Sdk.Exceptions;
 using ParallelModel.Sdk.ML.Dataset;
 using ParallelModel.Sdk.ML.Impute;
 using ParallelModel.Sdk.ML.ModelSelection;
+using ParallelModel.Sdk.ML.Preprocessing;
 using System.Net;
 using System.Net.Http.Headers;
 using System.Text;
@@ -37,6 +38,10 @@ namespace ParallelModel.Sdk
         {
             get;
         }
+        public ParallelModelPreprocessingClient PreprocessingClient
+        {
+            get;
+        }
         public ParallelModelClient(
             DefaultParallelModelAuthenticationOptions defaultParallelModelAuthenticationOptions,
             HttpClient? httpClient = null,
@@ -67,6 +72,7 @@ namespace ParallelModel.Sdk
             DatasetClient = new ParallelModelDatasetClient(this);
             ModelSelectionClient = new ParallelModelModelSelectionClient(this);
             ImputeClient = new ParallelModelImputeClient(this);
+            PreprocessingClient = new ParallelModelPreprocessingClient(this);
         }
 
         public Task<string> AuthenticateAsync(

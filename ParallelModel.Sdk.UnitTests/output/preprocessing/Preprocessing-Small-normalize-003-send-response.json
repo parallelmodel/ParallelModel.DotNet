@@ -1,0 +1,54 @@
+{
+  "start_time": "2026-11-17T21:45:56.8910299+00:00",
+  "end_time": "2026-11-17T21:45:56.9886251+00:00",
+  "elapsed_milliseconds": 97.59,
+  "status": "published",
+  "job_id": "3b29b6d0-7e64-4fc7-b306-bd719b205202",
+  "topic": "pm.topic.ml.preprocessing",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "3b29b6d0-7e64-4fc7-b306-bd719b205202",
+    "json": {
+      "job_id": "3b29b6d0-7e64-4fc7-b306-bd719b205202",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "4b482c16-4491-4f0e-9732-bcc3aef963f6",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "preprocessor_type": "normalize",
+        "preprocessor_params": {
+          "return_norm": false
+        },
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv"
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "preprocessing-normalize-imputed.zip",
+        "description": "Preprocessing normalize on Impute artifact imputed.csv",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "preprocessing",
+          "impute",
+          "integration-tests",
+          "normalize"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": null,
+      "keep_other_columns": true,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.preprocessing",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

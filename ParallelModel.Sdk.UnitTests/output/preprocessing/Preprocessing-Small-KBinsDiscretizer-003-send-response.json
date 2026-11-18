@@ -1,0 +1,55 @@
+{
+  "start_time": "2026-11-17T21:45:32.865955+00:00",
+  "end_time": "2026-11-17T21:45:32.9138966+00:00",
+  "elapsed_milliseconds": 47.94,
+  "status": "published",
+  "job_id": "d2fca721-a9d4-4ffb-a185-7ae8ed05cbb5",
+  "topic": "pm.topic.ml.preprocessing",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "d2fca721-a9d4-4ffb-a185-7ae8ed05cbb5",
+    "json": {
+      "job_id": "d2fca721-a9d4-4ffb-a185-7ae8ed05cbb5",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "4b482c16-4491-4f0e-9732-bcc3aef963f6",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "preprocessor_type": "KBinsDiscretizer",
+        "preprocessor_params": {
+          "n_bins": 3,
+          "random_state": 42
+        },
+        "feature_columns": [
+          "feature_0",
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7"
+        ],
+        "file_format": "csv"
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "preprocessing-KBinsDiscretizer-imputed.zip",
+        "description": "Preprocessing KBinsDiscretizer on Impute artifact imputed.csv",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "preprocessing",
+          "impute",
+          "integration-tests",
+          "KBinsDiscretizer"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": null,
+      "keep_other_columns": true,
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.preprocessing",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

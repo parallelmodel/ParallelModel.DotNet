@@ -1,0 +1,85 @@
+{
+  "jobId": "91d0e14d-2286-4dbf-8cf2-6f81d1e7b291",
+  "execution": {
+    "executionName": "spmrgmlcae1caj2-fhdq2",
+    "jobName": "spmrgmlcae1caj2",
+    "container": {
+      "hostname": "spmrgmlcae1caj2-fhdq2-t2djg",
+      "replicaName": "spmrgmlcae1caj2-fhdq2-t2djg",
+      "processId": 1
+    }
+  },
+  "preprocessor_type": "label_binarize",
+  "operation_kind": "function",
+  "stats": {
+    "row_count": 48,
+    "column_count": 9,
+    "feature_count": 1,
+    "training_row_count": 48,
+    "test_row_count": 0,
+    "output_feature_count": 1,
+    "output_column_count": 9,
+    "feature_columns": [],
+    "output_feature_columns": [
+      "target__1"
+    ],
+    "retained_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "target_column": "target",
+    "file_format": "csv",
+    "task_type": "preprocessing",
+    "sparse_output": false,
+    "cross_fitted_training": false
+  },
+  "effective_params": {
+    "neg_label": 0,
+    "pos_label": 1,
+    "sparse_output": false,
+    "classes": [
+      0,
+      1
+    ]
+  },
+  "learned": {},
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-17T21:45:55.183305\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "preprocessing-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "transformed.csv",
+    "partitions.csv",
+    "result.json"
+  ]
+}

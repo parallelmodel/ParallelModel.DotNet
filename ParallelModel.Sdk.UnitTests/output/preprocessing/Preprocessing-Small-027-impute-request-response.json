@@ -1,0 +1,48 @@
+{
+  "input": {
+    "input_blob_id": "5bfacec4-13c7-4819-8851-c1fa8418b615",
+    "classifier_type": "SimpleImputer",
+    "classifier_params": {
+      "strategy": "mean",
+      "add_indicator": false,
+      "keep_empty_features": true
+    },
+    "data_type": "numeric",
+    "feature_columns": [
+      "feature_0",
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7"
+    ],
+    "file_format": "csv",
+    "missing_tokens": [
+      "",
+      "NA",
+      "NaN",
+      "nan",
+      "null",
+      "?"
+    ],
+    "evaluation": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "shuffle": true
+    },
+    "generate_graphs": false
+  },
+  "output": {
+    "name": "preprocessing-smoke-impute.zip",
+    "description": "One SimpleImputer run",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "preprocessing",
+      "smoke-test"
+    ]
+  },
+  "request_timeout_seconds": 300
+}
