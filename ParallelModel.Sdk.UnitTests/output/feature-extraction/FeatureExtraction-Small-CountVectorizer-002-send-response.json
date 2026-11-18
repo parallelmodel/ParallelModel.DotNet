@@ -1,0 +1,51 @@
+{
+  "start_time": "2026-11-18T14:42:54.8849502+00:00",
+  "end_time": "2026-11-18T14:42:54.9784159+00:00",
+  "elapsed_milliseconds": 93.46,
+  "status": "published",
+  "job_id": "8af7a3c8-06f5-4c03-bade-992bf46301f8",
+  "topic": "pm.topic.ml.featureextraction",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "8af7a3c8-06f5-4c03-bade-992bf46301f8",
+    "json": {
+      "job_id": "8af7a3c8-06f5-4c03-bade-992bf46301f8",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "9cc97d50-bbdb-43b4-906b-bf5316f3ae48",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "classifier_type": "CountVectorizer",
+        "classifier_params": {
+          "ngram_range": [
+            1,
+            1
+          ],
+          "min_df": 1,
+          "lowercase": true
+        },
+        "text_column": "text",
+        "file_format": "csv"
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "CountVectorizer text features",
+        "description": "Text features, fitted transformer and extraction diagnostics.",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "text",
+          "feature-extraction"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "shuffle": true
+      },
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.featureextraction",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "Algorithm": "HashingVectorizer",
+  "JobId": "4b274c17-585c-4c54-8db6-a8b72d69e4e8",
+  "InputBlobId": "9cc97d50-bbdb-43b4-906b-bf5316f3ae48",
+  "ArtifactBlobId": "111112b2-ed42-4e93-bb34-a5196782c666",
+  "ArtifactPath": "model.joblib",
+  "DownloadedBytes": 827
+}

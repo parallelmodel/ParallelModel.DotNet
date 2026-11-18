@@ -1,0 +1,8 @@
+{
+  "Algorithm": "TfidfTransformer",
+  "JobId": "e5051c8c-c4a9-4bfd-ae45-b1921362a990",
+  "InputBlobId": "9cc97d50-bbdb-43b4-906b-bf5316f3ae48",
+  "ArtifactBlobId": "6c611555-f938-4b9a-9208-4ca10ca8c849",
+  "ArtifactPath": "model.joblib",
+  "DownloadedBytes": 25021
+}
