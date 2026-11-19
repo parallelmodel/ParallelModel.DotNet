@@ -1,0 +1,491 @@
+[
+  {
+    "timestamp": "2026-11-18T16:53:26.9130218+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking delivery count",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9130575+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking delivery count",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9130952+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "registering automatic lock renewal",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.913097+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "registering automatic lock renewal",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9130983+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "checking topic cancellation control",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9131638+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "checking topic cancellation control",
+      "jobId": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.913172+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "validating job input models",
+      "jobId": null
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9154009+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "validating job input models",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9154339+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "configuring ParallelModel client",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9155281+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "configuring ParallelModel client",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:26.9155356+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "authenticating with ParallelModel (attempt 1/3)",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.3863323+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "authenticating with ParallelModel (attempt 1/3)",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.471
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.3863621+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "downloading input blob",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.5441816+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "downloading input blob",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.158
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.5442174+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "reading input table",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.5570995+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "reading input table",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.013
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.5571335+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "fitting sklearn.feature_selection.SelectFromModel",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6108919+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "fitting sklearn.feature_selection.SelectFromModel",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.054
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6109265+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving model.joblib",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6226548+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving model.joblib",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.012
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6226873+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing selected_dataset.csv",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.631721+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing selected_dataset.csv",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.009
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6317618+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "writing feature_scores.csv",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6335817+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "writing feature_scores.csv",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.002
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6336019+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "saving result.json",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6348539+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "saving result.json",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6348692+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "creating feature-selection-output.zip",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6362931+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "creating feature-selection-output.zip",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.001
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.6365717+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "uploading feature-selection-output.zip",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7507228+00:00",
+    "log": {
+      "event_type": "feature_selection_blob_uploaded",
+      "job_id": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "upload_status_code": 200,
+      "archive_name": "feature-selection-output.zip",
+      "archive_size_bytes": 21328,
+      "blob_record": {
+        "id": "84859adf-2d60-467a-81b4-3230e98d04ca",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "application_id": "spmrgmlcae3caj3",
+        "name": "feature-selection-SelectFromModel",
+        "description": "scikit-learn SelectFromModel integration-test output",
+        "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/bc4b8a784be24b12a25d4444533c32b8.zip",
+        "container_name": "models",
+        "storage_account_name": "spmrgstoragesa1",
+        "blob_version_id": "2026-11-18T16:53:27.6978036Z",
+        "file_size_bytes": 21328,
+        "record_status": "Available",
+        "record_type": "Generic",
+        "extension_type": "Unknown",
+        "access_tier": "Hot",
+        "is_encrypted": true,
+        "encryption_algorithm_name": "CustomerProvidedAes256",
+        "created_by": "spmrgmlcae3caj3",
+        "created_at": "2026-11-18T16:53:27.712283\u002B00:00",
+        "modified_by": "spmrgmlcae3caj3",
+        "modified_at": "2026-11-18T16:53:27.712283\u002B00:00",
+        "is_deleted": false,
+        "deleted_by": "",
+        "deleted_at": null,
+        "last_access_by": "spmrgmlcae3caj3",
+        "last_access_at": "2026-11-18T16:53:27.712283\u002B00:00",
+        "tags": [
+          "feature-selection",
+          "selectfrommodel",
+          "integration-test"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.751664+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "uploading feature-selection-output.zip",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.115
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7516885+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "building typed job output",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7516981+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "building typed job output",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7517563+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "serializing job output models",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7521096+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "serializing job output models",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.0
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7521279+00:00",
+    "log": {
+      "status": "stage_started",
+      "stage": "completing message",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e"
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7524236+00:00",
+    "log": {
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "execution": {
+        "executionName": "spmrgmlcae3caj3-wnvr6",
+        "jobName": "spmrgmlcae3caj3",
+        "container": {
+          "hostname": "spmrgmlcae3caj3-wnvr6-fb8s9",
+          "replicaName": "spmrgmlcae3caj3-wnvr6-fb8s9",
+          "processId": 1
+        }
+      },
+      "classifier_type": "SelectFromModel",
+      "result": {
+        "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+        "execution": {
+          "executionName": "spmrgmlcae3caj3-wnvr6",
+          "jobName": "spmrgmlcae3caj3",
+          "container": {
+            "hostname": "spmrgmlcae3caj3-wnvr6-fb8s9",
+            "replicaName": "spmrgmlcae3caj3-wnvr6-fb8s9",
+            "processId": 1
+          }
+        },
+        "classifier_type": "SelectFromModel",
+        "stats": {
+          "row_count": 178,
+          "column_count": 9,
+          "feature_count": 8,
+          "selected_feature_count": 2,
+          "selected_feature_columns": [
+            "feature_1",
+            "feature_7"
+          ],
+          "training_row_count": 142,
+          "test_row_count": 36,
+          "feature_columns": [
+            "feature_1",
+            "feature_2",
+            "feature_3",
+            "feature_4",
+            "feature_5",
+            "feature_6",
+            "feature_7",
+            "feature_8"
+          ],
+          "target_columns": [
+            "label"
+          ],
+          "file_format": "csv",
+          "task_type": "classification",
+          "metrics": {
+            "selection_fraction": 0.25
+          }
+        },
+        "effective_params": {
+          "estimator": {
+            "type": "RandomForestClassifier",
+            "params": {
+              "n_estimators": 30,
+              "random_state": 42
+            }
+          },
+          "threshold": "mean"
+        },
+        "learned": {
+          "n_features_in": 8,
+          "threshold": 0.125
+        },
+        "warnings": [],
+        "runtime": {
+          "captured_at_utc": "2026-11-18T16:53:27.543869\u002B00:00",
+          "python": {
+            "version": "3.12.16",
+            "implementation": "CPython"
+          },
+          "packages": {
+            "scikit-learn": "1.9.1",
+            "numpy": "2.5.4",
+            "pandas": "3.0.6",
+            "scipy": "1.18.1",
+            "pydantic": "2.14.1",
+            "joblib": "1.6.0",
+            "matplotlib": "3.11.2",
+            "azure-servicebus": "7.14.3",
+            "parallelmodel": "1.0.0"
+          },
+          "environment": {
+            "os": "Linux",
+            "os_release": "6.6.159.1-2.azl3",
+            "architecture": "x86_64",
+            "region": "uk1"
+          }
+        },
+        "artifact_format": "zip",
+        "artifact_archive": "feature-selection-output.zip",
+        "artifact_files": [
+          "model.joblib",
+          "feature_scores.csv",
+          "result.json",
+          "selected_dataset.csv"
+        ]
+      },
+      "elapsed_seconds": 0.836,
+      "upload_status_code": 200,
+      "upload_response": {
+        "id": "84859adf-2d60-467a-81b4-3230e98d04ca",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "application_id": "spmrgmlcae3caj3",
+        "name": "feature-selection-SelectFromModel",
+        "description": "scikit-learn SelectFromModel integration-test output",
+        "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/bc4b8a784be24b12a25d4444533c32b8.zip",
+        "container_name": "models",
+        "storage_account_name": "spmrgstoragesa1",
+        "blob_version_id": "2026-11-18T16:53:27.6978036Z",
+        "file_size_bytes": 21328,
+        "record_status": "Available",
+        "record_type": "Generic",
+        "extension_type": "Unknown",
+        "access_tier": "Hot",
+        "is_encrypted": true,
+        "encryption_algorithm_name": "CustomerProvidedAes256",
+        "created_by": "spmrgmlcae3caj3",
+        "created_at": "2026-11-18T16:53:27.712283\u002B00:00",
+        "modified_by": "spmrgmlcae3caj3",
+        "modified_at": "2026-11-18T16:53:27.712283\u002B00:00",
+        "is_deleted": false,
+        "deleted_by": "",
+        "deleted_at": null,
+        "last_access_by": "spmrgmlcae3caj3",
+        "last_access_at": "2026-11-18T16:53:27.712283\u002B00:00",
+        "tags": [
+          "feature-selection",
+          "selectfrommodel",
+          "integration-test"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-18T16:53:27.7524374+00:00",
+    "log": {
+      "status": "stage_completed",
+      "stage": "completing message",
+      "jobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "elapsed_seconds": 0.0
+    }
+  }
+]

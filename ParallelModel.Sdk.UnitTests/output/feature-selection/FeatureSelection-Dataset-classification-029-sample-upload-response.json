@@ -1,0 +1,46 @@
+{
+  "StatusCode": 200,
+  "Data": {
+    "id": "5e620458-653e-4da3-a52b-121825d3332e",
+    "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+    "application_id": "b12f4346-de3b-4803-9fdb-b930c286c4e4",
+    "name": "feature-selection-classification.csv",
+    "description": "8-feature classification sample from load_wine",
+    "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/d925253f815c4d5d83eecb082ab5ec43.csv",
+    "container_name": "models",
+    "storage_account_name": "spmrgstoragesa1",
+    "blob_version_id": "2026-11-18T16:36:10.9037401Z",
+    "file_size_bytes": 28424,
+    "record_status": "Available",
+    "record_type": "Generic",
+    "extension_type": "Csv",
+    "access_tier": "Hot",
+    "is_encrypted": true,
+    "encryption_algorithm_name": "CustomerProvidedAes256",
+    "created_by": "b12f4346de3b48039fdbb930c286c4e4",
+    "created_at": "2026-11-18T16:36:10.9221096+00:00",
+    "modified_by": "b12f4346de3b48039fdbb930c286c4e4",
+    "modified_at": "2026-11-18T16:36:10.9221096+00:00",
+    "is_deleted": false,
+    "deleted_by": "",
+    "deleted_at": null,
+    "last_access_by": "b12f4346de3b48039fdbb930c286c4e4",
+    "last_access_at": "2026-11-18T16:36:10.9221096+00:00",
+    "tags": [
+      "feature-selection",
+      "classification",
+      "integration-test"
+    ]
+  },
+  "Text": "{\u0022id\u0022:\u00225e620458-653e-4da3-a52b-121825d3332e\u0022,\u0022model_id\u0022:\u0022a16e8a05-ea2a-4465-b463-36b6b167ab1a\u0022,\u0022application_id\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022name\u0022:\u0022feature-selection-classification.csv\u0022,\u0022description\u0022:\u00228-feature classification sample from load_wine\u0022,\u0022blob_name\u0022:\u0022a16e8a05ea2a4465b46336b6b167ab1a/d925253f815c4d5d83eecb082ab5ec43.csv\u0022,\u0022container_name\u0022:\u0022models\u0022,\u0022storage_account_name\u0022:\u0022spmrgstoragesa1\u0022,\u0022blob_version_id\u0022:\u00222026-11-18T16:36:10.9037401Z\u0022,\u0022file_size_bytes\u0022:28424,\u0022record_status\u0022:\u0022Available\u0022,\u0022record_type\u0022:\u0022Generic\u0022,\u0022extension_type\u0022:\u0022Csv\u0022,\u0022access_tier\u0022:\u0022Hot\u0022,\u0022is_encrypted\u0022:true,\u0022encryption_algorithm_name\u0022:\u0022CustomerProvidedAes256\u0022,\u0022created_by\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022created_at\u0022:\u00222026-11-18T16:36:10.9221096\u002B00:00\u0022,\u0022modified_by\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022modified_at\u0022:\u00222026-11-18T16:36:10.9221096\u002B00:00\u0022,\u0022is_deleted\u0022:false,\u0022deleted_by\u0022:\u0022\u0022,\u0022deleted_at\u0022:null,\u0022last_access_by\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022last_access_at\u0022:\u00222026-11-18T16:36:10.9221096\u002B00:00\u0022,\u0022tags\u0022:[\u0022feature-selection\u0022,\u0022classification\u0022,\u0022integration-test\u0022]}",
+  "Headers": {
+    "Date": "Wed, 18 Nov 2026 16:36:10 GMT",
+    "Cache-Control": "private",
+    "Transfer-Encoding": "chunked",
+    "api-supported-versions": "1.0",
+    "X-Powered-By": "ASP.NET",
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "Ok": true,
+  "StatusCodeNumber": 200
+}

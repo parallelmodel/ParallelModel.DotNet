@@ -1,0 +1,87 @@
+{
+  "jobId": "21419f13-91ae-4419-860e-1f7e65e6a59d",
+  "execution": {
+    "executionName": "spmrgmlcae3caj3-xx8l4",
+    "jobName": "spmrgmlcae3caj3",
+    "container": {
+      "hostname": "spmrgmlcae3caj3-xx8l4-fnt7c",
+      "replicaName": "spmrgmlcae3caj3-xx8l4-fnt7c",
+      "processId": 1
+    }
+  },
+  "classifier_type": "r_regression",
+  "stats": {
+    "row_count": 200,
+    "column_count": 9,
+    "feature_count": 8,
+    "selected_feature_count": 0,
+    "selected_feature_columns": [],
+    "training_row_count": 160,
+    "test_row_count": 40,
+    "feature_columns": [
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8"
+    ],
+    "target_columns": [
+      "target_regression"
+    ],
+    "file_format": "csv",
+    "task_type": "function",
+    "metrics": {}
+  },
+  "effective_params": {
+    "center": true,
+    "force_finite": true
+  },
+  "learned": {
+    "scores": [
+      0.1537086226087957,
+      0.039379059367833265,
+      0.5979337645713784,
+      0.39119751020033544,
+      0.16202064659385867,
+      0.11107802611103303,
+      -0.34312954139413154,
+      0.36491530987068876
+    ],
+    "pvalues": null
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-18T16:59:13.213212\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "feature-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "feature_scores.csv",
+    "result.json"
+  ]
+}

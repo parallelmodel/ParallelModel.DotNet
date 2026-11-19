@@ -1,0 +1,96 @@
+{
+  "jobId": "49d0ce2c-61a2-4c78-b935-92d06cde81d6",
+  "execution": {
+    "executionName": "spmrgmlcae3caj3-jdp48",
+    "jobName": "spmrgmlcae3caj3",
+    "container": {
+      "hostname": "spmrgmlcae3caj3-jdp48-ctnn2",
+      "replicaName": "spmrgmlcae3caj3-jdp48-ctnn2",
+      "processId": 1
+    }
+  },
+  "classifier_type": "f_regression",
+  "stats": {
+    "row_count": 200,
+    "column_count": 9,
+    "feature_count": 8,
+    "selected_feature_count": 0,
+    "selected_feature_columns": [],
+    "training_row_count": 160,
+    "test_row_count": 40,
+    "feature_columns": [
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8"
+    ],
+    "target_columns": [
+      "target_regression"
+    ],
+    "file_format": "csv",
+    "task_type": "function",
+    "metrics": {}
+  },
+  "effective_params": {
+    "center": true,
+    "force_finite": true
+  },
+  "learned": {
+    "scores": [
+      3.8232922296348195,
+      0.24539276312728708,
+      87.9238843108197,
+      28.548548971268065,
+      4.259421767863493,
+      1.9738093122629068,
+      21.085100457367943,
+      24.27190743434075
+    ],
+    "pvalues": [
+      0.052309111553503894,
+      0.6210262753152193,
+      6.937061383181142e-17,
+      3.1402495096053283e-7,
+      0.04066862472200175,
+      0.16200711194153022,
+      8.91826844890853e-6,
+      2.092235639280082e-6
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-18T16:57:51.596693\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "feature-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "feature_scores.csv",
+    "result.json"
+  ]
+}

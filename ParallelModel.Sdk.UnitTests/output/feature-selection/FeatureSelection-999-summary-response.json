@@ -1,0 +1,217 @@
+{
+  "expected_dataset_jobs": 2,
+  "expected_feature_selection_jobs": 17,
+  "datasets": [
+    {
+      "Profile": "classification",
+      "Algorithm": "load_wine",
+      "DatasetJobId": "006add29-0ce3-4f77-8438-557c6a131a5c",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "RowCount": 178,
+      "FeatureColumns": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6",
+        "feature_7",
+        "feature_8"
+      ],
+      "TargetColumn": "label"
+    },
+    {
+      "Profile": "regression",
+      "Algorithm": "load_diabetes",
+      "DatasetJobId": "f22248c0-165b-4050-a721-c417603c6456",
+      "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
+      "RowCount": 200,
+      "FeatureColumns": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6",
+        "feature_7",
+        "feature_8"
+      ],
+      "TargetColumn": "target_regression"
+    }
+  ],
+  "succeeded": [
+    "VarianceThreshold",
+    "chi2",
+    "f_classif",
+    "mutual_info_classif",
+    "GenericUnivariateSelect",
+    "SelectKBest",
+    "SelectPercentile",
+    "SelectFpr",
+    "SelectFdr",
+    "SelectFwe",
+    "SelectFromModel",
+    "RFE",
+    "RFECV",
+    "SequentialFeatureSelector",
+    "f_regression",
+    "r_regression",
+    "mutual_info_regression"
+  ],
+  "failed": [],
+  "jobs": [
+    {
+      "Algorithm": "VarianceThreshold",
+      "DatasetProfile": "classification",
+      "JobId": "3c643e2b-6dbb-403a-81c6-b5593c458aad",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "76e7b491-03da-41d2-a687-4d02822329da",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 340
+    },
+    {
+      "Algorithm": "chi2",
+      "DatasetProfile": "classification",
+      "JobId": "65ae13b7-084a-4294-8971-9d727d17d2c9",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "ee8c7c44-8bed-41dc-a8aa-38750133960a",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 444
+    },
+    {
+      "Algorithm": "f_classif",
+      "DatasetProfile": "classification",
+      "JobId": "af444907-de7d-4c84-8b02-d911dc3c4a3e",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "7ca2c400-5cba-438e-a8bd-ece077005157",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 459
+    },
+    {
+      "Algorithm": "mutual_info_classif",
+      "DatasetProfile": "classification",
+      "JobId": "9b4a4604-40c7-4e45-ba43-f5a0009a673c",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "dc6b974e-9d55-446b-9bfd-afe18968bac0",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 301
+    },
+    {
+      "Algorithm": "GenericUnivariateSelect",
+      "DatasetProfile": "classification",
+      "JobId": "9766b224-62b2-46c3-9442-5cbd906b8452",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "37898561-0d2e-4429-9ddb-ab3d2b302c1d",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 496
+    },
+    {
+      "Algorithm": "SelectKBest",
+      "DatasetProfile": "classification",
+      "JobId": "66fdc939-71f9-4748-a79a-f936e7e80548",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "46c8606f-a828-4343-8a3e-28d74d6a8552",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 496
+    },
+    {
+      "Algorithm": "SelectPercentile",
+      "DatasetProfile": "classification",
+      "JobId": "60ca9ac7-48b1-4f79-9050-55d8bc010733",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "462d446a-6389-4bef-b454-29c0c0f806e7",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 495
+    },
+    {
+      "Algorithm": "SelectFpr",
+      "DatasetProfile": "classification",
+      "JobId": "b3471b27-fd8a-4d1e-bb28-e1477a7d651d",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "ee9ccd05-1c73-4432-ba4d-905b3433f086",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 491
+    },
+    {
+      "Algorithm": "SelectFdr",
+      "DatasetProfile": "classification",
+      "JobId": "f278c1d5-d9f9-4829-ac36-afeedb7371f5",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "ac2c29ef-6160-459a-9a32-c8f89ef186e9",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 491
+    },
+    {
+      "Algorithm": "SelectFwe",
+      "DatasetProfile": "classification",
+      "JobId": "4c640c93-720a-42ad-a2d5-e5ffba0d5a71",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "9a92e1c3-252c-408e-8005-9b5b7d5e2da8",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 491
+    },
+    {
+      "Algorithm": "SelectFromModel",
+      "DatasetProfile": "classification",
+      "JobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "6cdf30db-2240-4b0e-bcba-00cf9f3df6d1",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 340
+    },
+    {
+      "Algorithm": "RFE",
+      "DatasetProfile": "classification",
+      "JobId": "15c5c85b-93a4-4f8a-abd2-f68756146f22",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "ca7ae87c-f943-4208-abb3-63358edae6b4",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 212
+    },
+    {
+      "Algorithm": "RFECV",
+      "DatasetProfile": "classification",
+      "JobId": "ead74b12-79fe-4184-96bd-28fd8fd6606e",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "15cb9523-50bf-4bc3-ae7e-90ebe3de327b",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 209
+    },
+    {
+      "Algorithm": "SequentialFeatureSelector",
+      "DatasetProfile": "classification",
+      "JobId": "4fa116a4-11be-4847-926f-7f560a501bd5",
+      "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+      "ArtifactBlobId": "7bcff2a5-b738-4956-85bf-73ba4b7140ad",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 188
+    },
+    {
+      "Algorithm": "f_regression",
+      "DatasetProfile": "regression",
+      "JobId": "49d0ce2c-61a2-4c78-b935-92d06cde81d6",
+      "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
+      "ArtifactBlobId": "ad2e532e-f83c-408b-af59-260a6e1112a5",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 452
+    },
+    {
+      "Algorithm": "r_regression",
+      "DatasetProfile": "regression",
+      "JobId": "21419f13-91ae-4419-860e-1f7e65e6a59d",
+      "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
+      "ArtifactBlobId": "58f82b0a-12ee-44f0-a831-8025f4f1d0b0",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 303
+    },
+    {
+      "Algorithm": "mutual_info_regression",
+      "DatasetProfile": "regression",
+      "JobId": "35dcdfed-860c-4d13-a35c-28c457096446",
+      "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
+      "ArtifactBlobId": "a9d04515-44cc-4ab1-a55a-abab880ea979",
+      "ArtifactPath": "feature_scores.csv",
+      "DownloadedBytes": 307
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "Algorithm": "SelectPercentile",
+  "DatasetProfile": "classification",
+  "JobId": "60ca9ac7-48b1-4f79-9050-55d8bc010733",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "462d446a-6389-4bef-b454-29c0c0f806e7",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 495
+}

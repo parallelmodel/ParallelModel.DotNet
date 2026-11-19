@@ -1,0 +1,26 @@
+{
+  "file": "C:\\GitHub\\parallelmodel\\ParallelModel.DotNet\\ParallelModel.Sdk.UnitTests\\output\\feature-selection\\artifacts\\feature-selection-classification-006add290ce34f778438557c6a131a5c.csv",
+  "rows": 178,
+  "original_feature_columns": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols"
+  ],
+  "normalized_feature_columns": [
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8"
+  ],
+  "target_column": "label",
+  "bytes": 28424
+}

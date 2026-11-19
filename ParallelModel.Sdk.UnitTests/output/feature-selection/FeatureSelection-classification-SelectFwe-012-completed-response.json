@@ -1,0 +1,9 @@
+{
+  "Algorithm": "SelectFwe",
+  "DatasetProfile": "classification",
+  "JobId": "4c640c93-720a-42ad-a2d5-e5ffba0d5a71",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "9a92e1c3-252c-408e-8005-9b5b7d5e2da8",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 491
+}

@@ -1,0 +1,9 @@
+{
+  "Algorithm": "f_classif",
+  "DatasetProfile": "classification",
+  "JobId": "af444907-de7d-4c84-8b02-d911dc3c4a3e",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "7ca2c400-5cba-438e-a8bd-ece077005157",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 459
+}

@@ -1,0 +1,9 @@
+{
+  "Algorithm": "RFECV",
+  "DatasetProfile": "classification",
+  "JobId": "ead74b12-79fe-4184-96bd-28fd8fd6606e",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "15cb9523-50bf-4bc3-ae7e-90ebe3de327b",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 209
+}

@@ -1,0 +1,49 @@
+{
+  "input": {
+    "input_blob_id": "5e620458-653e-4da3-a52b-121825d3332e",
+    "file_format": "csv",
+    "data_type": "numeric_table",
+    "feature_columns": [
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8"
+    ],
+    "algorithm_type": "RFE",
+    "algorithm_params": {
+      "estimator": {
+        "type": "LogisticRegression",
+        "params": {
+          "max_iter": 250,
+          "random_state": 42
+        }
+      },
+      "n_features_to_select": 3,
+      "step": 1
+    },
+    "evaluation": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "shuffle": true,
+      "stratify": false
+    },
+    "generate_graphs": false,
+    "target_column": "label"
+  },
+  "output": {
+    "name": "feature-selection-RFE",
+    "description": "scikit-learn RFE integration-test output",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "feature-selection",
+      "rfe",
+      "integration-test"
+    ]
+  },
+  "request_timeout_seconds": 300
+}

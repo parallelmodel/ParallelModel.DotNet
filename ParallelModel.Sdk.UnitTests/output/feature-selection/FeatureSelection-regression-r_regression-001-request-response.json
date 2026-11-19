@@ -1,0 +1,42 @@
+{
+  "input": {
+    "input_blob_id": "76e62e21-bd43-4407-afea-8afc10f588b5",
+    "file_format": "csv",
+    "data_type": "numeric_table",
+    "feature_columns": [
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8"
+    ],
+    "algorithm_type": "r_regression",
+    "algorithm_params": {
+      "center": true,
+      "force_finite": true
+    },
+    "evaluation": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "shuffle": true,
+      "stratify": false
+    },
+    "generate_graphs": false,
+    "target_column": "target_regression"
+  },
+  "output": {
+    "name": "feature-selection-r_regression",
+    "description": "scikit-learn r_regression integration-test output",
+    "record_type": "Generic",
+    "access_tier": "Hot",
+    "tags": [
+      "feature-selection",
+      "r_regression",
+      "integration-test"
+    ]
+  },
+  "request_timeout_seconds": 300
+}

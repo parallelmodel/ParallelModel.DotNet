@@ -1,0 +1,9 @@
+{
+  "Algorithm": "SelectFromModel",
+  "DatasetProfile": "classification",
+  "JobId": "c3326ecd-5dc3-42c5-b2e6-47b7f1f7809e",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "6cdf30db-2240-4b0e-bcba-00cf9f3df6d1",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 340
+}

@@ -1,0 +1,9 @@
+{
+  "Algorithm": "RFE",
+  "DatasetProfile": "classification",
+  "JobId": "15c5c85b-93a4-4f8a-abd2-f68756146f22",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "ca7ae87c-f943-4208-abb3-63358edae6b4",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 212
+}

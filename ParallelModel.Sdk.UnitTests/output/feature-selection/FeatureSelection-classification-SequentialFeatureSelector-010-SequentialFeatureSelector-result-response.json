@@ -1,0 +1,93 @@
+{
+  "jobId": "4fa116a4-11be-4847-926f-7f560a501bd5",
+  "execution": {
+    "executionName": "spmrgmlcae3caj3-cbjrm",
+    "jobName": "spmrgmlcae3caj3",
+    "container": {
+      "hostname": "spmrgmlcae3caj3-cbjrm-24664",
+      "replicaName": "spmrgmlcae3caj3-cbjrm-24664",
+      "processId": 1
+    }
+  },
+  "classifier_type": "SequentialFeatureSelector",
+  "stats": {
+    "row_count": 178,
+    "column_count": 9,
+    "feature_count": 8,
+    "selected_feature_count": 3,
+    "selected_feature_columns": [
+      "feature_1",
+      "feature_3",
+      "feature_7"
+    ],
+    "training_row_count": 142,
+    "test_row_count": 36,
+    "feature_columns": [
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8"
+    ],
+    "target_columns": [
+      "label"
+    ],
+    "file_format": "csv",
+    "task_type": "classification",
+    "metrics": {
+      "selection_fraction": 0.375
+    }
+  },
+  "effective_params": {
+    "estimator": {
+      "type": "LogisticRegression",
+      "params": {
+        "max_iter": 250,
+        "random_state": 42
+      }
+    },
+    "n_features_to_select": 3,
+    "direction": "forward",
+    "cv": 3
+  },
+  "learned": {
+    "n_features_in": 8,
+    "n_features_to_select": 3
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-18T16:56:31.326458\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "feature-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "feature_scores.csv",
+    "result.json",
+    "selected_dataset.csv"
+  ]
+}

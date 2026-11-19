@@ -1,0 +1,9 @@
+{
+  "Algorithm": "f_regression",
+  "DatasetProfile": "regression",
+  "JobId": "49d0ce2c-61a2-4c78-b935-92d06cde81d6",
+  "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
+  "ArtifactBlobId": "ad2e532e-f83c-408b-af59-260a6e1112a5",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 452
+}

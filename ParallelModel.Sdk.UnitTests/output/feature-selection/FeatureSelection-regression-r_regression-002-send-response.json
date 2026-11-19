@@ -1,0 +1,59 @@
+{
+  "start_time": "2026-11-18T16:58:03.7600393+00:00",
+  "end_time": "2026-11-18T16:58:03.837839+00:00",
+  "elapsed_milliseconds": 77.8,
+  "status": "published",
+  "job_id": "21419f13-91ae-4419-860e-1f7e65e6a59d",
+  "topic": "pm.topic.ml.featureselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "21419f13-91ae-4419-860e-1f7e65e6a59d",
+    "json": {
+      "job_id": "21419f13-91ae-4419-860e-1f7e65e6a59d",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "76e62e21-bd43-4407-afea-8afc10f588b5",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7",
+          "feature_8"
+        ],
+        "file_format": "csv",
+        "classifier_type": "r_regression",
+        "classifier_params": {
+          "center": true,
+          "force_finite": true
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "feature-selection-r_regression",
+        "description": "scikit-learn r_regression integration-test output",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "feature-selection",
+          "r_regression",
+          "integration-test"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "target_regression",
+      "evaluation": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "shuffle": true,
+        "stratify": false
+      },
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.featureselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}

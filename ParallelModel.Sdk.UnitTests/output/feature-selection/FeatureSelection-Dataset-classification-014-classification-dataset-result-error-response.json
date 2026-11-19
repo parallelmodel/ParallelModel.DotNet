@@ -1,0 +1,9 @@
+{
+  "status_code": 404,
+  "ErrorCode": "Job result not found.",
+  "Detail": null,
+  "TraceId": null,
+  "RequestId": null,
+  "ValidationErrors": {},
+  "RetryAfter": null
+}

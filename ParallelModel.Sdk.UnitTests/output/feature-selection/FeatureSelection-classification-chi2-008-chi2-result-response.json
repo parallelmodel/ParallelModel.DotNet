@@ -1,0 +1,93 @@
+{
+  "jobId": "65ae13b7-084a-4294-8971-9d727d17d2c9",
+  "execution": {
+    "executionName": "spmrgmlcae3caj3-jzg95",
+    "jobName": "spmrgmlcae3caj3",
+    "container": {
+      "hostname": "spmrgmlcae3caj3-jzg95-dpvf5",
+      "replicaName": "spmrgmlcae3caj3-jzg95-dpvf5",
+      "processId": 1
+    }
+  },
+  "classifier_type": "chi2",
+  "stats": {
+    "row_count": 178,
+    "column_count": 9,
+    "feature_count": 8,
+    "selected_feature_count": 0,
+    "selected_feature_columns": [],
+    "training_row_count": 142,
+    "test_row_count": 36,
+    "feature_columns": [
+      "feature_1",
+      "feature_2",
+      "feature_3",
+      "feature_4",
+      "feature_5",
+      "feature_6",
+      "feature_7",
+      "feature_8"
+    ],
+    "target_columns": [
+      "label"
+    ],
+    "file_format": "csv",
+    "task_type": "function",
+    "metrics": {}
+  },
+  "effective_params": {},
+  "learned": {
+    "scores": [
+      7.2125723074004995,
+      6.523992172168875,
+      0.7320682793389341,
+      2.9795997397321026,
+      1.0797031760416311,
+      7.192692398719588,
+      12.977246747164553,
+      4.298541615659482
+    ],
+    "pvalues": [
+      0.027152500057287254,
+      0.03831184789619831,
+      0.6934791256574879,
+      0.22541776391280208,
+      0.5828347456136482,
+      0.02742374049359187,
+      0.0015206409223108373,
+      0.1165691280853827
+    ]
+  },
+  "warnings": [],
+  "runtime": {
+    "captured_at_utc": "2026-11-18T16:39:29.747568\u002B00:00",
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "pydantic": "2.14.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "azure-servicebus": "7.14.3",
+      "parallelmodel": "1.0.0"
+    },
+    "environment": {
+      "os": "Linux",
+      "os_release": "6.6.159.1-2.azl3",
+      "architecture": "x86_64",
+      "region": "uk1"
+    }
+  },
+  "artifact_format": "zip",
+  "artifact_archive": "feature-selection-output.zip",
+  "artifact_files": [
+    "model.joblib",
+    "feature_scores.csv",
+    "result.json"
+  ]
+}

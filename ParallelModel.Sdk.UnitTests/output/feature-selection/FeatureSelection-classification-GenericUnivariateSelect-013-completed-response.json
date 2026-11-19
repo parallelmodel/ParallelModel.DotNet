@@ -1,0 +1,9 @@
+{
+  "Algorithm": "GenericUnivariateSelect",
+  "DatasetProfile": "classification",
+  "JobId": "9766b224-62b2-46c3-9442-5cbd906b8452",
+  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
+  "ArtifactBlobId": "37898561-0d2e-4429-9ddb-ab3d2b302c1d",
+  "ArtifactPath": "feature_scores.csv",
+  "DownloadedBytes": 496
+}

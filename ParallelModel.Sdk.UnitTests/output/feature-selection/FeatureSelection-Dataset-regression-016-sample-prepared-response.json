@@ -1,0 +1,26 @@
+{
+  "file": "C:\\GitHub\\parallelmodel\\ParallelModel.DotNet\\ParallelModel.Sdk.UnitTests\\output\\feature-selection\\artifacts\\feature-selection-regression-f22248c0165b4050a721c417603c6456.csv",
+  "rows": 200,
+  "original_feature_columns": [
+    "age",
+    "sex",
+    "bmi",
+    "bp",
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "normalized_feature_columns": [
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8"
+  ],
+  "target_column": "target_regression",
+  "bytes": 28583
+}

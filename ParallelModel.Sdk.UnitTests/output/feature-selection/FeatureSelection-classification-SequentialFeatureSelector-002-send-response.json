@@ -1,0 +1,67 @@
+{
+  "start_time": "2026-11-18T16:55:39.2216599+00:00",
+  "end_time": "2026-11-18T16:55:39.3192849+00:00",
+  "elapsed_milliseconds": 97.62,
+  "status": "published",
+  "job_id": "4fa116a4-11be-4847-926f-7f560a501bd5",
+  "topic": "pm.topic.ml.featureselection",
+  "subscription": "cpu.0p5c.1gi",
+  "send_request_model": {
+    "job_id": "4fa116a4-11be-4847-926f-7f560a501bd5",
+    "json": {
+      "job_id": "4fa116a4-11be-4847-926f-7f560a501bd5",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "input": {
+        "input_blob_id": "5e620458-653e-4da3-a52b-121825d3332e",
+        "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+        "feature_columns": [
+          "feature_1",
+          "feature_2",
+          "feature_3",
+          "feature_4",
+          "feature_5",
+          "feature_6",
+          "feature_7",
+          "feature_8"
+        ],
+        "file_format": "csv",
+        "classifier_type": "SequentialFeatureSelector",
+        "classifier_params": {
+          "estimator": {
+            "type": "LogisticRegression",
+            "params": {
+              "max_iter": 250,
+              "random_state": 42
+            }
+          },
+          "n_features_to_select": 3,
+          "cv": 3,
+          "direction": "forward"
+        }
+      },
+      "request_timeout_seconds": 300,
+      "output": {
+        "name": "feature-selection-SequentialFeatureSelector",
+        "description": "scikit-learn SequentialFeatureSelector integration-test output",
+        "record_type": "Generic",
+        "access_tier": "Hot",
+        "tags": [
+          "feature-selection",
+          "sequentialfeatureselector",
+          "integration-test"
+        ],
+        "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+      },
+      "target_column": "label",
+      "evaluation": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "shuffle": true,
+        "stratify": false
+      },
+      "generate_graphs": false
+    },
+    "topic": "pm.topic.ml.featureselection",
+    "subscription": "cpu.0p5c.1gi"
+  }
+}
