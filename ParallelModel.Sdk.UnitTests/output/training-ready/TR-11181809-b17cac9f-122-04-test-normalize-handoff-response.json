@@ -1,0 +1,25 @@
+{
+  "test": "TR-11181809-b17cac9f-122-04-test-normalize-handoff",
+  "source": "live-workflow",
+  "response": {
+    "input_blob_id": "eb6dfb0b-10ed-411c-89d0-2cc2fb6bbefd",
+    "output_blob_id": "d484b13e-ce5c-4665-9f2f-3a01df8ad766",
+    "transformedPath": "transformed.csv",
+    "feature_columns": [
+      "alcohol",
+      "malic_acid",
+      "ash",
+      "alcalinity_of_ash",
+      "magnesium",
+      "total_phenols",
+      "flavanoids",
+      "nonflavanoid_phenols",
+      "proanthocyanins",
+      "color_intensity",
+      "hue",
+      "od280/od315_of_diluted_wines",
+      "proline"
+    ],
+    "target_column": "target"
+  }
+}

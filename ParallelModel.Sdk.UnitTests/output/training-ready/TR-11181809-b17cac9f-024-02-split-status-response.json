@@ -1,0 +1,15 @@
+{
+  "test": "TR-11181809-b17cac9f-024-02-split-status",
+  "source": "live-workflow",
+  "response": {
+    "start_time": "2026-11-18T18:12:11.0631704+00:00",
+    "end_time": "2026-11-18T18:12:11.4766426+00:00",
+    "elapsed_milliseconds": 413.47,
+    "job_id": "a33bf21d-a4f3-4f9f-9fe4-4350ef91876c",
+    "status": "processing",
+    "topic": "pm.topic.ml.modelselection",
+    "subscription": "cpu.0p5c.1gi",
+    "dead_letter_reason": null,
+    "dead_letter_error_description": null
+  }
+}

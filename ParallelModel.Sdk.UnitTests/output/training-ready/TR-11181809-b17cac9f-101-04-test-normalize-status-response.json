@@ -1,0 +1,15 @@
+{
+  "test": "TR-11181809-b17cac9f-101-04-test-normalize-status",
+  "source": "live-workflow",
+  "response": {
+    "start_time": "2026-11-18T18:15:19.1179196+00:00",
+    "end_time": "2026-11-18T18:15:19.2138965+00:00",
+    "elapsed_milliseconds": 95.98,
+    "job_id": "5737564c-98ae-4f3a-a19f-d4903596fcce",
+    "status": "processing",
+    "topic": "pm.topic.ml.preprocessing",
+    "subscription": "cpu.0p5c.1gi",
+    "dead_letter_reason": null,
+    "dead_letter_error_description": null
+  }
+}

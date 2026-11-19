@@ -1,0 +1,24 @@
+{
+  "test": "TR-11181809-b17cac9f-001-01-dataset-request",
+  "source": "live-workflow",
+  "response": {
+    "input": {
+      "algorithm_type": "load_wine",
+      "package_type": "scikit-learn",
+      "algorithm_params": {},
+      "allow_network": false
+    },
+    "request_timeout_seconds": 300,
+    "output": {
+      "name": "training-ready-wine-dataset.zip",
+      "description": "Dataset through pre-training integration workflow",
+      "record_type": "Generic",
+      "access_tier": "Hot",
+      "tags": [
+        "training-ready",
+        "classification",
+        "integration-test"
+      ]
+    }
+  }
+}

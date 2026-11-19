@@ -1,0 +1,50 @@
+{
+  "test": "TR-11181809-b17cac9f-123-05-feature-selection-request",
+  "source": "live-workflow",
+  "response": {
+    "input": {
+      "input_blob_id": "eaf3e43b-f46c-4462-b142-48f1536f7fcf",
+      "file_format": "csv",
+      "data_type": "numeric_table",
+      "feature_columns": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+      ],
+      "algorithm_type": "SelectKBest",
+      "algorithm_params": {
+        "score_func": "f_classif",
+        "k": 5
+      },
+      "evaluation": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "shuffle": true,
+        "stratify": false
+      },
+      "generate_graphs": false,
+      "target_column": "target"
+    },
+    "output": {
+      "name": "training-ready-select-k-best.zip",
+      "description": "SelectKBest fit on train only",
+      "record_type": "Generic",
+      "access_tier": "Hot",
+      "tags": [
+        "training-ready",
+        "feature-selection"
+      ]
+    },
+    "request_timeout_seconds": 300
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "test": "TR-11181809-b17cac9f-092-03-test-impute-handoff",
+  "source": "live-workflow",
+  "response": {
+    "input_blob_id": "84676ba9-29ec-4a3d-82ab-7e1cb6d23984",
+    "output_blob_id": "079d3535-9eac-4aaa-988b-ccc0a9b80dab",
+    "imputedPath": "imputed.csv",
+    "JobId": "ac710a33-d4c5-4b59-85ce-8f7758040fe1"
+  }
+}

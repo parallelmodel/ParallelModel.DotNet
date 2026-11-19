@@ -1,0 +1,426 @@
+{
+  "test": "TR-11181809-b17cac9f-013-01-dataset-log",
+  "source": "live-workflow",
+  "response": [
+    {
+      "timestamp": "2026-11-18T18:11:03.9941369+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "checking delivery count",
+        "jobId": null
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9941712+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "checking delivery count",
+        "jobId": null,
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9942145+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "registering automatic lock renewal",
+        "jobId": null
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9942808+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "registering automatic lock renewal",
+        "jobId": null,
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9942851+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "checking topic cancellation control",
+        "jobId": null
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9942868+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "checking topic cancellation control",
+        "jobId": null,
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9942881+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "validating job input models",
+        "jobId": null
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9975243+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "validating job input models",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.003
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9975645+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "validating dataset source inputs",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9979961+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "validating dataset source inputs",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9980295+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "creating ParallelModel SDK client",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9981743+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "creating ParallelModel SDK client",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:03.9981941+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "authenticating with ParallelModel (1/3)",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3429733+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "authenticating with ParallelModel (1/3)",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.345
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3430072+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "validating sklearn.datasets.load_wine",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3431233+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "validating sklearn.datasets.load_wine",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3431473+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "executing sklearn.datasets.load_wine",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3633361+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "executing sklearn.datasets.load_wine",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3633714+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "building dataset and target tables",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3643808+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "building dataset and target tables",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.001
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.364471+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "saving dataset.csv",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3677161+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "saving dataset.csv",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.003
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.367727+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "writing validated dataset result",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3689676+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "writing validated dataset result",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.001
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3689765+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "packing datasets-output.zip",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3700669+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "packing datasets-output.zip",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.001
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:04.3700733+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "uploading dataset and result archive",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.0842674+00:00",
+      "log": {
+        "event_type": "dataset_blob_uploaded",
+        "job_id": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "upload_status_code": 200,
+        "archive_name": "datasets-output.zip",
+        "archive_size_bytes": 5709,
+        "blob_record": {
+          "id": "8bfad764-2eb9-4da1-a67b-44cef4145f87",
+          "name": "training-ready-wine-dataset.zip",
+          "record_type": "Generic",
+          "access_tier": "Hot"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.0853452+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "uploading dataset and result archive",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.715
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.085361+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "building validated dataset job result",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.0856997+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "building validated dataset job result",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.0857174+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "serializing job output models",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.085841+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "serializing job output models",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.0
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.0858689+00:00",
+      "log": {
+        "status": "stage_started",
+        "stage": "completing message",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2"
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.0861202+00:00",
+      "log": {
+        "status": "result",
+        "job_id": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "execution": {
+          "executionName": "spmrgmlcae3caj2-fgq5t",
+          "jobName": "spmrgmlcae3caj2",
+          "container": {
+            "hostname": "spmrgmlcae3caj2-fgq5t-mgktk",
+            "replicaName": "spmrgmlcae3caj2-fgq5t-mgktk",
+            "processId": 1
+          }
+        },
+        "package_type": "scikit-learn",
+        "algorithm_type": "load_wine",
+        "result": {
+          "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+          "execution": {
+            "executionName": "spmrgmlcae3caj2-fgq5t",
+            "jobName": "spmrgmlcae3caj2",
+            "container": {
+              "hostname": "spmrgmlcae3caj2-fgq5t-mgktk",
+              "replicaName": "spmrgmlcae3caj2-fgq5t-mgktk",
+              "processId": 1
+            }
+          },
+          "package_type": "scikit-learn",
+          "algorithm_type": "load_wine",
+          "stats": {
+            "row_count": 178,
+            "column_count": 14,
+            "feature_count": 13,
+            "target_count": 1,
+            "feature_columns": [
+              "alcohol",
+              "malic_acid",
+              "ash",
+              "alcalinity_of_ash",
+              "magnesium",
+              "total_phenols",
+              "flavanoids",
+              "nonflavanoid_phenols",
+              "proanthocyanins",
+              "color_intensity",
+              "hue",
+              "od280/od315_of_diluted_wines",
+              "proline"
+            ],
+            "target_columns": [
+              "target"
+            ],
+            "missing_cell_count": 0,
+            "file_format": "csv",
+            "task_type": "datasets",
+            "source_kind": "builtin"
+          },
+          "effective_params": {
+            "as_frame": true
+          },
+          "metadata": {
+            "dataset_name": "load_wine",
+            "sklearn_version": "1.9.1",
+            "description_excerpt": ".. _wine_dataset:\n\nWine recognition dataset\n------------------------\n\n**Data Set Characteristics:**\n\n:Number of Instances: 178\n:Number of Attributes: 13 numeric, predictive attributes and the class\n:Attribute Information:\n    - Alcohol\n    - Malic acid\n    - Ash\n    - Alcalinity of ash\n    - Magnesium\n    - Total phenols\n    - Flavanoids\n    - Nonflavanoid phenols\n    - Proanthocyanins\n    - Color intensity\n    - Hue\n    - OD280/OD315 of diluted wines\n    - Proline\n    - class:\n        - class_0",
+            "target_names": [
+              "class_0",
+              "class_1",
+              "class_2"
+            ]
+          },
+          "warnings": [],
+          "runtime": {
+            "captured_at_utc": "2026-11-18T18:11:04.342663\u002B00:00",
+            "python": {
+              "version": "3.12.16",
+              "implementation": "CPython"
+            },
+            "packages": {
+              "scikit-learn": "1.9.1",
+              "numpy": "2.5.4",
+              "pandas": "3.0.6",
+              "scipy": "1.18.1",
+              "pydantic": "2.14.1",
+              "torch": "2.15.0",
+              "torch-geometric": "2.8.1",
+              "azure-servicebus": "7.14.3",
+              "parallelmodel": "1.0.0"
+            },
+            "environment": {
+              "os": "Linux",
+              "os_release": "6.6.159.1-2.azl3",
+              "architecture": "x86_64",
+              "region": "uk1"
+            }
+          },
+          "artifact_format": "zip",
+          "artifact_archive": "datasets-output.zip",
+          "artifact_files": [
+            "dataset.csv",
+            "result.json"
+          ]
+        },
+        "elapsed_seconds": 1.087,
+        "upload_status_code": 200,
+        "upload_response": {
+          "id": "8bfad764-2eb9-4da1-a67b-44cef4145f87",
+          "name": "training-ready-wine-dataset.zip",
+          "record_type": "Generic",
+          "access_tier": "Hot"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-11-18T18:11:05.086167+00:00",
+      "log": {
+        "status": "stage_completed",
+        "stage": "completing message",
+        "jobId": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "elapsed_seconds": 0.0
+      }
+    }
+  ]
+}

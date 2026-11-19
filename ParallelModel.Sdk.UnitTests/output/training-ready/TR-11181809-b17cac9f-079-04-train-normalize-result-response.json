@@ -1,0 +1,105 @@
+{
+  "test": "TR-11181809-b17cac9f-079-04-train-normalize-result",
+  "source": "live-workflow",
+  "response": {
+    "jobId": "f4a50bd4-6ff7-46ac-bf4a-cdcd60192fd0",
+    "execution": {
+      "executionName": "spmrgmlcae1caj2-54hw6",
+      "jobName": "spmrgmlcae1caj2",
+      "container": {
+        "hostname": "spmrgmlcae1caj2-54hw6-mwrpb",
+        "replicaName": "spmrgmlcae1caj2-54hw6-mwrpb",
+        "processId": 1
+      }
+    },
+    "preprocessor_type": "normalize",
+    "operation_kind": "function",
+    "stats": {
+      "row_count": 133,
+      "column_count": 14,
+      "feature_count": 13,
+      "training_row_count": 133,
+      "test_row_count": 0,
+      "output_feature_count": 13,
+      "output_column_count": 14,
+      "feature_columns": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+      ],
+      "output_feature_columns": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+      ],
+      "retained_columns": [
+        "target"
+      ],
+      "target_column": "target",
+      "file_format": "csv",
+      "task_type": "preprocessing",
+      "sparse_output": false,
+      "cross_fitted_training": false
+    },
+    "effective_params": {
+      "norm": "l2",
+      "copy": true,
+      "axis": 1,
+      "return_norm": false
+    },
+    "learned": {},
+    "warnings": [],
+    "runtime": {
+      "captured_at_utc": "2026-11-18T18:14:16.360960\u002B00:00",
+      "python": {
+        "version": "3.12.16",
+        "implementation": "CPython"
+      },
+      "packages": {
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scipy": "1.18.1",
+        "pydantic": "2.14.1",
+        "joblib": "1.6.0",
+        "matplotlib": "3.11.2",
+        "azure-servicebus": "7.14.3",
+        "parallelmodel": "1.0.0"
+      },
+      "environment": {
+        "os": "Linux",
+        "os_release": "6.6.159.1-2.azl3",
+        "architecture": "x86_64",
+        "region": "uk1"
+      }
+    },
+    "artifact_format": "zip",
+    "artifact_archive": "preprocessing-output.zip",
+    "artifact_files": [
+      "model.joblib",
+      "transformed.csv",
+      "partitions.csv",
+      "result.json"
+    ]
+  }
+}

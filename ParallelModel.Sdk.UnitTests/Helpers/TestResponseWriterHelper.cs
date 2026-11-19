@@ -11,6 +11,8 @@ internal static class TestResponseWriterHelper
     public const string Impute = "impute";
     public const string Preprocessing = "preprocessing";
     public const string FeatureExtraction = "feature-extraction";
+    public const string FeatureSelection = "feature-selection";
+    public const string TrainingReady = "training-ready";
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
         WriteIndented = true
@@ -29,8 +31,10 @@ internal static class TestResponseWriterHelper
             Impute => Impute,
             Preprocessing => Preprocessing,
             FeatureExtraction => FeatureExtraction,
+            FeatureSelection => FeatureSelection,
+            TrainingReady => TrainingReady,
             _ => throw new ArgumentOutOfRangeException(nameof(category),
-                "Category must be 'authentication', 'blob', 'dataset', 'model-selection', 'impute', 'preprocessing', or 'feature-extraction'.")
+                "Category must be 'authentication', 'blob', 'dataset', 'model-selection', 'impute', 'preprocessing', 'feature-extraction', or 'feature-selection'.")
         };
         return Path.Combine(GetTestProjectDirectory(), "output", folder);
     }

@@ -1,0 +1,15 @@
+{
+  "test": "TR-11181809-b17cac9f-052-03-train-impute-status",
+  "source": "live-workflow",
+  "response": {
+    "start_time": "2026-11-18T18:13:22.498369+00:00",
+    "end_time": "2026-11-18T18:13:23.2889809+00:00",
+    "elapsed_milliseconds": 790.6,
+    "job_id": "8adb7640-3b47-4a88-befb-8a5e844b920c",
+    "status": "completed",
+    "topic": "pm.topic.ml.impute",
+    "subscription": "cpu.0p5c.1gi",
+    "dead_letter_reason": null,
+    "dead_letter_error_description": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "test": "TR-11181809-b17cac9f-002-01-dataset-send",
+  "source": "live-workflow",
+  "response": {
+    "start_time": "2026-11-18T18:09:40.6346549+00:00",
+    "end_time": "2026-11-18T18:09:41.2581206+00:00",
+    "elapsed_milliseconds": 623.46,
+    "status": "published",
+    "job_id": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+    "topic": "pm.topic.ml.datasets",
+    "subscription": "cpu.0p5c.1gi",
+    "send_request_model": {
+      "job_id": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+      "json": {
+        "job_id": "d3dbafb5-8bd7-4d52-b027-fc30038033d2",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "input": {
+          "algorithm_type": "load_wine",
+          "package_type": "scikit-learn",
+          "algorithm_params": {}
+        },
+        "request_timeout_seconds": 300,
+        "output": {
+          "name": "training-ready-wine-dataset.zip",
+          "description": "Dataset through pre-training integration workflow",
+          "record_type": "Generic",
+          "access_tier": "Hot",
+          "tags": [
+            "training-ready",
+            "classification",
+            "integration-test"
+          ],
+          "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+        }
+      },
+      "topic": "pm.topic.ml.datasets",
+      "subscription": "cpu.0p5c.1gi"
+    }
+  }
+}

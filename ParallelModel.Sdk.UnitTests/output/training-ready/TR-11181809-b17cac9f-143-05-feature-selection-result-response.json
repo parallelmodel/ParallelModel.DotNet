@@ -1,0 +1,125 @@
+{
+  "test": "TR-11181809-b17cac9f-143-05-feature-selection-result",
+  "source": "live-workflow",
+  "response": {
+    "jobId": "eb50c911-0785-4e9f-8e44-f7b9b5fed8d5",
+    "execution": {
+      "executionName": "spmrgmlcae3caj3-2h5wd",
+      "jobName": "spmrgmlcae3caj3",
+      "container": {
+        "hostname": "spmrgmlcae3caj3-2h5wd-dd9r2",
+        "replicaName": "spmrgmlcae3caj3-2h5wd-dd9r2",
+        "processId": 1
+      }
+    },
+    "classifier_type": "SelectKBest",
+    "stats": {
+      "row_count": 133,
+      "column_count": 14,
+      "feature_count": 13,
+      "selected_feature_count": 5,
+      "selected_feature_columns": [
+        "alcalinity_of_ash",
+        "magnesium",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines"
+      ],
+      "training_row_count": 106,
+      "test_row_count": 27,
+      "feature_columns": [
+        "alcohol",
+        "malic_acid",
+        "ash",
+        "alcalinity_of_ash",
+        "magnesium",
+        "total_phenols",
+        "flavanoids",
+        "nonflavanoid_phenols",
+        "proanthocyanins",
+        "color_intensity",
+        "hue",
+        "od280/od315_of_diluted_wines",
+        "proline"
+      ],
+      "target_columns": [
+        "target"
+      ],
+      "file_format": "csv",
+      "task_type": "classification",
+      "metrics": {
+        "selection_fraction": 0.38461538461538464
+      }
+    },
+    "effective_params": {
+      "score_func": "f_classif",
+      "k": 5
+    },
+    "learned": {
+      "scores": [
+        46.03191130324556,
+        17.740171713659805,
+        40.20241379312322,
+        56.63155236465754,
+        47.91445652949951,
+        31.670064249424843,
+        47.78963289732691,
+        36.47950793642562,
+        36.8782511155923,
+        56.01573719803482,
+        58.67250372543254,
+        58.01569010699633,
+        33.277723941200755
+      ],
+      "pvalues": [
+        5.212132424095217e-15,
+        2.39678059090754e-7,
+        1.2458414559175348e-13,
+        2.567566761188577e-17,
+        1.9472461192658207e-15,
+        1.904451386411107e-11,
+        2.0774050779672546e-15,
+        1.0529883571989216e-12,
+        8.342265928467386e-13,
+        3.445580385559243e-17,
+        9.80170238762781e-18,
+        1.333646009952273e-17,
+        7.104966430216491e-12
+      ],
+      "n_features_in": 13
+    },
+    "warnings": [],
+    "runtime": {
+      "captured_at_utc": "2026-11-18T18:18:27.833778\u002B00:00",
+      "python": {
+        "version": "3.12.16",
+        "implementation": "CPython"
+      },
+      "packages": {
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "pandas": "3.0.6",
+        "scipy": "1.18.1",
+        "pydantic": "2.14.1",
+        "joblib": "1.6.0",
+        "matplotlib": "3.11.2",
+        "azure-servicebus": "7.14.3",
+        "parallelmodel": "1.0.0"
+      },
+      "environment": {
+        "os": "Linux",
+        "os_release": "6.6.159.1-2.azl3",
+        "architecture": "x86_64",
+        "region": "uk1"
+      }
+    },
+    "artifact_format": "zip",
+    "artifact_archive": "feature-selection-output.zip",
+    "artifact_files": [
+      "model.joblib",
+      "feature_scores.csv",
+      "result.json",
+      "selected_dataset.csv"
+    ]
+  }
+}

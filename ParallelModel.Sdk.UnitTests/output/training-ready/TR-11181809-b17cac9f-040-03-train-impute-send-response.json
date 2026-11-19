@@ -1,0 +1,76 @@
+{
+  "test": "TR-11181809-b17cac9f-040-03-train-impute-send",
+  "source": "live-workflow",
+  "response": {
+    "start_time": "2026-11-18T18:12:37.798217+00:00",
+    "end_time": "2026-11-18T18:12:37.9969403+00:00",
+    "elapsed_milliseconds": 198.72,
+    "status": "published",
+    "job_id": "8adb7640-3b47-4a88-befb-8a5e844b920c",
+    "topic": "pm.topic.ml.impute",
+    "subscription": "cpu.0p5c.1gi",
+    "send_request_model": {
+      "job_id": "8adb7640-3b47-4a88-befb-8a5e844b920c",
+      "json": {
+        "job_id": "8adb7640-3b47-4a88-befb-8a5e844b920c",
+        "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+        "input": {
+          "input_blob_id": "f12c0e78-02df-4269-b430-d82839b022aa",
+          "input_encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=",
+          "classifier_type": "SimpleImputer",
+          "classifier_params": {
+            "strategy": "mean",
+            "add_indicator": false,
+            "keep_empty_features": true
+          },
+          "data_type": "numeric",
+          "feature_columns": [
+            "alcohol",
+            "malic_acid",
+            "ash",
+            "alcalinity_of_ash",
+            "magnesium",
+            "total_phenols",
+            "flavanoids",
+            "nonflavanoid_phenols",
+            "proanthocyanins",
+            "color_intensity",
+            "hue",
+            "od280/od315_of_diluted_wines",
+            "proline"
+          ],
+          "file_format": "csv",
+          "missing_tokens": [
+            "",
+            "NA",
+            "NaN",
+            "nan",
+            "null",
+            "?"
+          ]
+        },
+        "request_timeout_seconds": 300,
+        "output": {
+          "name": "training-ready-train-impute.zip",
+          "description": "SimpleImputer on train.csv",
+          "record_type": "Generic",
+          "access_tier": "Hot",
+          "tags": [
+            "training-ready",
+            "train",
+            "impute"
+          ],
+          "encryption_key": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+        },
+        "evaluation": {
+          "test_size": 0.2,
+          "random_state": 42,
+          "shuffle": true
+        },
+        "generate_graphs": false
+      },
+      "topic": "pm.topic.ml.impute",
+      "subscription": "cpu.0p5c.1gi"
+    }
+  }
+}

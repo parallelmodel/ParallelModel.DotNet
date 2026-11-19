@@ -1,0 +1,7 @@
+{
+  "test": "TR-11181809-b17cac9f-081-04-train-normalize-download-downloaded",
+  "source": "live-workflow",
+  "response": {
+    "downloaded_bytes": 36765
+  }
+}

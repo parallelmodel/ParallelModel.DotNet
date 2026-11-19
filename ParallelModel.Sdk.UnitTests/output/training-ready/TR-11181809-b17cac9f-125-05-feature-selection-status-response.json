@@ -1,0 +1,15 @@
+{
+  "test": "TR-11181809-b17cac9f-125-05-feature-selection-status",
+  "source": "live-workflow",
+  "response": {
+    "start_time": "2026-11-18T18:17:46.0349414+00:00",
+    "end_time": "2026-11-18T18:17:48.505179+00:00",
+    "elapsed_milliseconds": 2470.21,
+    "job_id": "eb50c911-0785-4e9f-8e44-f7b9b5fed8d5",
+    "status": "processing",
+    "topic": "pm.topic.ml.featureselection",
+    "subscription": "cpu.0p5c.1gi",
+    "dead_letter_reason": null,
+    "dead_letter_error_description": null
+  }
+}

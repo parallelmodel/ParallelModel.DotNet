@@ -1,0 +1,49 @@
+{
+  "test": "TR-11181809-b17cac9f-062-upload-response-training-ready-train-labelled-imputed.csv",
+  "source": "live-workflow",
+  "response": {
+    "StatusCode": 200,
+    "Data": {
+      "id": "3e96e298-291b-4ec9-a0d2-00502ffb66c6",
+      "model_id": "a16e8a05-ea2a-4465-b463-36b6b167ab1a",
+      "application_id": "b12f4346-de3b-4803-9fdb-b930c286c4e4",
+      "name": "training-ready-train-labelled-imputed.csv",
+      "description": "Output of pre-training live integration workflow",
+      "blob_name": "a16e8a05ea2a4465b46336b6b167ab1a/d1b7b803cac940df8b376232658c29bc.csv",
+      "container_name": "models",
+      "storage_account_name": "spmrgstoragesa1",
+      "blob_version_id": "2026-11-18T18:13:29.7950679Z",
+      "file_size_bytes": 9348,
+      "record_status": "Available",
+      "record_type": "Generic",
+      "extension_type": "Csv",
+      "access_tier": "Hot",
+      "is_encrypted": true,
+      "encryption_algorithm_name": "CustomerProvidedAes256",
+      "created_by": "b12f4346de3b48039fdbb930c286c4e4",
+      "created_at": "2026-11-18T18:13:29.8116358+00:00",
+      "modified_by": "b12f4346de3b48039fdbb930c286c4e4",
+      "modified_at": "2026-11-18T18:13:29.8116358+00:00",
+      "is_deleted": false,
+      "deleted_by": "",
+      "deleted_at": null,
+      "last_access_by": "b12f4346de3b48039fdbb930c286c4e4",
+      "last_access_at": "2026-11-18T18:13:29.8116358+00:00",
+      "tags": [
+        "training-ready",
+        "integration-test"
+      ]
+    },
+    "Text": "{\u0022id\u0022:\u00223e96e298-291b-4ec9-a0d2-00502ffb66c6\u0022,\u0022model_id\u0022:\u0022a16e8a05-ea2a-4465-b463-36b6b167ab1a\u0022,\u0022application_id\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022name\u0022:\u0022training-ready-train-labelled-imputed.csv\u0022,\u0022description\u0022:\u0022Output of pre-training live integration workflow\u0022,\u0022blob_name\u0022:\u0022a16e8a05ea2a4465b46336b6b167ab1a/d1b7b803cac940df8b376232658c29bc.csv\u0022,\u0022container_name\u0022:\u0022models\u0022,\u0022storage_account_name\u0022:\u0022spmrgstoragesa1\u0022,\u0022blob_version_id\u0022:\u00222026-11-18T18:13:29.7950679Z\u0022,\u0022file_size_bytes\u0022:9348,\u0022record_status\u0022:\u0022Available\u0022,\u0022record_type\u0022:\u0022Generic\u0022,\u0022extension_type\u0022:\u0022Csv\u0022,\u0022access_tier\u0022:\u0022Hot\u0022,\u0022is_encrypted\u0022:true,\u0022encryption_algorithm_name\u0022:\u0022CustomerProvidedAes256\u0022,\u0022created_by\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022created_at\u0022:\u00222026-11-18T18:13:29.8116358\u002B00:00\u0022,\u0022modified_by\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022modified_at\u0022:\u00222026-11-18T18:13:29.8116358\u002B00:00\u0022,\u0022is_deleted\u0022:false,\u0022deleted_by\u0022:\u0022\u0022,\u0022deleted_at\u0022:null,\u0022last_access_by\u0022:\u0022b12f4346de3b48039fdbb930c286c4e4\u0022,\u0022last_access_at\u0022:\u00222026-11-18T18:13:29.8116358\u002B00:00\u0022,\u0022tags\u0022:[\u0022training-ready\u0022,\u0022integration-test\u0022]}",
+    "Headers": {
+      "Date": "Wed, 18 Nov 2026 18:13:29 GMT",
+      "Cache-Control": "private",
+      "Transfer-Encoding": "chunked",
+      "api-supported-versions": "1.0",
+      "X-Powered-By": "ASP.NET",
+      "Content-Type": "application/json; charset=utf-8"
+    },
+    "Ok": true,
+    "StatusCodeNumber": 200
+  }
+}

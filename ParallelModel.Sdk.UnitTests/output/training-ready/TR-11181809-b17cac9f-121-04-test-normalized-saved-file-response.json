@@ -1,0 +1,8 @@
+{
+  "test": "TR-11181809-b17cac9f-121-04-test-normalized-saved-file",
+  "source": "live-workflow",
+  "response": {
+    "path": "C:\\GitHub\\parallelmodel\\ParallelModel.DotNet\\ParallelModel.Sdk.UnitTests\\output\\training-ready\\artifacts\\TR-11181809-b17cac9f-120-04-test-normalized.csv",
+    "size_bytes": 12548
+  }
+}

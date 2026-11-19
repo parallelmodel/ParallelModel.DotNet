@@ -1,0 +1,9 @@
+{
+  "test": "TR-11181809-b17cac9f-096-03-test-impute-to-preprocessing",
+  "source": "live-workflow",
+  "response": {
+    "impute_extracted_blob_id": "079d3535-9eac-4aaa-988b-ccc0a9b80dab",
+    "next_input_blob_id": "eb6dfb0b-10ed-411c-89d0-2cc2fb6bbefd",
+    "explanation": "Restored labels after verifying each imputed row against its original split row."
+  }
+}
