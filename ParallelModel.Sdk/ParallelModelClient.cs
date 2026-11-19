@@ -3,6 +3,7 @@ using ParallelModel.Sdk.Blob;
 using ParallelModel.Sdk.Exceptions;
 using ParallelModel.Sdk.ML.Dataset;
 using ParallelModel.Sdk.ML.FeatureExtraction;
+using ParallelModel.Sdk.ML.FeatureSelection;
 using ParallelModel.Sdk.ML.Impute;
 using ParallelModel.Sdk.ML.ModelSelection;
 using ParallelModel.Sdk.ML.Preprocessing;
@@ -47,7 +48,10 @@ namespace ParallelModel.Sdk
         {
             get;
         }
-
+        public ParallelModelFeatureSelectionClient FeatureSelectionClient
+        {
+            get;
+        }
         public ParallelModelClient(
             DefaultParallelModelAuthenticationOptions defaultParallelModelAuthenticationOptions,
             HttpClient? httpClient = null,
@@ -80,6 +84,7 @@ namespace ParallelModel.Sdk
             ImputeClient = new ParallelModelImputeClient(this);
             PreprocessingClient = new ParallelModelPreprocessingClient(this);
             FeatureExtractionClient = new ParallelModelFeatureExtractionClient(this);
+            FeatureSelectionClient = new ParallelModelFeatureSelectionClient(this);
         }
 
         public Task<string> AuthenticateAsync(
