@@ -7,6 +7,7 @@ using ParallelModel.Sdk.ML.FeatureSelection;
 using ParallelModel.Sdk.ML.Impute;
 using ParallelModel.Sdk.ML.ModelSelection;
 using ParallelModel.Sdk.ML.Preprocessing;
+using ParallelModel.Sdk.ML.Svm;
 using System.Net;
 using System.Net.Http.Headers;
 using System.Text;
@@ -52,6 +53,10 @@ namespace ParallelModel.Sdk
         {
             get;
         }
+        public ParallelModelSvmClient SvmClient
+        {
+            get;
+        }
         public ParallelModelClient(
             DefaultParallelModelAuthenticationOptions defaultParallelModelAuthenticationOptions,
             HttpClient? httpClient = null,
@@ -85,6 +90,7 @@ namespace ParallelModel.Sdk
             PreprocessingClient = new ParallelModelPreprocessingClient(this);
             FeatureExtractionClient = new ParallelModelFeatureExtractionClient(this);
             FeatureSelectionClient = new ParallelModelFeatureSelectionClient(this);
+            SvmClient = new ParallelModelSvmClient(this);
         }
 
         public Task<string> AuthenticateAsync(
