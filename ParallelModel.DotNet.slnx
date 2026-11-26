@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ParallelModel.ConsoleApp/ParallelModel.ConsoleApp.csproj" Id="48bcc29f-391c-4563-af6c-9a9d1777cfb8" />
   <Project Path="ParallelModel.Sdk.UnitTests/ParallelModel.Sdk.UnitTests.csproj" />
   <Project Path="ParallelModel.Sdk/ParallelModel.Sdk.csproj" />
 </Solution>

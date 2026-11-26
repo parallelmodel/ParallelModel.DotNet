@@ -20,7 +20,11 @@
     </PackageReference>
     <PackageReference Include="xunit.v3" Version="4.0.3" />
   </ItemGroup>
-
+<ItemGroup>
+    <None Update="xunit.runner.json">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+</ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\ParallelModel.Sdk\ParallelModel.Sdk.csproj" />
   </ItemGroup>
