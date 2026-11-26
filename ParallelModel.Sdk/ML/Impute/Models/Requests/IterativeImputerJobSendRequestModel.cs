@@ -74,6 +74,18 @@ namespace ParallelModel.Sdk.ML.Impute.Models.Requests
                 get; init;
             }
 
+            [JsonPropertyName("target_column")]
+            [Required]
+            public required string TargetColumn
+            {
+                get; init;
+            }
+
+            [JsonPropertyName("keep_other_columns")]
+            [Required]
+            public required bool KeepOtherColumns { get; init; } = true;
+
+
             [JsonPropertyName("evaluation")]
             [Required]
             public required IterativeImputerEvaluationModel Evaluation
