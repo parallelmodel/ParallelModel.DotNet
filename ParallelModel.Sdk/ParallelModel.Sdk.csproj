@@ -4,10 +4,15 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>ParallelModel.Sdk</Title>
+    <Company>parallelmodel.io</Company>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>
     <Folder Include="ML\FeatureSelection\" />
+    <Folder Include="ML\Predict\" />
   </ItemGroup>
 
 </Project>
