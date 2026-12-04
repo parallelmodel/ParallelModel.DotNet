@@ -1,0 +1,8 @@
+using Xunit.Sdk;
+using Xunit.v3;
+
+[assembly: Parallelization(
+    Mode = ParallelMode.All,
+    MaxThreads = 5,
+    Algorithm = ParallelAlgorithm.Conservative
+)]
