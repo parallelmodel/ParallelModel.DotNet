@@ -6,8 +6,17 @@ using System.Text;
 
 namespace ParallelModel.Sdk.ML.Pipeline.Internal;
 
+/// <summary>Inspects dataset contents to determine file metadata and feature schema.</summary>
 internal static class PipelineDatasetInspector
 {
+    /// <summary>Inspects the downloaded dataset to determine its schema and file metadata.</summary>
+    /// <param name="bytes">The downloaded dataset bytes.</param>
+    /// <param name="fileName">The name of the requested file in the artifact.</param>
+    /// <param name="options">The configuration options for the operation.</param>
+    /// <param name="generatedFeatures">Feature column names reported by dataset generation, if available.</param>
+    /// <param name="generatedTargets">Target column names reported by dataset generation, if available.</param>
+    /// <param name="token">The cancellation token for the operation.</param>
+    /// <returns>The resulting pipeline dataset metadata.</returns>
     internal static PipelineDatasetMetadata Inspect(byte[] bytes, string? fileName,
         PipelineDatasetInspectionOptions options, IReadOnlyList<string>? generatedFeatures,
         IReadOnlyList<string>? generatedTargets, CancellationToken token)
@@ -91,6 +100,10 @@ internal static class PipelineDatasetInspector
             new ReadOnlyDictionary<string, string>(types), rowCount, columns.Length, bytes.LongLength);
     }
 
+    /// <summary>Creates a delimited text parser for the supplied content.</summary>
+    /// <param name="text">The text to parse.</param>
+    /// <param name="delimiter">The field delimiter.</param>
+    /// <returns>The resulting text field parser.</returns>
     private static TextFieldParser CreateParser(string text, string delimiter)
     {
         var parser = new TextFieldParser(new StringReader(text))
@@ -103,6 +116,10 @@ internal static class PipelineDatasetInspector
         return parser;
     }
 
+    /// <summary>Determines the number of fields in the dataset header.</summary>
+    /// <param name="text">The text to parse.</param>
+    /// <param name="delimiter">The field delimiter.</param>
+    /// <returns>The number of fields in the header.</returns>
     private static int HeaderWidth(string text, string delimiter)
     {
         try { using var parser = CreateParser(text, delimiter); return parser.ReadFields()?.Length ?? 0; }

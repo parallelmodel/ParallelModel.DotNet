@@ -3,17 +3,36 @@ using System.Text.Json;
 
 namespace ParallelModel.Sdk.ML.Pipeline.Internal
 {
+    /// <summary>Resolves artifact paths, schema references and JSON response fields used by the pipeline.</summary>
     internal static class PipelineArtifactResolver
     {
+        /// <summary>Extracts the filename from an artifact path.</summary>
+        /// <param name="path">The file or artifact path.</param>
+        /// <returns>The filename component of the path.</returns>
         internal static string FileName(string path) => path.Replace('\\', '/').Split('/').Last();
 
+        /// <summary>Determines the lowercase file extension of an artifact path.</summary>
+        /// <param name="path">The file or artifact path.</param>
+        /// <returns>The lowercase extension without the leading period.</returns>
         internal static string Format(string path) => Path.GetExtension(FileName(path)).TrimStart('.').ToLowerInvariant();
 
+        /// <summary>Checks whether the artifact path identifies the specified split.</summary>
+        /// <param name="path">The file or artifact path.</param>
+        /// <param name="role">The logical role assigned to an artifact.</param>
+        /// <returns>True if the specified condition is met; otherwise, false.</returns>
         internal static bool IsSplit(string path, string role) => FileName(path).Equals(role + ".csv", StringComparison.OrdinalIgnoreCase)
             || FileName(path).Equals(role + ".tsv", StringComparison.OrdinalIgnoreCase);
 
+        /// <summary>Checks whether the artifact filename matches the supplied name.</summary>
+        /// <param name="path">The file or artifact path.</param>
+        /// <param name="name">The name of the parameter being validated.</param>
+        /// <returns>True if the specified condition is met; otherwise, false.</returns>
         internal static bool Named(string path, string name) => FileName(path).Equals(name, StringComparison.OrdinalIgnoreCase);
 
+        /// <summary>Finds the required artifact by its logical role.</summary>
+        /// <param name="artifacts">The extracted artifacts to search.</param>
+        /// <param name="role">The logical role assigned to an artifact.</param>
+        /// <returns>The resulting pipeline extracted artifact.</returns>
         internal static PipelineExtractedArtifact Required(IEnumerable<PipelineExtractedArtifact> artifacts, string role)
         {
             var matches = artifacts.Where(x => x.Role == role).ToArray();
@@ -22,16 +41,31 @@ namespace ParallelModel.Sdk.ML.Pipeline.Internal
             return matches[0];
         }
 
+        /// <summary>Creates an artifact reference using the supplied dataset schema.</summary>
+        /// <param name="artifact">The extracted artifact or artifact reference.</param>
+        /// <param name="schema">The dataset schema associated with the artifact.</param>
+        /// <returns>The resulting pipeline artifact reference.</returns>
         internal static PipelineArtifactReference Reference(PipelineExtractedArtifact artifact, PipelineDatasetReference schema) =>
             new(artifact.BlobId, artifact.ArtifactPath, Format(artifact.ArtifactPath), schema.DataKind,
                 schema.FeatureColumns, schema.TargetColumn, artifact.EncryptionKeyReference, artifact.SourceJobId, artifact.Partition);
 
+        /// <summary>Creates a dataset reference from an artifact reference.</summary>
+        /// <param name="artifact">The extracted artifact or artifact reference.</param>
+        /// <returns>The resulting pipeline dataset reference.</returns>
         internal static PipelineDatasetReference Schema(PipelineArtifactReference artifact) =>
             new(artifact.BlobId, artifact.FileFormat, artifact.DataKind, artifact.FeatureColumns, artifact.TargetColumn, artifact.EncryptionKeyReference);
 
+        /// <summary>Creates a JSON snapshot of a response payload.</summary>
+        /// <param name="response">The response or event to process.</param>
+        /// <returns>The resulting json element.</returns>
         internal static JsonElement Snapshot(object response) => response is JsonElement json ? json.Clone() :
             JsonSerializer.SerializeToElement(response, response.GetType());
 
+        /// <summary>Attempts to find a JSON property using the supplied candidate names.</summary>
+        /// <param name="obj">The JSON object to inspect.</param>
+        /// <param name="value">The matching JSON value, when found.</param>
+        /// <param name="names">The candidate property names to search for.</param>
+        /// <returns>True if the specified condition is met; otherwise, false.</returns>
         internal static bool TryProperty(JsonElement obj, out JsonElement value, params string[] names)
         {
             if (obj.ValueKind == JsonValueKind.Object)
@@ -45,6 +79,9 @@ namespace ParallelModel.Sdk.ML.Pipeline.Internal
             return false;
         }
 
+        /// <summary>Retrieves the operation payload from a JSON response.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
+        /// <returns>The resulting json element.</returns>
         internal static JsonElement Payload(JsonElement json)
         {
             for (int depth = 0; depth < 4; depth++)
@@ -61,6 +98,10 @@ namespace ParallelModel.Sdk.ML.Pipeline.Internal
             return json;
         }
 
+        /// <summary>Reads an identifier from the matching JSON property.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
+        /// <param name="names">The candidate property names to search for.</param>
+        /// <returns>The identifier read from the response.</returns>
         internal static Guid Id(JsonElement json, params string[] names)
         {
             var payload = Payload(json);
@@ -69,6 +110,8 @@ namespace ParallelModel.Sdk.ML.Pipeline.Internal
             throw new InvalidOperationException($"Missing valid {names[0]} in API response.");
         }
 
+        /// <summary>Checks the reported outcome of an artifact extraction operation.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
         internal static void CheckExtract(JsonElement json)
         {
             var payload = Payload(json);
@@ -79,6 +122,9 @@ namespace ParallelModel.Sdk.ML.Pipeline.Internal
                 throw new InvalidOperationException("Artifact extraction reported failure.");
         }
 
+        /// <summary>Reads the reported status from a JSON response.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
+        /// <returns>The reported status.</returns>
         internal static string Status(JsonElement json)
         {
             var payload = Payload(json);
@@ -87,6 +133,9 @@ namespace ParallelModel.Sdk.ML.Pipeline.Internal
             return value.GetString()!.Trim().ToLowerInvariant();
         }
 
+        /// <summary>Collects artifact paths from a JSON response.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
+        /// <returns>The artifact paths found in the response.</returns>
         internal static IReadOnlyList<string> Paths(JsonElement json)
         {
             _ = Payload(json);

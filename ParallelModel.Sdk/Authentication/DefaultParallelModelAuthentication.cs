@@ -5,15 +5,48 @@ using System.Net.Http.Headers;
 using System.Text.Json;
 namespace ParallelModel.Sdk.Authentication;
 
+/// <summary>
+/// Manages OAuth access tokens, scope discovery and authentication requests for the ParallelModel SDK.
+/// </summary>
+/// <remarks>
+/// Caches access tokens and serializes token issuance and refresh operations to coordinate concurrent callers.
+/// </remarks>
 public sealed class DefaultParallelModelAuthentication
 {
+    /// <summary>
+    /// The HTTP client used to send authentication requests.
+    /// </summary>
     private readonly HttpClient _httpClient;
+    /// <summary>
+    /// The configuration used for authentication requests and token management.
+    /// </summary>
     private readonly DefaultParallelModelAuthenticationOptions _defaultParallelModelAuthenticationOptions;
+    /// <summary>
+    /// The time provider used for token validity and retry calculations.
+    /// </summary>
     private readonly TimeProvider _timeProvider;
+    /// <summary>
+    /// Serializes token issuance and refresh operations.
+    /// </summary>
     private readonly SemaphoreSlim _semaphoreSlim = new SemaphoreSlim(1, 1);
+    /// <summary>
+    /// Represents a cached access token and its validity thresholds.
+    /// </summary>
+    /// <param name="Value">The access token value.</param>
+    /// <param name="ExpiresAt">The effective expiration time, including the safety margin.</param>
+    /// <param name="RefreshAt">The time at which proactive refresh becomes necessary.</param>
     private sealed record TokenState(string Value, DateTimeOffset ExpiresAt, DateTimeOffset RefreshAt);
+    /// <summary>
+    /// The current cached token state, or <see langword="null"/> before a token is issued.
+    /// </summary>
     private TokenState? _tokenState;
 
+    /// <summary>
+    /// Initializes a new instance of the <see cref="DefaultParallelModelAuthentication"/> class.
+    /// </summary>
+    /// <param name="defaultParallelModelAuthenticationOptions">The authentication configuration.</param>
+    /// <param name="httpClient">The HTTP client used for authentication requests.</param>
+    /// <param name="timeProvider">The provider used to obtain the current UTC time.</param>
     internal DefaultParallelModelAuthentication(
         DefaultParallelModelAuthenticationOptions defaultParallelModelAuthenticationOptions,
         HttpClient httpClient,
@@ -24,6 +57,18 @@ public sealed class DefaultParallelModelAuthentication
         _timeProvider = timeProvider;
     }
 
+    /// <summary>
+    /// Retrieves the available OAuth scopes from the authentication API.
+    /// </summary>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns a read-only list of valid scopes, deduplicated by trimmed name.</returns>
+    /// <remarks>
+    /// Accepts either a JSON array or an object containing a scopes array. Scope names are compared using ordinal comparison.
+    /// </remarks>
+    /// <exception cref="ParallelModelResponseDecodeException">The response is malformed, contains an invalid scope, or contains no valid scopes.</exception>
+    /// <exception cref="ParallelModelAuthenticationException">The authentication API returns an unsuccessful HTTP response after applicable retries.</exception>
+    /// <exception cref="ParallelModelTransportException">An authentication transport failure cannot be recovered.</exception>
+    /// <exception cref="OperationCanceledException">The operation is cancelled or its configured timeout expires.</exception>
     public async Task<IReadOnlyList<ScopeModel>> GetScopesAsync(CancellationToken cancellationToken = default)
     {
         CancellationTokenSource cancellationTokenSource = CancellationTokenSource
@@ -88,9 +133,22 @@ public sealed class DefaultParallelModelAuthentication
         return scopes;
     }
 
+    /// <summary>
+    /// Authenticates with the API by requesting a new access token, replacing any cached token.
+    /// </summary>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns the access token.</returns>
     public Task<string> AuthenticateAsync(CancellationToken cancellationToken = default)
         => RefreshAsync(cancellationToken);
 
+    /// <summary>
+    /// Returns a cached access token when it is still usable, or requests a new token.
+    /// </summary>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns the access token.</returns>
+    /// <remarks>
+    /// When automatic refresh is enabled, cached tokens are considered usable only before their proactive refresh threshold.
+    /// </remarks>
     public async Task<string> GetTokenAsync(CancellationToken cancellationToken = default)
     {
         if (GetCachedToken() is { } cached)
@@ -109,6 +167,11 @@ public sealed class DefaultParallelModelAuthentication
         }
     }
 
+    /// <summary>
+    /// Requests a new access token and replaces the cached token regardless of its current validity.
+    /// </summary>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns the access token.</returns>
     public async Task<string> RefreshAsync(CancellationToken cancellationToken = default)
     {
         await _semaphoreSlim.WaitAsync(cancellationToken).ConfigureAwait(false);
@@ -123,6 +186,17 @@ public sealed class DefaultParallelModelAuthentication
         }
     }
 
+    /// <summary>
+    /// Obtains a replacement token after a previously issued token has been rejected.
+    /// </summary>
+    /// <param name="rejectedToken">The access token that was rejected.</param>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns the access token.</returns>
+    /// <remarks>
+    /// Reuses a different, unexpired cached token if another caller has already replaced the rejected token; otherwise requests a new token.
+    /// </remarks>
+    /// <exception cref="ArgumentNullException">The rejected token is null.</exception>
+    /// <exception cref="ArgumentException">The rejected token is empty or consists only of white-space characters.</exception>
     public async Task<string> RefreshIfRejectedAsync(
         string rejectedToken,
         CancellationToken cancellationToken = default)
@@ -145,6 +219,10 @@ public sealed class DefaultParallelModelAuthentication
         }
     }
 
+    /// <summary>
+    /// Checks whether the cached token is usable under the configured refresh policy.
+    /// </summary>
+    /// <returns>The cached access token, or <see langword="null"/> if no usable token is available.</returns>
     private string? GetCachedToken()
     {
         TokenState? state = Volatile.Read(ref _tokenState);
@@ -157,6 +235,15 @@ public sealed class DefaultParallelModelAuthentication
     }
 
 
+    /// <summary>
+    /// Retrieves available scopes, exchanges the configured credentials for a bearer token and updates the cached token state.
+    /// </summary>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation.</returns>
+    /// <remarks>
+    /// The exchange currently requests a fixed set of shared blob and health scopes. Effective expiration and refresh thresholds are calculated from the returned lifetime and configured refresh margin.
+    /// </remarks>
+    /// <exception cref="ParallelModelResponseDecodeException">The scopes or token response cannot be decoded or fails validation.</exception>
     private async Task IssueTokenAsync(CancellationToken cancellationToken)
     {
         IReadOnlyList<ScopeModel> scopeModelList =
@@ -247,6 +334,20 @@ public sealed class DefaultParallelModelAuthentication
         );
     }
 
+    /// <summary>
+    /// Sends an HTTP request to the authentication API with regional routing and retry handling.
+    /// </summary>
+    /// <param name="method">The HTTP method to use.</param>
+    /// <param name="route">The route relative to the authentication API base URI.</param>
+    /// <param name="form">Optional form-encoded request fields.</param>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns the successful HTTP response.</returns>
+    /// <remarks>
+    /// Retries eligible transport failures and transient HTTP status codes up to the configured retry limit.
+    /// </remarks>
+    /// <exception cref="ParallelModelAuthenticationException">The API returns an unsuccessful response that is not retried further.</exception>
+    /// <exception cref="ParallelModelTransportException">The HTTP transport fails or a request times out without an eligible retry.</exception>
+    /// <exception cref="OperationCanceledException">Cancellation is requested through the supplied token.</exception>
     private async Task<HttpResponseMessage> SendAuthAsync(
         HttpMethod method,
         string route,
@@ -318,6 +419,11 @@ public sealed class DefaultParallelModelAuthentication
         }
     }
 
+    /// <summary>
+    /// Determines whether an HTTP status code is eligible for retry.
+    /// </summary>
+    /// <param name="statusCode">The HTTP status code to inspect.</param>
+    /// <returns><see langword="true"/> for request timeout, rate limiting or the selected transient server errors; otherwise, <see langword="false"/>.</returns>
     private static bool IsTransientStatusCode(HttpStatusCode statusCode) =>
         statusCode is HttpStatusCode.RequestTimeout
             or HttpStatusCode.TooManyRequests
@@ -326,6 +432,12 @@ public sealed class DefaultParallelModelAuthentication
             or HttpStatusCode.ServiceUnavailable
             or HttpStatusCode.GatewayTimeout;
 
+    /// <summary>
+    /// Calculates the delay before retrying an authentication request.
+    /// </summary>
+    /// <param name="retryCount">The zero-based retry attempt index.</param>
+    /// <param name="response">An optional HTTP response containing a Retry-After header.</param>
+    /// <returns>The positive server-provided retry delay, if available; otherwise an exponential backoff delay capped at five seconds.</returns>
     private TimeSpan GetRetryDelay(int retryCount, HttpResponseMessage? response = null)
     {
         if (response?.Headers.RetryAfter?.Delta is { } delta && delta > TimeSpan.Zero)
@@ -339,6 +451,13 @@ public sealed class DefaultParallelModelAuthentication
         return TimeSpan.FromMilliseconds(Math.Min(5000, 500 * Math.Pow(2, retryCount)));
     }
 
+    /// <summary>
+    /// Reads and parses the authentication response body as JSON.
+    /// </summary>
+    /// <param name="response">The HTTP response containing the JSON body.</param>
+    /// <param name="cancellationToken">A token that can be used to cancel the operation.</param>
+    /// <returns>A task that represents the asynchronous operation and returns the parsed JSON document.</returns>
+    /// <exception cref="ParallelModelResponseDecodeException">The response body contains invalid JSON.</exception>
     private async Task<JsonDocument> ParseJsonAsync(HttpResponseMessage response, CancellationToken cancellationToken)
     {
         try

@@ -4,11 +4,37 @@ using System.Net.Http.Headers;
 
 namespace ParallelModel.Sdk.Shared.Blob;
 
+/// <summary>
+/// Provides operations for uploading, updating, downloading and deleting blobs associated with a model.
+/// </summary>
 public sealed class ParallelModelBlobClient
 {
+    /// <summary>
+    /// The underlying client used to send blob requests.
+    /// </summary>
     private readonly ParallelModelClient _client;
+    /// <summary>
+    /// Initializes a blob client using the specified ParallelModel client.
+    /// </summary>
+    /// <param name="client">The underlying ParallelModel client.</param>
     internal ParallelModelBlobClient(ParallelModelClient client) => _client = client;
 
+    /// <summary>
+    /// Uploads a local file as a new blob associated with the specified model.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="filePath">The path of the local file to upload.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="name">The name of the blob record.</param>
+    /// <param name="description">The description of the blob record, which may be empty.</param>
+    /// <param name="recordType">The record type of the blob.</param>
+    /// <param name="accessTier">The storage access tier of the blob.</param>
+    /// <param name="tags">The tags associated with the blob, if provided.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the upload response.</returns>
+    /// <exception cref="ParallelModelConfigurationException">The model identifier is empty or the request configuration is invalid.</exception>
+    /// <exception cref="ParallelModelFileTransferException">The source file path is invalid, the file does not exist, or the file cannot be read.</exception>
     public Task<ParallelModelResponse> UploadAsync(
         Guid modelId,
         string filePath,
@@ -33,6 +59,23 @@ public sealed class ParallelModelBlobClient
             timeout: timeout,
             cancellationToken: cancellationToken);
 
+    /// <summary>
+    /// Updates an existing blob with a local file and the supplied metadata.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="blobId">The non-empty identifier of the blob.</param>
+    /// <param name="filePath">The path of the local file to upload.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="name">The name of the blob record.</param>
+    /// <param name="description">The description of the blob record, which may be empty.</param>
+    /// <param name="recordType">The record type of the blob.</param>
+    /// <param name="accessTier">The storage access tier of the blob.</param>
+    /// <param name="tags">The tags associated with the blob, if provided.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the update response.</returns>
+    /// <exception cref="ParallelModelConfigurationException">An identifier is empty or the request configuration is invalid.</exception>
+    /// <exception cref="ParallelModelFileTransferException">The source file path is invalid, the file does not exist, or the file cannot be read.</exception>
     public Task<ParallelModelResponse> UpdateAsync(
         Guid modelId,
         Guid blobId,
@@ -58,6 +101,16 @@ public sealed class ParallelModelBlobClient
             timeout: timeout,
             cancellationToken: cancellationToken);
 
+    /// <summary>
+    /// Sends a request to delete the specified blob.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="blobId">The non-empty identifier of the blob.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the deletion response.</returns>
+    /// <exception cref="ParallelModelConfigurationException">The model or blob identifier is empty.</exception>
     public Task<ParallelModelResponse> DeleteAsync(Guid modelId, Guid blobId,
         string encryptionKey, TimeSpan? timeout = null,
         CancellationToken cancellationToken = default)
@@ -68,12 +121,34 @@ public sealed class ParallelModelBlobClient
             timeout: timeout,
             cancellationToken: cancellationToken);
 
+    /// <summary>
+    /// Downloads the specified blob into a byte array.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="blobId">The non-empty identifier of the blob.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the downloaded bytes.</returns>
+    /// <exception cref="ParallelModelConfigurationException">The model or blob identifier is empty.</exception>
+    /// <exception cref="ParallelModelTransportException">An HTTP request exception occurs while reading the response content.</exception>
     public async Task<byte[]> DownloadBytesAsync(Guid modelId, Guid blobId,
         string encryptionKey, TimeSpan? timeout = null,
         CancellationToken cancellationToken = default)
         => (await DownloadWithMetadataAsync(modelId, blobId, encryptionKey, timeout, cancellationToken)
             .ConfigureAwait(false)).Bytes;
 
+    /// <summary>
+    /// Downloads a blob and obtains its file name from the response content disposition, when available.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="blobId">The non-empty identifier of the blob.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the downloaded bytes and the optional file name.</returns>
+    /// <exception cref="ParallelModelConfigurationException">The model or blob identifier is empty.</exception>
+    /// <exception cref="ParallelModelTransportException">An HTTP request exception occurs while reading the response content.</exception>
     internal async Task<(byte[] Bytes, string? FileName)> DownloadWithMetadataAsync(Guid modelId, Guid blobId,
         string encryptionKey, TimeSpan? timeout = null, CancellationToken cancellationToken = default)
     {
@@ -95,6 +170,19 @@ public sealed class ParallelModelBlobClient
         }
     }
 
+    /// <summary>
+    /// Downloads a blob to a local file and returns the resolved destination path.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="blobId">The non-empty identifier of the blob.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="destinationPath">The local destination file path. Its parent directory must already exist.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the absolute path to the downloaded file.</returns>
+    /// <exception cref="ParallelModelConfigurationException">An identifier is empty or the destination path is invalid.</exception>
+    /// <exception cref="ParallelModelFileTransferException">The destination directory does not exist or a file system error prevents writing the blob.</exception>
+    /// <remarks>The content is first written to a temporary file in the destination directory. An existing destination file is overwritten after the download succeeds.</remarks>
     public async Task<string> DownloadToFileAsync(
         Guid modelId,
         Guid blobId,
@@ -157,6 +245,23 @@ public sealed class ParallelModelBlobClient
         }
     }
 
+    /// <summary>
+    /// Validates the upload source and metadata and sends a multipart blob write request.
+    /// </summary>
+    /// <param name="method">The HTTP method used to send the request.</param>
+    /// <param name="endpoint">The relative endpoint of the request.</param>
+    /// <param name="filePath">The path of the local file to upload.</param>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <param name="name">The name of the blob record.</param>
+    /// <param name="description">The description of the blob record, which may be empty.</param>
+    /// <param name="recordType">The record type of the blob.</param>
+    /// <param name="accessTier">The storage access tier of the blob.</param>
+    /// <param name="tags">The tags associated with the blob, if provided.</param>
+    /// <param name="timeout">The optional timeout for the operation.</param>
+    /// <param name="cancellationToken">The token used to cancel the operation.</param>
+    /// <returns>A task containing the response to the write request.</returns>
+    /// <exception cref="ParallelModelConfigurationException">The request configuration is invalid.</exception>
+    /// <exception cref="ParallelModelFileTransferException">The source path is invalid, the file is missing, or the file cannot be read.</exception>
     private Task<ParallelModelResponse> WriteAsync(
         HttpMethod method,
         string endpoint,
@@ -203,6 +308,16 @@ public sealed class ParallelModelBlobClient
             headers: headers, timeout: timeout, cancellationToken: cancellationToken);
     }
 
+    /// <summary>
+    /// Creates multipart form content containing the blob metadata and local file.
+    /// </summary>
+    /// <param name="path">The path of the local file to include.</param>
+    /// <param name="name">The name of the blob record.</param>
+    /// <param name="description">The description of the blob record, which may be empty.</param>
+    /// <param name="recordType">The record type of the blob.</param>
+    /// <param name="accessTier">The storage access tier of the blob.</param>
+    /// <param name="tags">The tags associated with the blob, if provided.</param>
+    /// <returns>The multipart form content containing the metadata and file stream.</returns>
     private static MultipartFormDataContent CreateMultipart(
         string path,
         string name,
@@ -233,6 +348,14 @@ public sealed class ParallelModelBlobClient
         }
     }
 
+    /// <summary>
+    /// Constructs the relative endpoint for a model blob operation.
+    /// </summary>
+    /// <param name="modelId">The non-empty identifier of the model.</param>
+    /// <param name="action">The blob operation name.</param>
+    /// <param name="blobId">The optional identifier of the blob targeted by the operation.</param>
+    /// <returns>The relative blob endpoint.</returns>
+    /// <exception cref="ParallelModelConfigurationException">The model or blob identifier is empty.</exception>
     private static string Endpoint(
         Guid modelId,
         string action,
@@ -246,6 +369,11 @@ public sealed class ParallelModelBlobClient
         return blobId.HasValue ? $"{prefix}/{blobId.Value:D}/{action}" : $"{prefix}/{action}";
     }
 
+    /// <summary>
+    /// Creates the encryption and Accept headers for a blob download.
+    /// </summary>
+    /// <param name="encryptionKey">The encryption key supplied with the blob request.</param>
+    /// <returns>The headers to send with the download request.</returns>
     private static Dictionary<string, string> DownloadHeaders(string encryptionKey)
     {
         Dictionary<string, string> headers = EncryptionHelper.CreateHeaders(encryptionKey);

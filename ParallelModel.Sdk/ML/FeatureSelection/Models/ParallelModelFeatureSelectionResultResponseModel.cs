@@ -4,11 +4,14 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.FeatureSelection.Models;
 
+/// <summary>Contains the reported result of a ParallelModel feature selection job.</summary>
 public sealed class ParallelModelFeatureSelectionResultResponseModel
 {
+    /// <summary>Gets or sets the additional JSON properties reported in the result.</summary>
     [JsonExtensionData]
     public Dictionary<string, JsonElement> Properties { get; set; } = new();
 
+    /// <summary>Gets the files reported in the artifact manifest.</summary>
     [JsonIgnore]
     public IReadOnlyList<string>? ArtifactFiles
     {
@@ -29,6 +32,9 @@ public sealed class ParallelModelFeatureSelectionResultResponseModel
         }
     }
 
+    /// <summary>Parses the JSON payload into the declared response model.</summary>
+    /// <param name="json">The JSON payload to parse.</param>
+    /// <returns>The parsed payload represented by the declared return type.</returns>
     public static ParallelModelFeatureSelectionResultResponseModel FromJson(string json)
     {
         try
@@ -43,6 +49,9 @@ public sealed class ParallelModelFeatureSelectionResultResponseModel
         }
     }
 
+    /// <summary>Parses the JSON payload into the declared response model.</summary>
+    /// <param name="json">The JSON payload to parse.</param>
+    /// <returns>The parsed payload represented by the declared return type.</returns>
     public static ParallelModelFeatureSelectionResultResponseModel FromJson(JsonElement json)
     {
         try

@@ -5,19 +5,25 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.ModelSelection.Models
 {
+    /// <summary>Represents a log entry for a ParallelModel model selection job.</summary>
     public sealed class ParallelModelModelSelectionLogResponseModel
     {
+        /// <summary>Gets or sets the timestamp associated with the log entry.</summary>
         [JsonPropertyName("timestamp")]
         public DateTimeOffset Timestamp
         {
             get; init;
         }
 
+        /// <summary>Gets or sets the log entry content returned by the service.</summary>
         [JsonPropertyName("log")]
         public JsonElement Log
         {
             get; init;
         }
+        /// <summary>Parses the JSON payload into the declared response model.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
+        /// <returns>The parsed payload represented by the declared return type.</returns>
         public static IReadOnlyList<ParallelModelModelSelectionLogResponseModel> FromJson(string json)
         {
             try

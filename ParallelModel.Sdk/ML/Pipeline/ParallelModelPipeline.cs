@@ -3,17 +3,32 @@ using ParallelModel.Sdk.ML.Pipeline.Models;
 
 namespace ParallelModel.Sdk.ML.Pipeline
 {
+    /// <summary>Configures and executes a sequence of machine learning pipeline steps.</summary>
     public sealed class ParallelModelPipeline
     {
+        /// <summary>Underlying ParallelModel client used to send requests.</summary>
         private readonly ParallelModelClient _client;
+        /// <summary>Pipeline client coordinating shared submission throttling.</summary>
         private readonly ParallelModelPipelineClient _owner;
+        /// <summary>Identifier of the model associated with the pipeline.</summary>
         private readonly Guid _modelId;
+        /// <summary>Initial dataset reference supplied when creating the pipeline.</summary>
         private readonly PipelineDatasetReference? _initialDataset;
+        /// <summary>Options supplied when configuring the pipeline.</summary>
         private readonly PipelineOptions _options;
+        /// <summary>Synchronization object protecting pipeline configuration and execution state.</summary>
         private readonly object _gate = new();
+        /// <summary>Gets the configured pipeline step descriptors.</summary>
         private StepDescriptor[] _steps = [];
+        /// <summary>Gets whether the pipeline is currently executing.</summary>
         private bool _running;
 
+        /// <summary>Initializes a new instance of the ParallelModelPipeline class.</summary>
+        /// <param name="client">The underlying ParallelModel client.</param>
+        /// <param name="owner">The pipeline client that coordinates execution.</param>
+        /// <param name="modelId">The model identifier.</param>
+        /// <param name="initialDataset">The initial dataset reference, if supplied.</param>
+        /// <param name="options">The configuration options for the operation.</param>
         internal ParallelModelPipeline(ParallelModelClient client, ParallelModelPipelineClient owner, Guid modelId,
             PipelineDatasetReference? initialDataset, PipelineOptions options)
         {
@@ -37,6 +52,9 @@ namespace ParallelModel.Sdk.ML.Pipeline
                 new System.Collections.ObjectModel.ReadOnlyDictionary<string, string>(options.StepOutputKeyReferences.ToDictionary(x => initialDataset is null ? x.Key : ShiftLegacyKey(x.Key), x => x.Value, StringComparer.Ordinal))
             };
         }
+        /// <summary>Adjusts a legacy step key to account for the dataset step.</summary>
+        /// <param name="key">The Base64-encoded encryption key to validate.</param>
+        /// <returns>The resulting string.</returns>
         private static string ShiftLegacyKey(string key)
         {
             int separator = key.IndexOf('-');
@@ -44,6 +62,9 @@ namespace ParallelModel.Sdk.ML.Pipeline
                 ? $"{index + 1:00}{key[separator..]}" : key;
         }
 
+        /// <summary>Configures the ordered steps of the pipeline.</summary>
+        /// <param name="steps">The pipeline steps to configure or validate.</param>
+        /// <returns>The configured pipeline instance.</returns>
         public ParallelModelPipeline Configure(params IPipelineStep[] steps)
         {
             ArgumentNullException.ThrowIfNull(steps);
@@ -63,6 +84,10 @@ namespace ParallelModel.Sdk.ML.Pipeline
             }
             return this;
         }
+        /// <summary>Executes the configured pipeline and returns its recorded outcome.</summary>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <param name="cancellationToken">A token used to cancel the asynchronous operation.</param>
+        /// <returns>A task that returns the pipeline run result.</returns>
         public async Task<PipelineRunResult> RunAsync(PipelineCallbacks? callbacks = null, CancellationToken cancellationToken = default)
         {
             StepDescriptor[] snapshot;
@@ -98,6 +123,8 @@ namespace ParallelModel.Sdk.ML.Pipeline
             }
             finally { lock (_gate) _running = false; }
         }
+        /// <summary>Checks the configured pipeline steps and execution constraints.</summary>
+        /// <param name="steps">The pipeline steps to configure or validate.</param>
         private void Validate(StepDescriptor[] steps)
         {
             if (steps.Length < 2 || steps[0].Kind != PipelineStepKind.Dataset ||

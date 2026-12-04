@@ -6,8 +6,10 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
 {
+    /// <summary>Represents the submission request for a RandomForestClassifier job.</summary>
     public sealed class RandomForestClassifierJobSendRequestModel : IParallelModelEnsembleSendRequest
     {
+        /// <summary>Gets the input configuration associated with the job.</summary>
         [JsonPropertyName("input")]
         [Required]
         public required RandomForestClassifierInputModel Input
@@ -15,6 +17,7 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets the output configuration or published output metadata associated with the job.</summary>
         [JsonPropertyName("output")]
         [Required]
         public required ParallelModelEnsembleOutputModel Output
@@ -22,24 +25,29 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets the requested job timeout, in seconds.</summary>
         [JsonPropertyName("request_timeout_seconds")]
         [Range(1, int.MaxValue)]
         public int RequestTimeoutSeconds { get; init; } = 1800;
 
+        /// <summary>Contains the input data and algorithm configuration for RandomForestClassifier.</summary>
         public sealed class RandomForestClassifierInputModel : IValidatableObject
         {
+            /// <summary>Gets the identifier of the blob containing training data.</summary>
             [JsonPropertyName("train_blob_id")]
             public required Guid TrainBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets the identifier of the blob containing test data.</summary>
             [JsonPropertyName("test_blob_id")]
             public required Guid TestBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets the format of the input or reported dataset file.</summary>
             [JsonPropertyName("file_format")]
             [Required]
             public required string FileFormat
@@ -47,6 +55,7 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets the data type designation supplied to the job.</summary>
             [JsonPropertyName("data_type")]
             [Required]
             public required string DataType
@@ -54,6 +63,7 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets the names of columns used as input features.</summary>
             [JsonPropertyName("feature_columns")]
             [Required]
             [MinLength(1)]
@@ -62,6 +72,7 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets the identifier of the estimator or algorithm to execute.</summary>
             [JsonPropertyName("classifier_type")]
             [Required]
             public required string ClassifierType
@@ -69,6 +80,7 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets the algorithm-specific estimator parameters.</summary>
             [JsonPropertyName("classifier_params")]
             [Required]
             public required RandomForestClassifierClassifierParamsModel ClassifierParams
@@ -76,12 +88,14 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets the whether graph or plot generation is requested.</summary>
             [JsonPropertyName("generate_graphs")]
             public required bool GenerateGraphs
             {
                 get; init;
             }
 
+            /// <summary>Gets the name of the target column used for supervised learning.</summary>
             [JsonPropertyName("target_column")]
             [Required]
             public required string TargetColumn
@@ -89,12 +103,16 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets the name of the column containing sample weights.</summary>
             [JsonPropertyName("sample_weight_column")]
             public required string SampleWeightColumn
             {
                 get; init;
             }
 
+            /// <summary>Checks the input configuration for validation errors.</summary>
+            /// <param name="validationContext">The context in which validation is performed.</param>
+            /// <returns>The validation errors identified in the input configuration.</returns>
             public IEnumerable<ValidationResult> Validate(ValidationContext validationContext)
             {
                 if (TrainBlobId == Guid.Empty)
@@ -141,14 +159,17 @@ namespace ParallelModel.Sdk.ML.Ensemble.Models.Requests
             }
         }
 
+        /// <summary>Contains the algorithm-specific estimator parameters for RandomForestClassifier.</summary>
         public sealed class RandomForestClassifierClassifierParamsModel
         {
+            /// <summary>Gets the number of estimators in the ensemble.</summary>
             [JsonPropertyName("n_estimators")]
             public required int NEstimators
             {
                 get; init;
             }
 
+            /// <summary>Gets the minimum number of samples required in a tree leaf.</summary>
             [JsonPropertyName("min_samples_leaf")]
             public required int MinSamplesLeaf
             {

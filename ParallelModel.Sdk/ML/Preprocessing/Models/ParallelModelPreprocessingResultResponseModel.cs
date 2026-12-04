@@ -4,11 +4,14 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.Preprocessing.Models;
 
+/// <summary>Contains the reported result of a ParallelModel preprocessing job.</summary>
 public sealed class ParallelModelPreprocessingResultResponseModel
 {
+    /// <summary>Gets or sets the additional JSON properties reported by the service.</summary>
     [JsonExtensionData]
     public Dictionary<string, JsonElement> Properties { get; set; } = new();
 
+    /// <summary>Gets the files reported in the artifact manifest.</summary>
     [JsonIgnore]
     public IReadOnlyList<string>? ArtifactFiles
     {
@@ -29,6 +32,9 @@ public sealed class ParallelModelPreprocessingResultResponseModel
         }
     }
 
+    /// <summary>Parses the JSON payload into the declared response model.</summary>
+    /// <param name="json">The JSON payload to parse.</param>
+    /// <returns>The parsed payload represented by the declared return type.</returns>
     public static ParallelModelPreprocessingResultResponseModel FromJson(string json)
     {
         try
@@ -43,6 +49,9 @@ public sealed class ParallelModelPreprocessingResultResponseModel
         }
     }
 
+    /// <summary>Parses the JSON payload into the declared response model.</summary>
+    /// <param name="json">The JSON payload to parse.</param>
+    /// <returns>The parsed payload represented by the declared return type.</returns>
     public static ParallelModelPreprocessingResultResponseModel FromJson(JsonElement json)
     {
         try

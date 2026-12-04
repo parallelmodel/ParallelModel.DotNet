@@ -1,176 +1,337 @@
 namespace ParallelModel.Sdk.ML.Dataset.Models;
 
+/// <summary>Defines predefined string values used by dataset requests.</summary>
 public static class DatasetPredefinedValues
 {
+    /// <summary>Defines dataset algorithm identifiers.</summary>
     public static class DatasetAlgorithmTypes
     {
+        /// <summary>The dataset algorithm identifier <c>fetch_20newsgroups</c>.</summary>
         public const string Fetch20Newsgroups = "fetch_20newsgroups";
+        /// <summary>The dataset algorithm identifier <c>fetch_20newsgroups_vectorized</c>.</summary>
         public const string Fetch20NewsgroupsVectorized = "fetch_20newsgroups_vectorized";
+        /// <summary>The dataset algorithm identifier <c>fetch_california_housing</c>.</summary>
         public const string FetchCaliforniaHousing = "fetch_california_housing";
+        /// <summary>The dataset algorithm identifier <c>fetch_covtype</c>.</summary>
         public const string FetchCovtype = "fetch_covtype";
+        /// <summary>The dataset algorithm identifier <c>fetch_kddcup99</c>.</summary>
         public const string FetchKddcup99 = "fetch_kddcup99";
+        /// <summary>The dataset algorithm identifier <c>fetch_openml</c>.</summary>
         public const string FetchOpenml = "fetch_openml";
+        /// <summary>The dataset algorithm identifier <c>fetch_rcv1</c>.</summary>
         public const string FetchRcv1 = "fetch_rcv1";
+        /// <summary>The dataset algorithm identifier <c>load_breast_cancer</c>.</summary>
         public const string LoadBreastCancer = "load_breast_cancer";
+        /// <summary>The dataset algorithm identifier <c>load_diabetes</c>.</summary>
         public const string LoadDiabetes = "load_diabetes";
+        /// <summary>The dataset algorithm identifier <c>load_iris</c>.</summary>
         public const string LoadIris = "load_iris";
+        /// <summary>The dataset algorithm identifier <c>load_linnerud</c>.</summary>
         public const string LoadLinnerud = "load_linnerud";
+        /// <summary>The dataset algorithm identifier <c>load_svmlight_file</c>.</summary>
         public const string LoadSvmlightFile = "load_svmlight_file";
+        /// <summary>The dataset algorithm identifier <c>load_wine</c>.</summary>
         public const string LoadWine = "load_wine";
+        /// <summary>The dataset algorithm identifier <c>make_biclusters</c>.</summary>
         public const string MakeBiclusters = "make_biclusters";
+        /// <summary>The dataset algorithm identifier <c>make_blobs</c>.</summary>
         public const string MakeBlobs = "make_blobs";
+        /// <summary>The dataset algorithm identifier <c>make_checkerboard</c>.</summary>
         public const string MakeCheckerboard = "make_checkerboard";
+        /// <summary>The dataset algorithm identifier <c>make_circles</c>.</summary>
         public const string MakeCircles = "make_circles";
+        /// <summary>The dataset algorithm identifier <c>make_classification</c>.</summary>
         public const string MakeClassification = "make_classification";
+        /// <summary>The dataset algorithm identifier <c>make_friedman1</c>.</summary>
         public const string MakeFriedman1 = "make_friedman1";
+        /// <summary>The dataset algorithm identifier <c>make_friedman2</c>.</summary>
         public const string MakeFriedman2 = "make_friedman2";
+        /// <summary>The dataset algorithm identifier <c>make_friedman3</c>.</summary>
         public const string MakeFriedman3 = "make_friedman3";
+        /// <summary>The dataset algorithm identifier <c>make_gaussian_quantiles</c>.</summary>
         public const string MakeGaussianQuantiles = "make_gaussian_quantiles";
+        /// <summary>The dataset algorithm identifier <c>make_hastie_10_2</c>.</summary>
         public const string MakeHastie102 = "make_hastie_10_2";
+        /// <summary>The dataset algorithm identifier <c>make_low_rank_matrix</c>.</summary>
         public const string MakeLowRankMatrix = "make_low_rank_matrix";
+        /// <summary>The dataset algorithm identifier <c>make_moons</c>.</summary>
         public const string MakeMoons = "make_moons";
+        /// <summary>The dataset algorithm identifier <c>make_multilabel_classification</c>.</summary>
         public const string MakeMultilabelClassification = "make_multilabel_classification";
+        /// <summary>The dataset algorithm identifier <c>make_regression</c>.</summary>
         public const string MakeRegression = "make_regression";
+        /// <summary>The dataset algorithm identifier <c>make_sparse_coded_signal</c>.</summary>
         public const string MakeSparseCodedSignal = "make_sparse_coded_signal";
+        /// <summary>The dataset algorithm identifier <c>make_sparse_spd_matrix</c>.</summary>
         public const string MakeSparseSpdMatrix = "make_sparse_spd_matrix";
+        /// <summary>The dataset algorithm identifier <c>make_sparse_uncorrelated</c>.</summary>
         public const string MakeSparseUncorrelated = "make_sparse_uncorrelated";
+        /// <summary>The dataset algorithm identifier <c>make_spd_matrix</c>.</summary>
         public const string MakeSpdMatrix = "make_spd_matrix";
+        /// <summary>The dataset algorithm identifier <c>make_swiss_roll</c>.</summary>
         public const string MakeSwissRoll = "make_swiss_roll";
+        /// <summary>The dataset algorithm identifier <c>make_s_curve</c>.</summary>
         public const string MakeSCurve = "make_s_curve";
+        /// <summary>The dataset algorithm identifier <c>BAGraph</c>.</summary>
         public const string BAGraph = "BAGraph";
+        /// <summary>The dataset algorithm identifier <c>ERGraph</c>.</summary>
         public const string ERGraph = "ERGraph";
+        /// <summary>The dataset algorithm identifier <c>GridGraph</c>.</summary>
         public const string GridGraph = "GridGraph";
+        /// <summary>The dataset algorithm identifier <c>TreeGraph</c>.</summary>
         public const string TreeGraph = "TreeGraph";
+        /// <summary>The dataset algorithm identifier <c>AmazonBook</c>.</summary>
         public const string AmazonBook = "AmazonBook";
+        /// <summary>The dataset algorithm identifier <c>AMiner</c>.</summary>
         public const string AMiner = "AMiner";
+        /// <summary>The dataset algorithm identifier <c>DBLP</c>.</summary>
         public const string DBLP = "DBLP";
+        /// <summary>The dataset algorithm identifier <c>DBP15K</c>.</summary>
         public const string DBP15K = "DBP15K";
+        /// <summary>The dataset algorithm identifier <c>HGBDataset</c>.</summary>
         public const string HGBDataset = "HGBDataset";
+        /// <summary>The dataset algorithm identifier <c>IGMCDataset</c>.</summary>
         public const string IGMCDataset = "IGMCDataset";
+        /// <summary>The dataset algorithm identifier <c>IMDB</c>.</summary>
         public const string IMDB = "IMDB";
+        /// <summary>The dataset algorithm identifier <c>LastFM</c>.</summary>
         public const string LastFM = "LastFM";
+        /// <summary>The dataset algorithm identifier <c>MovieLens</c>.</summary>
         public const string MovieLens = "MovieLens";
+        /// <summary>The dataset algorithm identifier <c>MovieLens100K</c>.</summary>
         public const string MovieLens100K = "MovieLens100K";
+        /// <summary>The dataset algorithm identifier <c>MovieLens1M</c>.</summary>
         public const string MovieLens1M = "MovieLens1M";
+        /// <summary>The dataset algorithm identifier <c>OGB_MAG</c>.</summary>
         public const string OGBMAG = "OGB_MAG";
+        /// <summary>The dataset algorithm identifier <c>OPFDataset</c>.</summary>
         public const string OPFDataset = "OPFDataset";
+        /// <summary>The dataset algorithm identifier <c>OSE_GVCS</c>.</summary>
         public const string OSEGVCS = "OSE_GVCS";
+        /// <summary>The dataset algorithm identifier <c>Actor</c>.</summary>
         public const string Actor = "Actor";
+        /// <summary>The dataset algorithm identifier <c>Airports</c>.</summary>
         public const string Airports = "Airports";
+        /// <summary>The dataset algorithm identifier <c>Amazon</c>.</summary>
         public const string Amazon = "Amazon";
+        /// <summary>The dataset algorithm identifier <c>AQSOL</c>.</summary>
         public const string AQSOL = "AQSOL";
+        /// <summary>The dataset algorithm identifier <c>AttributedGraphDataset</c>.</summary>
         public const string AttributedGraphDataset = "AttributedGraphDataset";
+        /// <summary>The dataset algorithm identifier <c>BitcoinOTC</c>.</summary>
         public const string BitcoinOTC = "BitcoinOTC";
+        /// <summary>The dataset algorithm identifier <c>BrcaTcga</c>.</summary>
         public const string BrcaTcga = "BrcaTcga";
+        /// <summary>The dataset algorithm identifier <c>CitationFull</c>.</summary>
         public const string CitationFull = "CitationFull";
+        /// <summary>The dataset algorithm identifier <c>CityNetwork</c>.</summary>
         public const string CityNetwork = "CityNetwork";
+        /// <summary>The dataset algorithm identifier <c>Coauthor</c>.</summary>
         public const string Coauthor = "Coauthor";
+        /// <summary>The dataset algorithm identifier <c>CoMA</c>.</summary>
         public const string CoMA = "CoMA";
+        /// <summary>The dataset algorithm identifier <c>CoraFull</c>.</summary>
         public const string CoraFull = "CoraFull";
+        /// <summary>The dataset algorithm identifier <c>CWQDataset</c>.</summary>
         public const string CWQDataset = "CWQDataset";
+        /// <summary>The dataset algorithm identifier <c>DeezerEurope</c>.</summary>
         public const string DeezerEurope = "DeezerEurope";
+        /// <summary>The dataset algorithm identifier <c>DGraphFin</c>.</summary>
         public const string DGraphFin = "DGraphFin";
+        /// <summary>The dataset algorithm identifier <c>DynamicFAUST</c>.</summary>
         public const string DynamicFAUST = "DynamicFAUST";
+        /// <summary>The dataset algorithm identifier <c>EllipticBitcoinDataset</c>.</summary>
         public const string EllipticBitcoinDataset = "EllipticBitcoinDataset";
+        /// <summary>The dataset algorithm identifier <c>EllipticBitcoinTemporalDataset</c>.</summary>
         public const string EllipticBitcoinTemporalDataset = "EllipticBitcoinTemporalDataset";
+        /// <summary>The dataset algorithm identifier <c>EmailEUCore</c>.</summary>
         public const string EmailEUCore = "EmailEUCore";
+        /// <summary>The dataset algorithm identifier <c>Entities</c>.</summary>
         public const string Entities = "Entities";
+        /// <summary>The dataset algorithm identifier <c>FacebookPagePage</c>.</summary>
         public const string FacebookPagePage = "FacebookPagePage";
+        /// <summary>The dataset algorithm identifier <c>FAUST</c>.</summary>
         public const string FAUST = "FAUST";
+        /// <summary>The dataset algorithm identifier <c>FB15k_237</c>.</summary>
         public const string FB15K237 = "FB15k_237";
+        /// <summary>The dataset algorithm identifier <c>Flickr</c>.</summary>
         public const string Flickr = "Flickr";
+        /// <summary>The dataset algorithm identifier <c>GDELT</c>.</summary>
         public const string GDELT = "GDELT";
+        /// <summary>The dataset algorithm identifier <c>GDELTLite</c>.</summary>
         public const string GDELTLite = "GDELTLite";
+        /// <summary>The dataset algorithm identifier <c>GEDDataset</c>.</summary>
         public const string GEDDataset = "GEDDataset";
+        /// <summary>The dataset algorithm identifier <c>GemsecDeezer</c>.</summary>
         public const string GemsecDeezer = "GemsecDeezer";
+        /// <summary>The dataset algorithm identifier <c>GeometricShapes</c>.</summary>
         public const string GeometricShapes = "GeometricShapes";
+        /// <summary>The dataset algorithm identifier <c>GitHub</c>.</summary>
         public const string GitHub = "GitHub";
+        /// <summary>The dataset algorithm identifier <c>GitMolDataset</c>.</summary>
         public const string GitMolDataset = "GitMolDataset";
+        /// <summary>The dataset algorithm identifier <c>GNNBenchmarkDataset</c>.</summary>
         public const string GNNBenchmarkDataset = "GNNBenchmarkDataset";
+        /// <summary>The dataset algorithm identifier <c>GraphLandDataset</c>.</summary>
         public const string GraphLandDataset = "GraphLandDataset";
+        /// <summary>The dataset algorithm identifier <c>HeterophilousGraphDataset</c>.</summary>
         public const string HeterophilousGraphDataset = "HeterophilousGraphDataset";
+        /// <summary>The dataset algorithm identifier <c>HydroNet</c>.</summary>
         public const string HydroNet = "HydroNet";
+        /// <summary>The dataset algorithm identifier <c>ICEWS18</c>.</summary>
         public const string ICEWS18 = "ICEWS18";
+        /// <summary>The dataset algorithm identifier <c>InstructMolDataset</c>.</summary>
         public const string InstructMolDataset = "InstructMolDataset";
+        /// <summary>The dataset algorithm identifier <c>JODIEDataset</c>.</summary>
         public const string JODIEDataset = "JODIEDataset";
+        /// <summary>The dataset algorithm identifier <c>KarateClub</c>.</summary>
         public const string KarateClub = "KarateClub";
+        /// <summary>The dataset algorithm identifier <c>LastFMAsia</c>.</summary>
         public const string LastFMAsia = "LastFMAsia";
+        /// <summary>The dataset algorithm identifier <c>LINKXDataset</c>.</summary>
         public const string LINKXDataset = "LINKXDataset";
+        /// <summary>The dataset algorithm identifier <c>LRGBDataset</c>.</summary>
         public const string LRGBDataset = "LRGBDataset";
+        /// <summary>The dataset algorithm identifier <c>MalNetTiny</c>.</summary>
         public const string MalNetTiny = "MalNetTiny";
+        /// <summary>The dataset algorithm identifier <c>MD17</c>.</summary>
         public const string MD17 = "MD17";
+        /// <summary>The dataset algorithm identifier <c>MedShapeNet</c>.</summary>
         public const string MedShapeNet = "MedShapeNet";
+        /// <summary>The dataset algorithm identifier <c>MNISTSuperpixels</c>.</summary>
         public const string MNISTSuperpixels = "MNISTSuperpixels";
+        /// <summary>The dataset algorithm identifier <c>ModelNet</c>.</summary>
         public const string ModelNet = "ModelNet";
+        /// <summary>The dataset algorithm identifier <c>MoleculeGPTDataset</c>.</summary>
         public const string MoleculeGPTDataset = "MoleculeGPTDataset";
+        /// <summary>The dataset algorithm identifier <c>MoleculeNet</c>.</summary>
         public const string MoleculeNet = "MoleculeNet";
+        /// <summary>The dataset algorithm identifier <c>MyketDataset</c>.</summary>
         public const string MyketDataset = "MyketDataset";
+        /// <summary>The dataset algorithm identifier <c>NELL</c>.</summary>
         public const string NELL = "NELL";
+        /// <summary>The dataset algorithm identifier <c>NeuroGraphDataset</c>.</summary>
         public const string NeuroGraphDataset = "NeuroGraphDataset";
+        /// <summary>The dataset algorithm identifier <c>OMDB</c>.</summary>
         public const string OMDB = "OMDB";
+        /// <summary>The dataset algorithm identifier <c>PascalPF</c>.</summary>
         public const string PascalPF = "PascalPF";
+        /// <summary>The dataset algorithm identifier <c>PascalVOCKeypoints</c>.</summary>
         public const string PascalVOCKeypoints = "PascalVOCKeypoints";
+        /// <summary>The dataset algorithm identifier <c>PCPNetDataset</c>.</summary>
         public const string PCPNetDataset = "PCPNetDataset";
+        /// <summary>The dataset algorithm identifier <c>PCQM4Mv2</c>.</summary>
         public const string PCQM4Mv2 = "PCQM4Mv2";
+        /// <summary>The dataset algorithm identifier <c>Planetoid</c>.</summary>
         public const string Planetoid = "Planetoid";
+        /// <summary>The dataset algorithm identifier <c>PolBlogs</c>.</summary>
         public const string PolBlogs = "PolBlogs";
+        /// <summary>The dataset algorithm identifier <c>PPI</c>.</summary>
         public const string PPI = "PPI";
+        /// <summary>The dataset algorithm identifier <c>ProteinMPNNDataset</c>.</summary>
         public const string ProteinMPNNDataset = "ProteinMPNNDataset";
+        /// <summary>The dataset algorithm identifier <c>QM7b</c>.</summary>
         public const string QM7B = "QM7b";
+        /// <summary>The dataset algorithm identifier <c>QM9</c>.</summary>
         public const string QM9 = "QM9";
+        /// <summary>The dataset algorithm identifier <c>Reddit</c>.</summary>
         public const string Reddit = "Reddit";
+        /// <summary>The dataset algorithm identifier <c>Reddit2</c>.</summary>
         public const string Reddit2 = "Reddit2";
+        /// <summary>The dataset algorithm identifier <c>RelLinkPredDataset</c>.</summary>
         public const string RelLinkPredDataset = "RelLinkPredDataset";
+        /// <summary>The dataset algorithm identifier <c>S3DIS</c>.</summary>
         public const string S3DIS = "S3DIS";
+        /// <summary>The dataset algorithm identifier <c>ShapeNet</c>.</summary>
         public const string ShapeNet = "ShapeNet";
+        /// <summary>The dataset algorithm identifier <c>SHREC2016</c>.</summary>
         public const string SHREC2016 = "SHREC2016";
+        /// <summary>The dataset algorithm identifier <c>SNAPDataset</c>.</summary>
         public const string SNAPDataset = "SNAPDataset";
+        /// <summary>The dataset algorithm identifier <c>SuiteSparseMatrixCollection</c>.</summary>
         public const string SuiteSparseMatrixCollection = "SuiteSparseMatrixCollection";
+        /// <summary>The dataset algorithm identifier <c>TAGDataset</c>.</summary>
         public const string TAGDataset = "TAGDataset";
+        /// <summary>The dataset algorithm identifier <c>Teeth3DS</c>.</summary>
         public const string Teeth3DS = "Teeth3DS";
+        /// <summary>The dataset algorithm identifier <c>TOSCA</c>.</summary>
         public const string TOSCA = "TOSCA";
+        /// <summary>The dataset algorithm identifier <c>TUDataset</c>.</summary>
         public const string TUDataset = "TUDataset";
+        /// <summary>The dataset algorithm identifier <c>Twitch</c>.</summary>
         public const string Twitch = "Twitch";
+        /// <summary>The dataset algorithm identifier <c>UPFD</c>.</summary>
         public const string UPFD = "UPFD";
+        /// <summary>The dataset algorithm identifier <c>WebKB</c>.</summary>
         public const string WebKB = "WebKB";
+        /// <summary>The dataset algorithm identifier <c>WebQSPDataset</c>.</summary>
         public const string WebQSPDataset = "WebQSPDataset";
+        /// <summary>The dataset algorithm identifier <c>WikiCS</c>.</summary>
         public const string WikiCS = "WikiCS";
+        /// <summary>The dataset algorithm identifier <c>Wikidata5M</c>.</summary>
         public const string Wikidata5M = "Wikidata5M";
+        /// <summary>The dataset algorithm identifier <c>WikipediaNetwork</c>.</summary>
         public const string WikipediaNetwork = "WikipediaNetwork";
+        /// <summary>The dataset algorithm identifier <c>WILLOWObjectClass</c>.</summary>
         public const string WILLOWObjectClass = "WILLOWObjectClass";
+        /// <summary>The dataset algorithm identifier <c>WordNet18</c>.</summary>
         public const string WordNet18 = "WordNet18";
+        /// <summary>The dataset algorithm identifier <c>WordNet18RR</c>.</summary>
         public const string WordNet18RR = "WordNet18RR";
+        /// <summary>The dataset algorithm identifier <c>Yelp</c>.</summary>
         public const string Yelp = "Yelp";
+        /// <summary>The dataset algorithm identifier <c>ZINC</c>.</summary>
         public const string ZINC = "ZINC";
+        /// <summary>The dataset algorithm identifier <c>CornellTemporalHyperGraphDataset</c>.</summary>
         public const string CornellTemporalHyperGraphDataset = "CornellTemporalHyperGraphDataset";
+        /// <summary>The dataset algorithm identifier <c>CycleMotif</c>.</summary>
         public const string CycleMotif = "CycleMotif";
+        /// <summary>The dataset algorithm identifier <c>GridMotif</c>.</summary>
         public const string GridMotif = "GridMotif";
+        /// <summary>The dataset algorithm identifier <c>HouseMotif</c>.</summary>
         public const string HouseMotif = "HouseMotif";
+        /// <summary>The dataset algorithm identifier <c>BA2MotifDataset</c>.</summary>
         public const string BA2MotifDataset = "BA2MotifDataset";
+        /// <summary>The dataset algorithm identifier <c>BAMultiShapesDataset</c>.</summary>
         public const string BAMultiShapesDataset = "BAMultiShapesDataset";
+        /// <summary>The dataset algorithm identifier <c>BAShapes</c>.</summary>
         public const string BAShapes = "BAShapes";
+        /// <summary>The dataset algorithm identifier <c>ExplainerDataset</c>.</summary>
         public const string ExplainerDataset = "ExplainerDataset";
+        /// <summary>The dataset algorithm identifier <c>FakeDataset</c>.</summary>
         public const string FakeDataset = "FakeDataset";
+        /// <summary>The dataset algorithm identifier <c>FakeHeteroDataset</c>.</summary>
         public const string FakeHeteroDataset = "FakeHeteroDataset";
+        /// <summary>The dataset algorithm identifier <c>InfectionDataset</c>.</summary>
         public const string InfectionDataset = "InfectionDataset";
+        /// <summary>The dataset algorithm identifier <c>MixHopSyntheticDataset</c>.</summary>
         public const string MixHopSyntheticDataset = "MixHopSyntheticDataset";
+        /// <summary>The dataset algorithm identifier <c>RandomPartitionGraphDataset</c>.</summary>
         public const string RandomPartitionGraphDataset = "RandomPartitionGraphDataset";
+        /// <summary>The dataset algorithm identifier <c>StochasticBlockModelDataset</c>.</summary>
         public const string StochasticBlockModelDataset = "StochasticBlockModelDataset";
     }
 
+    /// <summary>Defines supported dataset package identifiers.</summary>
     public static class DatasetPackageTypes
     {
+        /// <summary>The dataset package identifier <c>scikit-learn</c>.</summary>
         public const string ScikitLearn = "scikit-learn";
+        /// <summary>The dataset package identifier <c>torch-geometric</c>.</summary>
         public const string TorchGeometric = "torch-geometric";
     }
 
+    /// <summary>Defines dataset record type identifiers.</summary>
     public static class DatasetRecordTypes
     {
+        /// <summary>The record type identifier <c>Generic</c>.</summary>
         public const string Generic = "Generic";
     }
 
+    /// <summary>Defines dataset storage access tier identifiers.</summary>
     public static class DatasetAccessTiers
     {
+        /// <summary>The storage access tier identifier <c>Hot</c>.</summary>
         public const string Hot = "Hot";
     }
 }

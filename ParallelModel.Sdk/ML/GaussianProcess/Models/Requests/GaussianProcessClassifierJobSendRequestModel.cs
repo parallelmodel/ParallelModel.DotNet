@@ -5,8 +5,10 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
 {
+    /// <summary>Represents the submission request for a GaussianProcessClassifier job.</summary>
     public sealed class GaussianProcessClassifierJobSendRequestModel : IParallelModelGaussianProcessSendRequest
     {
+        /// <summary>Gets or sets the input data and algorithm configuration for the job.</summary>
         [JsonPropertyName("input")]
         [Required]
         public required GaussianProcessClassifierInputModel Input
@@ -14,6 +16,7 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the requested output artifact metadata.</summary>
         [JsonPropertyName("output")]
         [Required]
         public required ParallelModelGaussianProcessOutputModel Output
@@ -21,24 +24,29 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the requested job timeout in seconds.</summary>
         [JsonPropertyName("request_timeout_seconds")]
         [Range(1, int.MaxValue)]
         public int RequestTimeoutSeconds { get; init; } = 300;
 
+        /// <summary>Contains the input data and algorithm configuration for GaussianProcessClassifier.</summary>
         public sealed class GaussianProcessClassifierInputModel : IValidatableObject
         {
+            /// <summary>Gets or sets the identifier of the blob containing training data.</summary>
             [JsonPropertyName("train_blob_id")]
             public required Guid TrainBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the blob containing test data.</summary>
             [JsonPropertyName("test_blob_id")]
             public required Guid TestBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the estimator or algorithm to execute.</summary>
             [JsonPropertyName("classifier_type")]
             [Required]
             public required string ClassifierType
@@ -46,6 +54,7 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the algorithm-specific estimator parameters.</summary>
             [JsonPropertyName("classifier_params")]
             [Required]
             public required GaussianProcessClassifierParamsModel ClassifierParams
@@ -53,6 +62,7 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the names of columns used as input features.</summary>
             [JsonPropertyName("feature_columns")]
             [Required]
             public required List<string> FeatureColumns
@@ -60,6 +70,7 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the format of the input or reported dataset file.</summary>
             [JsonPropertyName("file_format")]
             [Required]
             public required string FileFormat
@@ -67,6 +78,7 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the name of the target column used for supervised learning.</summary>
             [JsonPropertyName("target_column")]
             [Required]
             public required string TargetColumn
@@ -74,12 +86,16 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets whether graph or plot generation is requested.</summary>
             [JsonPropertyName("generate_graphs")]
             public required bool GenerateGraphs
             {
                 get; init;
             }
 
+            /// <summary>Checks the input configuration for validation errors.</summary>
+            /// <param name="validationContext">The context in which validation is performed.</param>
+            /// <returns>The validation errors identified in the input configuration.</returns>
             public IEnumerable<ValidationResult> Validate(ValidationContext validationContext)
             {
                 if (TrainBlobId == Guid.Empty)
@@ -119,8 +135,10 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
             }
         }
 
+        /// <summary>Contains the algorithm parameters for GaussianProcessClassifier.</summary>
         public sealed class GaussianProcessClassifierParamsModel
         {
+            /// <summary>Gets or sets the configuration of the Gaussian process covariance kernel.</summary>
             [JsonPropertyName("kernel")]
             [Required]
             public required GaussianProcessClassifierKernelModel Kernel
@@ -128,12 +146,14 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the maximum number of iterations for Gaussian process classification prediction.</summary>
             [JsonPropertyName("max_iter_predict")]
             public required int MaxIterPredict
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the random state used to control randomized operations.</summary>
             [JsonPropertyName("random_state")]
             public required int RandomState
             {
@@ -141,8 +161,10 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
             }
         }
 
+        /// <summary>Contains the Gaussian process kernel configuration for GaussianProcessClassifier.</summary>
         public sealed class GaussianProcessClassifierKernelModel
         {
+            /// <summary>Gets or sets the name of the Gaussian process kernel.</summary>
             [JsonPropertyName("name")]
             [Required]
             public required string Name
@@ -150,6 +172,7 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the parameters associated with the configured estimator or kernel.</summary>
             [JsonPropertyName("params")]
             [Required]
             public required GaussianProcessClassifierKernelParamsModel Params
@@ -158,8 +181,10 @@ namespace ParallelModel.Sdk.ML.GaussianProcess.Models.Requests
             }
         }
 
+        /// <summary>Contains the Gaussian process kernel parameters for GaussianProcessClassifier.</summary>
         public sealed class GaussianProcessClassifierKernelParamsModel
         {
+            /// <summary>Gets or sets the length scale parameter of the Gaussian process kernel.</summary>
             [JsonPropertyName("length_scale")]
             public required double LengthScale
             {

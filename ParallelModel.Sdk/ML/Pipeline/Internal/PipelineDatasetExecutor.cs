@@ -3,8 +3,17 @@ using ParallelModel.Sdk.ML.Pipeline.Models;
 
 namespace ParallelModel.Sdk.ML.Pipeline.Internal;
 
+/// <summary>Executes dataset generation, upload, existing-blob acquisition and inspection steps.</summary>
 internal static class PipelineDatasetExecutor
 {
+    /// <summary>Generates and inspects a dataset for the pipeline.</summary>
+    /// <typeparam name="T">The type to deserialize from JSON.</typeparam>
+    /// <param name="context">The current pipeline execution context.</param>
+    /// <param name="request">The job submission request containing the input and output configuration.</param>
+    /// <param name="target">The target column override, if supplied.</param>
+    /// <param name="kind">The data kind override, if supplied.</param>
+    /// <param name="artifactPath">The requested artifact path, if supplied.</param>
+    /// <returns>A task representing the asynchronous operation.</returns>
     internal static async Task GenerateAsync<T>(RunContext context, ParallelModelDatasetSendRequestModel<T> request,
         string? target, PipelineDataKind? kind, string? artifactPath) where T : class
     {
@@ -32,6 +41,12 @@ internal static class PipelineDatasetExecutor
             target, kind, result.Stats?.FeatureColumns, result.Stats?.TargetColumns).ConfigureAwait(false);
     }
 
+    /// <summary>Uploads a local dataset and inspects the uploaded blob.</summary>
+    /// <param name="context">The current pipeline execution context.</param>
+    /// <param name="path">The file or artifact path.</param>
+    /// <param name="target">The target column override, if supplied.</param>
+    /// <param name="kind">The data kind override, if supplied.</param>
+    /// <returns>A task representing the asynchronous operation.</returns>
     internal static async Task UploadAsync(RunContext context, string path, string? target, PipelineDataKind? kind)
     {
         string fileName = Path.GetFileName(path);
@@ -49,11 +64,27 @@ internal static class PipelineDatasetExecutor
         await InspectAsync(context, blobId, keyRef, fileName, target, kind, null, null).ConfigureAwait(false);
     }
 
+    /// <summary>Acquires and inspects an existing dataset blob without uploading it.</summary>
+    /// <param name="context">The current pipeline execution context.</param>
+    /// <param name="blobId">The identifier of the artifact blob to download.</param>
+    /// <param name="supplied">An optional existing dataset reference.</param>
+    /// <returns>A task representing the asynchronous operation.</returns>
     internal static Task ExistingAsync(RunContext context, Guid blobId, PipelineDatasetReference? supplied = null) =>
         InspectAsync(context, blobId, supplied?.EncryptionKeyReference ?? context.Options.DatasetInspection.ExistingBlobEncryptionKeyReference
             ?? context.Options.DefaultOutputKeyReference, null, supplied?.TargetColumn, supplied?.DataKind,
             supplied?.FeatureColumns, null, supplied?.FileFormat);
 
+    /// <summary>Downloads and inspects the referenced dataset and records its metadata.</summary>
+    /// <param name="context">The current pipeline execution context.</param>
+    /// <param name="blobId">The identifier of the artifact blob to download.</param>
+    /// <param name="keyRef">The reference used to resolve the encryption key.</param>
+    /// <param name="fileName">The name of the requested file in the artifact.</param>
+    /// <param name="target">The target column override, if supplied.</param>
+    /// <param name="kind">The data kind override, if supplied.</param>
+    /// <param name="features">Feature column names, if available.</param>
+    /// <param name="targets">Target column names, if available.</param>
+    /// <param name="format">The file format override, if supplied.</param>
+    /// <returns>A task representing the asynchronous operation.</returns>
     private static async Task InspectAsync(RunContext context, Guid blobId, string keyRef, string? fileName,
         string? target, PipelineDataKind? kind, IReadOnlyList<string>? features, IReadOnlyList<string>? targets,
         string? format = null)

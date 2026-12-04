@@ -10,12 +10,15 @@ namespace ParallelModel.Sdk.ML.Cluster.Models.Responses
     {
     }
 
+    /// <summary>Contains the published input configuration for MiniBatchKMeans jobs.</summary>
     public sealed class MiniBatchKMeansPublishedInputModel : ParallelModelClusterPublishedTrainTestInputModel<MiniBatchKMeansPublishedClassifierParamsModel>
     {
     }
 
+    /// <summary>Contains the published estimator parameters for MiniBatchKMeans jobs.</summary>
     public sealed class MiniBatchKMeansPublishedClassifierParamsModel
     {
+        /// <summary>Gets the requested number of clusters or cluster-count configuration.</summary>
         [JsonPropertyName("n_clusters")]
         public required int NClusters { get; init; }
     }

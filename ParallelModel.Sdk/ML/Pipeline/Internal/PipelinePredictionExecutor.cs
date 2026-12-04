@@ -4,8 +4,16 @@ using System.Text.Json;
 
 namespace ParallelModel.Sdk.ML.Pipeline.Internal;
 
+/// <summary>Executes prediction using the model and input rows supplied by the pipeline.</summary>
 internal static class PipelinePredictionExecutor
 {
+    /// <summary>Executes inference using the trained model and supplied input rows.</summary>
+    /// <param name="context">The current pipeline execution context.</param>
+    /// <param name="inferenceType">The requested inference operation.</param>
+    /// <param name="rows">The input rows supplied for prediction.</param>
+    /// <param name="inputKind">Whether the input values are raw or transformed.</param>
+    /// <param name="requestTimeoutSeconds">The requested timeout in seconds.</param>
+    /// <returns>A task representing the asynchronous operation.</returns>
     internal static async Task ExecuteAsync(RunContext context, string inferenceType, JsonElement[][] rows,
         PipelinePredictionInputKind inputKind, int requestTimeoutSeconds)
     {

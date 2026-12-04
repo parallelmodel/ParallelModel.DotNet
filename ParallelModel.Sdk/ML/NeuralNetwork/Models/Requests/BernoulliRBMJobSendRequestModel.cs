@@ -6,8 +6,10 @@ using System.Text.Json.Serialization;
 namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
 {
 
+    /// <summary>Represents the submission request for a BernoulliRBM job.</summary>
     public sealed class BernoulliRBMJobSendRequestModel : IParallelModelNeuralNetworkSendRequest
     {
+        /// <summary>Gets or sets the input configuration associated with the job.</summary>
         [JsonPropertyName("input")]
         [Required]
         public required BernoulliRBMInputModel Input
@@ -15,6 +17,7 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the output configuration or published output metadata associated with the job.</summary>
         [JsonPropertyName("output")]
         [Required]
         public required ParallelModelNeuralNetworkOutputModel Output
@@ -22,24 +25,29 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the requested job timeout, in seconds.</summary>
         [JsonPropertyName("request_timeout_seconds")]
         [Range(1, int.MaxValue)]
         public int RequestTimeoutSeconds { get; init; } = 300;
 
+        /// <summary>Contains the input data and algorithm configuration for BernoulliRBM.</summary>
         public sealed class BernoulliRBMInputModel : IValidatableObject
         {
+            /// <summary>Gets or sets the identifier of the blob containing training data.</summary>
             [JsonPropertyName("train_blob_id")]
             public required Guid TrainBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the blob containing test data.</summary>
             [JsonPropertyName("test_blob_id")]
             public required Guid TestBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the estimator or algorithm to execute.</summary>
             [JsonPropertyName("classifier_type")]
             [Required]
             public required string ClassifierType
@@ -47,6 +55,7 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the algorithm-specific estimator parameters.</summary>
             [JsonPropertyName("classifier_params")]
             [Required]
             public required BernoulliRBMParamsModel ClassifierParams
@@ -54,6 +63,7 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the names of columns used as input features.</summary>
             [JsonPropertyName("feature_columns")]
             [Required]
             public required List<string> FeatureColumns
@@ -61,6 +71,7 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the format of the input or reported dataset file.</summary>
             [JsonPropertyName("file_format")]
             [Required]
             public required string FileFormat
@@ -68,6 +79,9 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
                 get; init;
             }
 
+            /// <summary>Checks the input configuration for validation errors.</summary>
+            /// <param name="validationContext">The context in which validation is performed.</param>
+            /// <returns>The validation errors identified in the input configuration.</returns>
             public IEnumerable<ValidationResult> Validate(ValidationContext validationContext)
             {
                 if (TrainBlobId == Guid.Empty)
@@ -100,32 +114,38 @@ namespace ParallelModel.Sdk.ML.NeuralNetwork.Models.Requests
             }
         }
 
+        /// <summary>Contains the algorithm parameters for BernoulliRBM.</summary>
         public sealed class BernoulliRBMParamsModel
         {
+            /// <summary>Gets or sets the number of components to generate or retain.</summary>
             [JsonPropertyName("n_components")]
             public required int NComponents
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the learning rate used by the estimator.</summary>
             [JsonPropertyName("learning_rate")]
             public required double LearningRate
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the number of samples per processing batch.</summary>
             [JsonPropertyName("batch_size")]
             public required int BatchSize
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the number of iterations requested by the algorithm.</summary>
             [JsonPropertyName("n_iter")]
             public required int NIter
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the random state used to control randomized operations.</summary>
             [JsonPropertyName("random_state")]
             public required int RandomState
             {

@@ -10,12 +10,15 @@ namespace ParallelModel.Sdk.ML.Cluster.Models.Responses
     {
     }
 
+    /// <summary>Contains the published input configuration for KMeans jobs.</summary>
     public sealed class KMeansPublishedInputModel : ParallelModelClusterPublishedTrainTestInputModel<KMeansPublishedClassifierParamsModel>
     {
     }
 
+    /// <summary>Contains the published estimator parameters for KMeans jobs.</summary>
     public sealed class KMeansPublishedClassifierParamsModel
     {
+        /// <summary>Gets the requested number of clusters or cluster-count configuration.</summary>
         [JsonPropertyName("n_clusters")]
         public required int NClusters { get; init; }
     }

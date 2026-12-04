@@ -20,8 +20,13 @@ using ParallelModel.Sdk.ML.Tree.Models.Requests;
 
 namespace ParallelModel.Sdk.ML.Pipeline
 {
+    /// <summary>Provides factory methods for creating machine learning pipeline steps.</summary>
     public static partial class PipelineSteps
     {
+        /// <summary>Creates a pipeline step for model selection.</summary>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep ModelSelection(
             Func<PipelineDatasetReference, string, TrainTestSplitJobSendRequestModel> createRequest,
             PipelineCallbacks? callbacks = null) =>
@@ -49,6 +54,13 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     PipelineArtifactResolver.Reference(PipelineArtifactResolver.Required(job.Artifacts, "test"), dataset));
             });
 
+        /// <summary>Creates a pipeline step for Impute.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Impute<TRequest>(
             Func<PipelineArtifactReference, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null,
@@ -71,6 +83,13 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for Preprocessing.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Preprocessing<TRequest>(
             Func<PipelineArtifactReference, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null,
@@ -93,6 +112,13 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for FeatureExtraction.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep FeatureExtraction<TRequest>(
             Func<PipelineArtifactReference, string, TRequest> createRequest,
             string outputArtifact,
@@ -115,6 +141,13 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for RandomProjection.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep RandomProjection<TRequest>(
             Func<PipelineArtifactReference, string, TRequest> createRequest,
             string outputArtifact,
@@ -137,6 +170,13 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for FeatureSelection.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep FeatureSelection<TRequest>(
             Func<PipelineArtifactReference, string, TRequest> createRequest,
             string outputArtifact,
@@ -159,6 +199,13 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for Decomposition.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Decomposition<TRequest>(
             Func<PipelineArtifactReference, string, TRequest> createRequest,
             string outputArtifact,
@@ -181,6 +228,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for Tree.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Tree<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -201,6 +253,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for SVM.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Svm<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -221,6 +278,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for NeuralNetwork.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep NeuralNetwork<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -241,6 +303,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for LinearModel.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep LinearModel<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -261,6 +328,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for Ensemble.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Ensemble<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -281,6 +353,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for NaiveBayes.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep NaiveBayes<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -301,6 +378,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for Neighbors.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Neighbors<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -321,6 +403,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for GaussianProcess.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep GaussianProcess<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -341,6 +428,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for KernelRidge.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep KernelRidge<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -361,6 +453,11 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Creates a pipeline step for Isotonic.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <param name="createRequest">The factory that constructs a request from the supplied pipeline inputs.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <returns>The configured pipeline step.</returns>
         public static IPipelineStep Isotonic<TRequest>(
             Func<PipelinePartitionSet, string, TRequest> createRequest,
             PipelineCallbacks? callbacks = null)
@@ -381,8 +478,19 @@ namespace ParallelModel.Sdk.ML.Pipeline
                     async (jobId, path, token) => await moduleClient.ExtractAsync(modelId, jobId, path, computeSize, outputKey, outputKey, timeout: timeout, cancellationToken: token).ConfigureAwait(false));
             });
 
+        /// <summary>Derives the algorithm identifier from the request type name.</summary>
+        /// <typeparam name="TRequest">The type of the job submission request.</typeparam>
+        /// <returns>The algorithm name derived from the request type.</returns>
         private static string Algorithm<TRequest>() => typeof(TRequest).Name.Replace("JobSendRequestModel", "", StringComparison.Ordinal);
 
+        /// <summary>Creates a transformation step using the specified artifact and job operations.</summary>
+        /// <param name="module">The module identifier for the step.</param>
+        /// <param name="algorithm">The algorithm identifier for the step.</param>
+        /// <param name="outputArtifact">The expected output artifact path.</param>
+        /// <param name="resolveSchema">The function used to resolve the output feature schema.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <param name="operations">The delegates used to execute the job operations.</param>
+        /// <returns>The configured pipeline step.</returns>
         private static IPipelineStep Transform(string module, string algorithm, string outputArtifact,
             Func<PipelineJobResult, (IReadOnlyList<string> FeatureColumns, string? TargetColumn, PipelineDataKind DataKind)>? resolveSchema,
             PipelineCallbacks? callbacks, Func<RunContext, PipelineArtifactReference, JobOperations> operations) =>
@@ -413,6 +521,12 @@ namespace ParallelModel.Sdk.ML.Pipeline
                 }
             });
 
+        /// <summary>Creates a model training step using the supplied job operations.</summary>
+        /// <param name="module">The module identifier for the step.</param>
+        /// <param name="algorithm">The algorithm identifier for the step.</param>
+        /// <param name="callbacks">The optional callbacks associated with the operation or step.</param>
+        /// <param name="operations">The delegates used to execute the job operations.</param>
+        /// <returns>The configured pipeline step.</returns>
         private static IPipelineStep Train(string module, string algorithm, PipelineCallbacks? callbacks,
             Func<RunContext, PipelinePartitionSet, JobOperations> operations) =>
             new StepDescriptor(module, algorithm, PipelineStepKind.Training, callbacks, async context =>

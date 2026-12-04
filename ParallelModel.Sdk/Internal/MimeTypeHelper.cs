@@ -1,7 +1,15 @@
 namespace ParallelModel.Sdk.Internal;
 
+/// <summary>
+/// Determines MIME types from file name extensions.
+/// </summary>
 internal static class MimeTypeHelper
 {
+    /// <summary>
+    /// Determines a MIME type from the file extension using a case-insensitive comparison.
+    /// </summary>
+    /// <param name="path">The file path or file name to inspect.</param>
+    /// <returns>The MIME type associated with the extension, or application/octet-stream for an unrecognized extension.</returns>
     internal static string GuessMimeType(string path) => Path.GetExtension(path).ToLowerInvariant() switch
     {
         ".png" => "image/png",

@@ -2,7 +2,7 @@
 
 ## Sources and structure
 
-Generated from `Ensemble(3).zip` request and response contracts, `EnsembleController.cs`, `Svm(20261126-131318).zip`, `ML-SDK-Module-Generation(9).md`, and `ensemble(4).zip`. Controller governs endpoints, active contracts govern public fields and validation, and the SVM SDK governs client conventions. Copy the `Ensemble/` folder into `ParallelModel.Sdk/ML/`.
+Generated from `Ensemble` request and response contracts, `EnsembleController.cs`, `Svm`, `ML-Module.md`, and `ensemble`. Controller governs endpoints, active contracts govern public fields and validation, and the SVM SDK governs client conventions. Copy the `Ensemble/` folder into `ParallelModel.Sdk/ML/`.
 
 - `ParallelModelEnsembleClient.cs`: thin client using shared `ParallelModelClient`.
 - `Models/Requests/IParallelModelEnsembleSendRequest.cs`: empty marker interface.

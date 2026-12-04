@@ -4,11 +4,11 @@ Copy the `Isotonic` folder to `ParallelModel.Sdk/ML/`.
 
 ## Sources and scope
 
-- `Svm(20261126-123457).zip`: client structure and naming conventions.
+- `Svm`: client structure and naming conventions.
 - `IsotonicController.cs`: v1 HTTP routes, encryption keys, result and extraction defaults.
-- `Isotonic(4).zip`: one active algorithm contract (`IsotonicRegression`), output and response contracts.
-- `isotonic(3).zip`: one matching public job-send example.
-- `ML-SDK-Module-Generation(7).md`: generation and verification rules.
+- `Isotonic`: one active algorithm contract (`IsotonicRegression`), output and response contracts.
+- `isotonic`: one matching public job-send example.
+- `ML-Module.md`: generation and verification rules.
 
 ## Public request
 

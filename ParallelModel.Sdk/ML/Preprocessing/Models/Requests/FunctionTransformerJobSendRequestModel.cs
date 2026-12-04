@@ -4,9 +4,11 @@ using System.Text.Json.Serialization;
 namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
 {
 
+    /// <summary>Represents the submission request for a FunctionTransformer job.</summary>
     public sealed class FunctionTransformerJobSendRequestModel
         : IParallelModelPreprocessingSendRequest
     {
+        /// <summary>Gets or sets the input configuration associated with the job.</summary>
         [JsonPropertyName("input")]
         [Required]
         public required FunctionTransformerInputModel Input
@@ -14,6 +16,7 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the output configuration or published output metadata associated with the job.</summary>
         [JsonPropertyName("output")]
         [Required]
         public required ParallelModelPreprocessingOutputModel Output
@@ -21,13 +24,16 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the requested job timeout, in seconds.</summary>
         [JsonPropertyName("request_timeout_seconds")]
         [Range(1, int.MaxValue)]
         public int RequestTimeoutSeconds { get; init; } = 300;
 
+        /// <summary>Contains the input data and algorithm configuration for FunctionTransformer.</summary>
         public sealed class FunctionTransformerInputModel
             : IValidatableObject
         {
+            /// <summary>Gets or sets the identifier of the blob containing the input data.</summary>
             [JsonPropertyName("input_blob_id")]
             [Required]
             public required Guid InputBlobId
@@ -35,6 +41,7 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the preprocessing operation.</summary>
             [JsonPropertyName("preprocessor_type")]
             [Required]
             public required string PreprocessorType
@@ -42,6 +49,7 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the parameters for the selected preprocessing operation.</summary>
             [JsonPropertyName("preprocessor_params")]
             [Required]
             public required FunctionTransformerParams PreprocessorParams
@@ -49,6 +57,7 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the names of columns used as input features.</summary>
             [JsonPropertyName("feature_columns")]
             [Required]
             [MinLength(1)]
@@ -57,6 +66,7 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the format of the input or reported dataset file.</summary>
             [JsonPropertyName("file_format")]
             [Required]
             public required string FileFormat
@@ -64,24 +74,30 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the name of the target column used for supervised learning.</summary>
             [JsonPropertyName("target_column")]
             public string? TargetColumn
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets whether columns not selected for transformation are retained.</summary>
             [JsonPropertyName("keep_other_columns")]
             public required bool KeepOtherColumns
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets whether graph or plot generation is requested.</summary>
             [JsonPropertyName("generate_graphs")]
             public required bool GenerateGraphs
             {
                 get; init;
             }
 
+            /// <summary>Checks the input configuration for validation errors.</summary>
+            /// <param name="validationContext">The context in which validation is performed.</param>
+            /// <returns>The validation errors identified in the input configuration.</returns>
             public IEnumerable<ValidationResult> Validate(
                 ValidationContext validationContext)
             {
@@ -119,9 +135,11 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
             }
         }
 
+        /// <summary>Contains the preprocessing parameters for FunctionTransformer.</summary>
         public sealed class FunctionTransformerParams
             : IValidatableObject
         {
+            /// <summary>Gets or sets the identifier of the forward transformation function.</summary>
             [JsonPropertyName("func")]
             [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
             public string? Func
@@ -129,6 +147,7 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the inverse transformation function.</summary>
             [JsonPropertyName("inverse_func")]
             [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
             public string? InverseFunc
@@ -136,6 +155,9 @@ namespace ParallelModel.Sdk.ML.Preprocessing.Models.Requests
                 get; init;
             }
 
+            /// <summary>Checks the input configuration for validation errors.</summary>
+            /// <param name="validationContext">The context in which validation is performed.</param>
+            /// <returns>The validation errors identified in the input configuration.</returns>
             public IEnumerable<ValidationResult> Validate(
                 ValidationContext validationContext)
             {

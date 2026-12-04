@@ -5,20 +5,26 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.Impute.Models
 {
+    /// <summary>Represents a log entry for a ParallelModel imputation job.</summary>
     public sealed class ParallelModelImputeLogResponseModel
     {
+        /// <summary>Gets or sets the timestamp associated with the log entry.</summary>
         [JsonPropertyName("timestamp")]
         public DateTimeOffset Timestamp
         {
             get; init;
         }
 
+        /// <summary>Gets or sets the structured JSON payload of the log entry.</summary>
         [JsonPropertyName("log")]
         public JsonElement Log
         {
             get; init;
         }
 
+        /// <summary>Parses the JSON payload into the declared response model.</summary>
+        /// <param name="json">The JSON payload to parse.</param>
+        /// <returns>The parsed payload represented by the declared return type.</returns>
         public static IReadOnlyList<ParallelModelImputeLogResponseModel> FromJson(string json)
         {
             try

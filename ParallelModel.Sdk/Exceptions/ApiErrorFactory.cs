@@ -4,8 +4,14 @@ using System.Text.RegularExpressions;
 
 namespace ParallelModel.Sdk.Exceptions
 {
+    /// <summary>
+    /// Creates SDK API exceptions from OAuth errors and HTTP responses, with redaction of sensitive response data.
+    /// </summary>
     internal static class ApiErrorFactory
     {
+        /// <summary>
+        /// Contains the sensitive name fragments used to identify fields requiring redaction.
+        /// </summary>
         private static readonly string[] SensitiveNames =
         [
             "password", "secret", "token", "authorization", "credential", "apikey",
@@ -13,12 +19,22 @@ namespace ParallelModel.Sdk.Exceptions
         "sas", "signature"
         ];
 
+        /// <summary>
+        /// Determines whether a key contains a recognized sensitive name after normalization.
+        /// </summary>
+        /// <param name="key">The key to inspect.</param>
+        /// <returns>True if the normalized key contains a recognized sensitive name; otherwise, false.</returns>
         internal static bool IsSensitive(string key)
         {
             var normalized = new string(key.Where(char.IsLetterOrDigit).ToArray()).ToLowerInvariant();
             return SensitiveNames.Any(normalized.Contains);
         }
 
+        /// <summary>
+        /// Redacts recognized authorization credentials, sensitive values and URL query strings from text.
+        /// </summary>
+        /// <param name="value">The text to sanitize.</param>
+        /// <returns>The sanitized text, truncated to at most 8,000 characters.</returns>
         internal static string Redact(string value)
         {
             string sanitized = Regex.Replace(value, @"(?i)\b(?:Bearer|Basic)\s+[A-Za-z0-9._~+/=-]+", "[REDACTED AUTHORIZATION]");
@@ -29,6 +45,13 @@ namespace ParallelModel.Sdk.Exceptions
             return sanitized.Length <= 8_000 ? sanitized : sanitized[..8_000];
         }
 
+        /// <summary>
+        /// Attempts to locate a JSON object property using a case-insensitive name comparison.
+        /// </summary>
+        /// <param name="root">The JSON element to inspect.</param>
+        /// <param name="key">The property name to locate.</param>
+        /// <param name="found">When this method returns, the matching property value or the default JSON element.</param>
+        /// <returns>True if a matching property exists; otherwise, false.</returns>
         private static bool TryProperty(JsonElement root, string key, out JsonElement found)
         {
             if (root.ValueKind == JsonValueKind.Object)
@@ -46,6 +69,12 @@ namespace ParallelModel.Sdk.Exceptions
             return false;
         }
 
+        /// <summary>
+        /// Returns the sanitized text representation of the first matching non-null JSON property.
+        /// </summary>
+        /// <param name="root">The JSON element to inspect.</param>
+        /// <param name="keys">The candidate property names in search order.</param>
+        /// <returns>The sanitized property value, or null if no non-null property matches.</returns>
         internal static string? TextProperty(JsonElement root, params string[] keys)
         {
             foreach (string key in keys)
@@ -57,11 +86,28 @@ namespace ParallelModel.Sdk.Exceptions
             return null;
         }
 
+        /// <summary>
+        /// Creates an authentication exception for an OAuth error reported in a successful HTTP response.
+        /// </summary>
+        /// <param name="code">The OAuth error code to sanitize.</param>
+        /// <param name="detail">The optional OAuth error detail to sanitize.</param>
+        /// <returns>An authentication exception with HTTP status OK and sanitized error information.</returns>
         internal static ParallelModelApiException OAuthError(string code, string? detail)
             => new ParallelModelAuthenticationException("OAuth server returned an error.", HttpStatusCode.OK,
                 Redact(code), detail is null ? null : Redact(detail), null, null,
                 new Dictionary<string, string[]>(), null);
 
+        /// <summary>
+        /// Asynchronously creates an API exception appropriate for the HTTP response status.
+        /// </summary>
+        /// <param name="response">The HTTP response containing error information.</param>
+        /// <param name="message">The contextual error message to include in the exception.</param>
+        /// <param name="cancellationToken">A token used to cancel reading the response content.</param>
+        /// <returns>A task whose result is the API exception containing available sanitized error details, validation errors and diagnostic headers.</returns>
+        /// <exception cref="OperationCanceledException">Reading the response content is cancelled.</exception>
+        /// <remarks>
+        /// The response body is limited to 65,536 characters for parsing. Non-JSON response text is not included in the exception.
+        /// </remarks>
         internal static async Task<ParallelModelApiException> FromResponseAsync(
             HttpResponseMessage response, string message, CancellationToken cancellationToken)
         {

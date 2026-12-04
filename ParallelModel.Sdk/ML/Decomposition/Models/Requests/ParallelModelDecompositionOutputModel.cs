@@ -4,8 +4,10 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.Decomposition.Models.Requests
 {
+    /// <summary>Contains output metadata requested for ParallelModel decomposition jobs.</summary>
     public sealed class ParallelModelDecompositionOutputModel
     {
+        /// <summary>Gets the name associated with this configuration or output.</summary>
         [JsonPropertyName("name")]
         [Required]
         public required string Name
@@ -13,18 +15,22 @@ namespace ParallelModel.Sdk.ML.Decomposition.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets the descriptive text for the output.</summary>
         [JsonPropertyName("description")]
         public string? Description
         {
             get; init;
         }
 
+        /// <summary>Gets the record type designation for the output.</summary>
         [JsonPropertyName("record_type")]
         public string RecordType { get; init; } = "Generic";
 
+        /// <summary>Gets the storage access tier for the output.</summary>
         [JsonPropertyName("access_tier")]
         public string AccessTier { get; init; } = "Hot";
 
+        /// <summary>Gets the tags associated with the output.</summary>
         [JsonPropertyName("tags")]
         public List<string> Tags { get; init; } = [];
     }

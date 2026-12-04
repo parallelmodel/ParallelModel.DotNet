@@ -6,8 +6,10 @@ using System.Text.Json.Serialization;
 
 namespace ParallelModel.Sdk.ML.Svm.Models.Requests
 {
+    /// <summary>Represents the submission request for an OneClassSVM job.</summary>
     public sealed class OneClassSVMJobSendRequestModel : IParallelModelSvmSendRequest
     {
+        /// <summary>Gets or sets the input configuration associated with the job.</summary>
         [JsonPropertyName("input")]
         [Required]
         public required OneClassSVMInputModel Input
@@ -15,6 +17,7 @@ namespace ParallelModel.Sdk.ML.Svm.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the output configuration or published output metadata associated with the job.</summary>
         [JsonPropertyName("output")]
         [Required]
         public required ParallelModelSvmOutputModel Output
@@ -22,24 +25,29 @@ namespace ParallelModel.Sdk.ML.Svm.Models.Requests
             get; init;
         }
 
+        /// <summary>Gets or sets the requested job timeout, in seconds.</summary>
         [JsonPropertyName("request_timeout_seconds")]
         [Range(1, int.MaxValue)]
         public int RequestTimeoutSeconds { get; init; } = 300;
 
+        /// <summary>Contains the input data and algorithm configuration for OneClassSVM.</summary>
         public sealed class OneClassSVMInputModel : IValidatableObject
         {
+            /// <summary>Gets or sets the identifier of the blob containing training data.</summary>
             [JsonPropertyName("train_blob_id")]
             public required Guid TrainBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the blob containing test data.</summary>
             [JsonPropertyName("test_blob_id")]
             public required Guid TestBlobId
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets the identifier of the estimator or algorithm to execute.</summary>
             [JsonPropertyName("classifier_type")]
             [Required]
             public required string ClassifierType
@@ -47,6 +55,7 @@ namespace ParallelModel.Sdk.ML.Svm.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the algorithm-specific estimator parameters.</summary>
             [JsonPropertyName("classifier_params")]
             [Required]
             public required JsonElement ClassifierParams
@@ -54,6 +63,7 @@ namespace ParallelModel.Sdk.ML.Svm.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the names of columns used as input features.</summary>
             [JsonPropertyName("feature_columns")]
             [Required]
             public required List<string> FeatureColumns
@@ -61,6 +71,7 @@ namespace ParallelModel.Sdk.ML.Svm.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the format of the input or reported dataset file.</summary>
             [JsonPropertyName("file_format")]
             [Required]
             public required string FileFormat
@@ -68,18 +79,23 @@ namespace ParallelModel.Sdk.ML.Svm.Models.Requests
                 get; init;
             }
 
+            /// <summary>Gets or sets the name of the target column used for supervised learning.</summary>
             [JsonPropertyName("target_column")]
             public string? TargetColumn
             {
                 get; init;
             }
 
+            /// <summary>Gets or sets whether graph or plot generation is requested.</summary>
             [JsonPropertyName("generate_graphs")]
             public required bool GenerateGraphs
             {
                 get; init;
             }
 
+            /// <summary>Checks the input configuration for validation errors.</summary>
+            /// <param name="validationContext">The context in which validation is performed.</param>
+            /// <returns>The validation errors identified in the input configuration.</returns>
             public IEnumerable<ValidationResult> Validate(ValidationContext validationContext)
             {
                 if (TrainBlobId == Guid.Empty)

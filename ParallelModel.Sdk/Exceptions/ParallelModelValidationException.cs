@@ -2,8 +2,22 @@ using System.Net;
 
 namespace ParallelModel.Sdk.Exceptions
 {
+    /// <summary>
+    /// Represents an API response indicating invalid request data.
+    /// </summary>
     public sealed class ParallelModelValidationException : ParallelModelApiException
     {
+        /// <summary>
+        /// Initializes a new instance of the <see cref="ParallelModelValidationException"/> class.
+        /// </summary>
+        /// <param name="message">The message describing the error.</param>
+        /// <param name="status">The HTTP status code associated with the error.</param>
+        /// <param name="code">The optional API error code.</param>
+        /// <param name="detail">The optional additional error detail.</param>
+        /// <param name="trace">The optional trace identifier.</param>
+        /// <param name="request">The optional request or correlation identifier.</param>
+        /// <param name="errors">The validation error messages grouped by field name.</param>
+        /// <param name="retryAfter">The optional Retry-After header value.</param>
         internal ParallelModelValidationException(
             string message,
             HttpStatusCode status,

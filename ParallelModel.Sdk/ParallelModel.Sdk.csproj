@@ -1,18 +1,31 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
-    <Title>ParallelModel.Sdk</Title>
-    <Company>parallelmodel.io</Company>
-	<GenerateDocumentationFile>true</GenerateDocumentationFile>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
 
-  <ItemGroup>
-    <Folder Include="ML\FeatureSelection\" />
-    <Folder Include="ML\Predict\" />
-  </ItemGroup>
+		<Title>ParallelModel.Sdk</Title>
+		<PackageId>ParallelModel.Sdk</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Gayan Kuruppu</Authors>
+		<Company>parallelmodel.io</Company>
+
+		<Description>Official .NET SDK for the ParallelModel machine learning platform.</Description>
+		<PackageProjectUrl>https://parallelmodel.io</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/parallelmodel/ParallelModel.DotNet</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>ParallelModel;AI;ML;MachineLearning;SDK</PackageTags>
+
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Update="README.md"
+			  Pack="true"
+			  PackagePath="\" />
+	</ItemGroup>
 
 </Project>
