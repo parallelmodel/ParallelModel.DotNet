@@ -1,5 +1,4 @@
 namespace ParallelModel.Sdk.ML.FeatureExtraction.Models.Requests;
 
-public interface IParallelModelFeatureExtractionSendRequest
-{
-}
+/// <summary>Marker for supported Feature Extraction job/send requests.</summary>
+public interface IParallelModelFeatureExtractionSendRequest { }

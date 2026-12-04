@@ -1,5 +1,5 @@
 using ParallelModel.Sdk.Exceptions;
-using ParallelModel.Sdk.ML.FeatureExtraction.Models;
+using System.Text.Json;
 using ParallelModel.Sdk.ML.FeatureExtraction.Models.Requests;
 
 namespace ParallelModel.Sdk.ML.FeatureExtraction;
@@ -14,7 +14,7 @@ public sealed class ParallelModelFeatureExtractionClient
     internal ParallelModelFeatureExtractionClient(ParallelModelClient client)
         => _client = client ?? throw new ArgumentNullException(nameof(client));
 
-    public async Task<ParallelModelFeatureExtractionSendResponseModel> SendAsync<TRequest>(
+    public async Task<JsonElement> SendAsync<TRequest>(
         Guid modelId,
         TRequest request,
         string computeSize,
@@ -25,73 +25,73 @@ public sealed class ParallelModelFeatureExtractionClient
         where TRequest : class, IParallelModelFeatureExtractionSendRequest
     {
         ArgumentNullException.ThrowIfNull(request);
-        ParallelModelResponse response = await _client.PostAsync(
+        ParallelModelResponse parallelModelResponse = await _client.PostAsync(
             endpoint: ModelEndpoint(modelId) + "/send",
             jsonPayload: request,
             headers: CreateHeaders(computeSize,
-                inputEncryptionKey: inputEncryptionKey,
-                outputEncryptionKey: outputEncryptionKey),
+                inputEncryptionKey: ValidateEncryptionKey(inputEncryptionKey, nameof(inputEncryptionKey)),
+                outputEncryptionKey: ValidateEncryptionKey(outputEncryptionKey, nameof(outputEncryptionKey))),
             timeout: timeout,
             cancellationToken: cancellationToken).ConfigureAwait(false);
-        return ParallelModelFeatureExtractionSendResponseModel.FromJson(response.Text);
+        return ParseJson(parallelModelResponse.Text);
     }
 
-    public async Task<ParallelModelFeatureExtractionCancelResponseModel> CancelAsync(
+    public async Task<JsonElement> CancelAsync(
         Guid modelId,
         Guid jobId,
         string computeSize,
         TimeSpan? timeout = null,
         CancellationToken cancellationToken = default)
     {
-        ParallelModelResponse response = await _client.PostAsync(
+        ParallelModelResponse parallelModelResponse = await _client.PostAsync(
             endpoint: JobEndpoint(modelId, jobId, "cancel"),
             headers: CreateHeaders(computeSize),
             timeout: timeout,
             cancellationToken: cancellationToken).ConfigureAwait(false);
-        return ParallelModelFeatureExtractionCancelResponseModel.FromJson(response.Text);
+        return ParseJson(parallelModelResponse.Text);
     }
 
-    public async Task<ParallelModelFeatureExtractionStatusResponseModel> StatusAsync(
+    public async Task<JsonElement> StatusAsync(
         Guid modelId,
         Guid jobId,
         string computeSize,
         TimeSpan? timeout = null,
         CancellationToken cancellationToken = default)
     {
-        ParallelModelResponse response = await _client.GetAsync(
+        ParallelModelResponse parallelModelResponse = await _client.GetAsync(
             endpoint: JobEndpoint(modelId, jobId, "status"),
             headers: CreateHeaders(computeSize),
             timeout: timeout,
             cancellationToken: cancellationToken).ConfigureAwait(false);
-        return ParallelModelFeatureExtractionStatusResponseModel.FromJson(response.Text);
+        return ParseJson(parallelModelResponse.Text);
     }
 
-    public async Task<IReadOnlyList<ParallelModelFeatureExtractionLogResponseModel>> LogAsync(
+    public async Task<JsonElement> LogAsync(
         Guid modelId,
         Guid jobId,
         string computeSize,
         TimeSpan? timeout = null,
         CancellationToken cancellationToken = default)
     {
-        ParallelModelResponse response = await _client.GetAsync(
+        ParallelModelResponse parallelModelResponse = await _client.GetAsync(
             endpoint: JobEndpoint(modelId, jobId, "log"),
             headers: CreateHeaders(computeSize),
             timeout: timeout,
             cancellationToken: cancellationToken).ConfigureAwait(false);
-        return ParallelModelFeatureExtractionLogResponseModel.FromJson(response.Text);
+        return ParseJson(parallelModelResponse.Text);
     }
 
-    public async Task<ParallelModelFeatureExtractionResultResponseModel> ResultAsync(
-    Guid modelId,
-    Guid jobId,
-    string computeSize,
-    string inputEncryptionKey,
-    string eventType = "feature_extraction_blob_uploaded",
-    string fileName = "result.json",
-    TimeSpan? timeout = null,
-    CancellationToken cancellationToken = default)
+    public async Task<JsonElement> ResultAsync(
+        Guid modelId,
+        Guid jobId,
+        string computeSize,
+        string inputEncryptionKey,
+        string eventType = "feature_extraction_blob_uploaded",
+        string fileName = "result.json",
+        TimeSpan? timeout = null,
+        CancellationToken cancellationToken = default)
     {
-        ParallelModelResponse response = await _client.GetAsync(
+        ParallelModelResponse parallelModelResponse = await _client.GetAsync(
             endpoint: JobEndpoint(modelId, jobId, "result"),
             query: new Dictionary<string, string?>
             {
@@ -100,15 +100,15 @@ public sealed class ParallelModelFeatureExtractionClient
             },
             headers: CreateHeaders(
                 computeSize,
-                inputEncryptionKey: inputEncryptionKey),
+                inputEncryptionKey: ValidateEncryptionKey(inputEncryptionKey, nameof(inputEncryptionKey))),
             timeout: timeout,
             cancellationToken: cancellationToken)
             .ConfigureAwait(false);
-        return ParallelModelFeatureExtractionResultResponseModel
-            .FromJson(response.Text);
+
+        return ParseJson(parallelModelResponse.Text);
     }
 
-    public async Task<ParallelModelFeatureExtractionExtractResponseModel> ExtractAsync(
+    public async Task<JsonElement> ExtractAsync(
         Guid modelId,
         Guid jobId,
         string fileName,
@@ -119,7 +119,7 @@ public sealed class ParallelModelFeatureExtractionClient
         TimeSpan? timeout = null,
         CancellationToken cancellationToken = default)
     {
-        ParallelModelResponse response = await _client.PostAsync(
+        ParallelModelResponse parallelModelResponse = await _client.PostAsync(
             endpoint: JobEndpoint(modelId, jobId, "artifact/extract"),
             query: new Dictionary<string, string?>
             {
@@ -127,11 +127,11 @@ public sealed class ParallelModelFeatureExtractionClient
                 ["fileName"] = RequireText(fileName, nameof(fileName))
             },
             headers: CreateHeaders(computeSize,
-                inputEncryptionKey: inputEncryptionKey,
-                outputEncryptionKey: outputEncryptionKey),
+                inputEncryptionKey: ValidateEncryptionKey(inputEncryptionKey, nameof(inputEncryptionKey)),
+                outputEncryptionKey: ValidateEncryptionKey(outputEncryptionKey, nameof(outputEncryptionKey))),
             timeout: timeout,
             cancellationToken: cancellationToken).ConfigureAwait(false);
-        return ParallelModelFeatureExtractionExtractResponseModel.FromJson(response.Text);
+        return ParseJson(parallelModelResponse.Text);
     }
 
     public async Task<byte[]> DownloadBytesAsync(
@@ -145,21 +145,59 @@ public sealed class ParallelModelFeatureExtractionClient
     {
         RequireId(blobId, nameof(blobId));
         string endpoint = JobEndpoint(modelId, jobId, $"artifact/{blobId:D}/download");
-        Dictionary<string, string> headers = CreateHeaders(computeSize, inputEncryptionKey: inputEncryptionKey);
+        Dictionary<string, string> headers = CreateHeaders(computeSize, inputEncryptionKey: ValidateEncryptionKey(inputEncryptionKey, nameof(inputEncryptionKey)));
         headers["Accept"] = "*/*";
         using CancellationTokenSource timeoutSource = _client.CreateTimeoutToken(timeout, cancellationToken);
-        using HttpResponseMessage response = await _client.SendCoreAsync(
+        using HttpResponseMessage httpResponseMessage = await _client.SendCoreAsync(
             HttpMethod.Get, endpoint, null, null, headers, timeoutSource.Token)
             .ConfigureAwait(false);
         try
         {
-            return await response.Content.ReadAsByteArrayAsync(timeoutSource.Token)
+            return await httpResponseMessage.Content.ReadAsByteArrayAsync(timeoutSource.Token)
                 .ConfigureAwait(false);
         }
-        catch (HttpRequestException ex)
+        catch (HttpRequestException httpRequestException)
         {
-            throw new ParallelModelTransportException("FeatureExtraction artifact download was interrupted.", ex);
+            throw new ParallelModelTransportException("Feature extraction artifact download was interrupted.", httpRequestException);
         }
+    }
+
+    /// <summary>Downloads an artifact into a caller-owned stream.</summary>
+    public async Task DownloadToStreamAsync(
+        Guid modelId,
+        Guid jobId,
+        Guid blobId,
+        Stream destination,
+        string computeSize,
+        string inputEncryptionKey,
+        TimeSpan? timeout = null,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(destination);
+        if (!destination.CanWrite)
+            throw new ArgumentException("Destination stream must be writable.", nameof(destination));
+        RequireId(blobId, nameof(blobId));
+        string endpoint = JobEndpoint(modelId, jobId, $"artifact/{blobId:D}/download");
+        Dictionary<string, string> headers = CreateHeaders(computeSize, inputEncryptionKey: ValidateEncryptionKey(inputEncryptionKey, nameof(inputEncryptionKey)));
+        headers["Accept"] = "*/*";
+        using CancellationTokenSource timeoutSource = _client.CreateTimeoutToken(timeout, cancellationToken);
+        using HttpResponseMessage httpResponseMessage = await _client.SendCoreAsync(
+            HttpMethod.Get, endpoint, null, null, headers, timeoutSource.Token)
+            .ConfigureAwait(false);
+        try
+        {
+            await httpResponseMessage.Content.CopyToAsync(destination, timeoutSource.Token).ConfigureAwait(false);
+        }
+        catch (HttpRequestException httpRequestException)
+        {
+            throw new ParallelModelTransportException("Feature extraction artifact download was interrupted.", httpRequestException);
+        }
+    }
+
+    private static JsonElement ParseJson(string json)
+    {
+        using JsonDocument document = JsonDocument.Parse(json);
+        return document.RootElement.Clone();
     }
 
     private static string ModelEndpoint(Guid modelId)

@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
@@ -119,6 +121,7 @@ namespace ParallelModel.Sdk.ML.FeatureExtraction.Models.Requests
             {
                 get; init;
             }
+
             [JsonPropertyName("lowercase")]
             public required bool Lowercase
             {
