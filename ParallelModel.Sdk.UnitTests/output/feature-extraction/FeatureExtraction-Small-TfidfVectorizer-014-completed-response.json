@@ -1,8 +1,0 @@
-{
-  "Algorithm": "TfidfVectorizer",
-  "JobId": "f4b15d7a-7cb9-46bd-a391-901e04bbce04",
-  "InputBlobId": "9cc97d50-bbdb-43b4-906b-bf5316f3ae48",
-  "ArtifactBlobId": "652bc619-1245-45ef-8884-ce85875a7a55",
-  "ArtifactPath": "model.joblib",
-  "DownloadedBytes": 25017
-}

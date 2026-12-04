@@ -1,9 +1,0 @@
-{
-  "Algorithm": "mutual_info_classif",
-  "DatasetProfile": "classification",
-  "JobId": "9b4a4604-40c7-4e45-ba43-f5a0009a673c",
-  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
-  "ArtifactBlobId": "dc6b974e-9d55-446b-9bfd-afe18968bac0",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 301
-}

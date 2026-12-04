@@ -1,9 +1,0 @@
-{
-  "Algorithm": "mutual_info_regression",
-  "DatasetProfile": "regression",
-  "JobId": "35dcdfed-860c-4d13-a35c-28c457096446",
-  "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
-  "ArtifactBlobId": "a9d04515-44cc-4ab1-a55a-abab880ea979",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 307
-}

@@ -1,9 +1,0 @@
-{
-  "Algorithm": "SelectKBest",
-  "DatasetProfile": "classification",
-  "JobId": "66fdc939-71f9-4748-a79a-f936e7e80548",
-  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
-  "ArtifactBlobId": "46c8606f-a828-4343-8a3e-28d74d6a8552",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 496
-}

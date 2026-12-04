@@ -1,9 +1,0 @@
-{
-  "start_time": "2026-11-18T16:37:24.1011625+00:00",
-  "end_time": "2026-11-18T16:37:24.1975983+00:00",
-  "elapsed_milliseconds": 96.43,
-  "job_id": "f22248c0-165b-4050-a721-c417603c6456",
-  "status": "processing",
-  "topic": "pm.topic.ml.datasets",
-  "subscription": "cpu.0p5c.1gi"
-}

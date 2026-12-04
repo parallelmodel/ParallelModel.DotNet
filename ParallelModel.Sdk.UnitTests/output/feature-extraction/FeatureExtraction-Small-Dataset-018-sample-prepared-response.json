@@ -1,6 +1,0 @@
-{
-  "input_csv": "C:\\GitHub\\parallelmodel\\ParallelModel.DotNet\\ParallelModel.Sdk.UnitTests\\output\\feature-extraction\\artifacts\\feature-extraction-small-d9366100795b4ceba3181dc3c9c0a981.csv",
-  "documents": 100,
-  "max_document_characters": 500,
-  "bytes": 48554
-}

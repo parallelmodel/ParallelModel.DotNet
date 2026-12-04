@@ -1,7 +1,0 @@
-{
-  "impute_job_id": "4092aa50-43e3-4cc1-ade3-4ffbbf4234f0",
-  "artifact_path": "model.joblib",
-  "uploaded_blob_id": "9a748b77-24fd-43fc-b1c6-2fd6afac5a1c",
-  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-SimpleImputer-011-download-model.joblib",
-  "size_bytes": 872
-}

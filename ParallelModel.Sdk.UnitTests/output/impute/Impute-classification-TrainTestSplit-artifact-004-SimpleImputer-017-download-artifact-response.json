@@ -1,7 +1,0 @@
-{
-  "impute_job_id": "b134d7cb-fc24-448d-b386-f2a09fa86846",
-  "artifact_path": "predictions.csv",
-  "uploaded_blob_id": "1456185a-8dba-43d1-81a0-06b06b523e04",
-  "saved_file": "artifacts\\Impute-classification-TrainTestSplit-artifact-004-SimpleImputer-016-download-predictions.csv",
-  "size_bytes": 7552
-}

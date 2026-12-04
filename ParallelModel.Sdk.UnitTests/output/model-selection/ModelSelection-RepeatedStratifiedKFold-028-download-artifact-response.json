@@ -1,6 +1,0 @@
-{
-  "artifact_path": "folds/fold_001_train.csv",
-  "uploaded_blob_id": "9ec3e8fc-73e6-4b3b-a433-161e54462dbc",
-  "saved_file": "artifacts\\ModelSelection-RepeatedStratifiedKFold-027-download-fold_001_train.csv",
-  "size_bytes": 18672
-}

@@ -1,9 +1,0 @@
-{
-  "Algorithm": "SelectFdr",
-  "DatasetProfile": "classification",
-  "JobId": "f278c1d5-d9f9-4829-ac36-afeedb7371f5",
-  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
-  "ArtifactBlobId": "ac2c29ef-6160-459a-9a32-c8f89ef186e9",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 491
-}

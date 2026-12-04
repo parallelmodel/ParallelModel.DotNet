@@ -1,9 +1,0 @@
-{
-  "Algorithm": "VarianceThreshold",
-  "DatasetProfile": "classification",
-  "JobId": "3c643e2b-6dbb-403a-81c6-b5593c458aad",
-  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
-  "ArtifactBlobId": "76e7b491-03da-41d2-a687-4d02822329da",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 340
-}

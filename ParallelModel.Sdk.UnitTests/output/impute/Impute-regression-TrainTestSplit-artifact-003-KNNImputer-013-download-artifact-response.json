@@ -1,7 +1,0 @@
-{
-  "impute_job_id": "f0eac899-7bf5-46e5-932b-dca93baea978",
-  "artifact_path": "model.joblib",
-  "uploaded_blob_id": "2f76540d-0158-47b7-b0cb-a83ccf5d5b3f",
-  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-003-KNNImputer-012-download-model.joblib",
-  "size_bytes": 7742
-}

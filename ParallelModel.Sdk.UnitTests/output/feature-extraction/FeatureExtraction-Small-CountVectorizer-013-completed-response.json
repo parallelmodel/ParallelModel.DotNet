@@ -1,8 +1,0 @@
-{
-  "Algorithm": "CountVectorizer",
-  "JobId": "8af7a3c8-06f5-4c03-bade-992bf46301f8",
-  "InputBlobId": "9cc97d50-bbdb-43b4-906b-bf5316f3ae48",
-  "ArtifactBlobId": "2484ad44-8c28-4155-a2a5-e5e006b49019",
-  "ArtifactPath": "model.joblib",
-  "DownloadedBytes": 22825
-}

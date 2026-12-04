@@ -1,7 +1,0 @@
-{
-  "algorithm": "OneHotEncoder",
-  "job_id": "7cf6a90b-6ef9-4753-bb61-b59aba98d55b",
-  "input_blob_id": "5bfacec4-13c7-4819-8851-c1fa8418b615",
-  "output_blob_id": "e083920b-db84-49ba-a9e9-35c9ba20a02d",
-  "downloaded_bytes": 7827
-}

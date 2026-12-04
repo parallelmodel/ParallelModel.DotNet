@@ -1,7 +1,0 @@
-{
-  "algorithm": "label_binarize",
-  "job_id": "91d0e14d-2286-4dbf-8cf2-6f81d1e7b291",
-  "input_blob_id": "5bfacec4-13c7-4819-8851-c1fa8418b615",
-  "output_blob_id": "97ac8560-5b1c-4aa6-b564-e8579f04a01a",
-  "downloaded_bytes": 7531
-}

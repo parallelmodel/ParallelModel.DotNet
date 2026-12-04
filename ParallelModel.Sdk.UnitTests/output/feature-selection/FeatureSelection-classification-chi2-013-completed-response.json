@@ -1,9 +1,0 @@
-{
-  "Algorithm": "chi2",
-  "DatasetProfile": "classification",
-  "JobId": "65ae13b7-084a-4294-8971-9d727d17d2c9",
-  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
-  "ArtifactBlobId": "ee8c7c44-8bed-41dc-a8aa-38750133960a",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 444
-}

@@ -1,7 +1,0 @@
-{
-  "algorithm": "QuantileTransformer",
-  "job_id": "54b57a0b-704a-405f-a96b-0f4827a4b2e6",
-  "input_blob_id": "4b482c16-4491-4f0e-9732-bcc3aef963f6",
-  "output_blob_id": "dd27d611-9b97-4771-9923-772c55a663f2",
-  "downloaded_bytes": 7813
-}

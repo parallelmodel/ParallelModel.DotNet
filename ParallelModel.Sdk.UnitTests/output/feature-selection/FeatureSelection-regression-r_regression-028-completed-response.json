@@ -1,9 +1,0 @@
-{
-  "Algorithm": "r_regression",
-  "DatasetProfile": "regression",
-  "JobId": "21419f13-91ae-4419-860e-1f7e65e6a59d",
-  "InputBlobId": "76e62e21-bd43-4407-afea-8afc10f588b5",
-  "ArtifactBlobId": "58f82b0a-12ee-44f0-a831-8025f4f1d0b0",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 303
-}

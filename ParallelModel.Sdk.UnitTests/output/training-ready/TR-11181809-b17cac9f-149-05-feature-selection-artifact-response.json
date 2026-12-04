@@ -1,9 +1,0 @@
-{
-  "test": "TR-11181809-b17cac9f-149-05-feature-selection-artifact",
-  "source": "live-workflow",
-  "response": {
-    "path": "feature_scores.csv",
-    "UploadedBlobId": "360864c7-149d-4452-a387-78d48296ab4d",
-    "downloaded_bytes": 819
-  }
-}

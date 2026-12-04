@@ -1,7 +1,0 @@
-{
-  "algorithm": "StandardScaler",
-  "job_id": "4d0f92a5-37be-465d-ac3d-eb405d6f1340",
-  "input_blob_id": "4b482c16-4491-4f0e-9732-bcc3aef963f6",
-  "output_blob_id": "25386c25-be92-4e2c-a839-e23384977c46",
-  "downloaded_bytes": 8181
-}

@@ -1,7 +1,0 @@
-{
-  "impute_job_id": "d6444965-f79f-4e91-896e-8aebe7590feb",
-  "artifact_path": "feature_names.csv",
-  "uploaded_blob_id": "6698b6a2-4a4a-43a7-ab9b-6fac8c648ea2",
-  "saved_file": "artifacts\\Impute-regression-TrainTestSplit-artifact-004-IterativeImputer-028-download-feature_names.csv",
-  "size_bytes": 345
-}

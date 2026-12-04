@@ -1,9 +1,0 @@
-{
-  "Algorithm": "SequentialFeatureSelector",
-  "DatasetProfile": "classification",
-  "JobId": "4fa116a4-11be-4847-926f-7f560a501bd5",
-  "InputBlobId": "5e620458-653e-4da3-a52b-121825d3332e",
-  "ArtifactBlobId": "7bcff2a5-b738-4956-85bf-73ba4b7140ad",
-  "ArtifactPath": "feature_scores.csv",
-  "DownloadedBytes": 188
-}
