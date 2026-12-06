@@ -362,5 +362,3 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 /ParallelModel.Sdk.UnitTests/outputs
-/ParallelModel.Sdk.zip
-/ParallelModel.Sdk.UnitTests/tests.zip
